@@ -17,3 +17,14 @@ Site bilingue (FR/EN) sur l'actualité mondiale de la pizza : https://napoletana
 - `CNAME` : domaine personnalisé.
 
 Une tâche planifiée Claude met le contenu à jour chaque matin, relance `build.py` et pousse le résultat.
+
+## Réglages (`config.json`)
+
+- `buttondown_username` : nom d'utilisateur Buttondown. Vide = pas de bloc d'inscription à l'infolettre.
+- `goatcounter_code` : code GoatCounter (la partie avant `.goatcounter.com`). Vide = pas de statistiques.
+
+## Illustrations des recettes
+
+Chaque recette a une clé `art` (identique en FR et EN) : `base` (round, teglia, detroit, dough), `sauce` (tomato, white, none) et `toppings`
+(voir `TOPPINGS` dans `illus.py`). `build.py` écrit `assets/recipes/<id>.svg` et, si le paquet Python `cairosvg` est installé, `assets/recipes/<id>.png`
+(utilisé par Google et les réseaux sociaux). Flux RSS : `/fr/feed.xml` et `/en/feed.xml`.

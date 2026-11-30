@@ -142,7 +142,10 @@
     "Divide into 270 g pieces and shape into tight balls. Let them rise 4 to 6 hours at room temperature until almost doubled.",
     "Open by hand from the centre outward, keeping a 1.5 cm rim. Top and bake."
    ],
-   "tip": "In a home oven: put a stone or steel on the top rack, preheat for 1 hour at the highest setting, then switch on the broiler for 2 minutes right before launching the pizza. Bake 5 to 7 minutes."
+   "tip": "In a home oven: put a stone or steel on the top rack, preheat for 1 hour at the highest setting, then switch on the broiler for 2 minutes right before launching the pizza. Bake 5 to 7 minutes.",
+   "art": {
+    "base": "dough"
+   }
   },
   {
    "id": "bianca-courge-sauge",
@@ -169,7 +172,19 @@
     "Bake, then dot with small pieces of gorgonzola as soon as it comes out of the oven so it barely melts.",
     "Finish with the fried sage, hazelnuts, a little lemon zest and black pepper."
    ],
-   "tip": "The lemon zest isn't decoration: it cuts through the richness of the butter and cheese. Don't skip it."
+   "tip": "The lemon zest isn't decoration: it cuts through the richness of the butter and cheese. Don't skip it.",
+   "art": {
+    "base": "round",
+    "sauce": "white",
+    "toppings": [
+     "mozzarella",
+     "courge",
+     "gorgonzola",
+     "sauge",
+     "noisettes",
+     "citron"
+    ]
+   }
   },
   {
    "id": "teglia-pommes-de-terre",
@@ -196,7 +211,15 @@
     "Cover with potato slices that have soaked 10 minutes in salted water and been patted dry. Add rosemary and oil.",
     "Bake 18 to 22 minutes at 250 °C on the lowest rack. Top with stracciatella straight out of the oven."
    ],
-   "tip": "Wet hands are your best tool with an 80% dough: never flour the counter, or the bubbles will close up."
+   "tip": "Wet hands are your best tool with an 80% dough: never flour the counter, or the bubbles will close up.",
+   "art": {
+    "base": "teglia",
+    "toppings": [
+     "pommes-de-terre",
+     "romarin",
+     "stracciatella"
+    ]
+   }
   },
   {
    "id": "detroit-cheddar",
@@ -221,7 +244,14 @@
     "Bake 14 to 16 minutes at 260 °C on the bottom rack.",
     "Release with a metal spatula, then spoon the hot sauce over the top in two stripes."
    ],
-   "tip": "The cheese has to touch the metal of the pan: that's where the crispy, almost burnt edge that makes Detroit famous forms."
+   "tip": "The cheese has to touch the metal of the pan: that's where the crispy, almost burnt edge that makes Detroit famous forms.",
+   "art": {
+    "base": "detroit",
+    "toppings": [
+     "sauce-bandes",
+     "pepperoni"
+    ]
+   }
   },
   {
    "id": "truite-fumee",
@@ -246,7 +276,19 @@
     "Let it cool for 1 minute, then dot with the dill cream.",
     "Lay the trout in ribbons, add the well-drained pickled onion and a few capers. Finish with plenty of pepper."
    ],
-   "tip": "Wait a minute before topping: on a blazing-hot pizza the cream melts and runs, and the fish cooks."
+   "tip": "Wait a minute before topping: on a blazing-hot pizza the cream melts and runs, and the fish cooks.",
+   "art": {
+    "base": "round",
+    "sauce": "white",
+    "toppings": [
+     "mozzarella",
+     "truite",
+     "creme",
+     "oignon-rouge",
+     "capres",
+     "aneth"
+    ]
+   }
   }
  ],
  "techniques": [

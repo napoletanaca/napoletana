@@ -142,7 +142,10 @@
     "Sortir la pâte, diviser en pâtons de 270 g et bouler serré. Laisser lever 4 à 6 h à température ambiante, jusqu'à ce que les pâtons aient presque doublé.",
     "Étirer à la main, du centre vers l'extérieur, en préservant un rebord de 1,5 cm. Garnir et cuire."
    ],
-   "tip": "Au four domestique : pierre ou acier sur la grille du haut, préchauffé 1 h à la température maximale, puis 2 minutes sous le gril juste avant d'enfourner. Cuisson de 5 à 7 minutes."
+   "tip": "Au four domestique : pierre ou acier sur la grille du haut, préchauffé 1 h à la température maximale, puis 2 minutes sous le gril juste avant d'enfourner. Cuisson de 5 à 7 minutes.",
+   "art": {
+    "base": "dough"
+   }
   },
   {
    "id": "bianca-courge-sauge",
@@ -169,7 +172,19 @@
     "Cuire, puis ajouter le gorgonzola en petits morceaux dès la sortie du four pour qu'il fonde à peine.",
     "Finir avec la sauge frite, les noisettes, un peu de zeste de citron et du poivre."
    ],
-   "tip": "Le zeste de citron n'est pas décoratif : il réveille le gras du beurre et du fromage. Ne le supprimez pas."
+   "tip": "Le zeste de citron n'est pas décoratif : il réveille le gras du beurre et du fromage. Ne le supprimez pas.",
+   "art": {
+    "base": "round",
+    "sauce": "white",
+    "toppings": [
+     "mozzarella",
+     "courge",
+     "gorgonzola",
+     "sauge",
+     "noisettes",
+     "citron"
+    ]
+   }
   },
   {
    "id": "teglia-pommes-de-terre",
@@ -196,7 +211,15 @@
     "Couvrir de pommes de terre trempées 10 minutes dans l'eau salée puis bien séchées. Ajouter le romarin et l'huile.",
     "Cuire 18 à 22 minutes à 250 °C sur la sole la plus basse. Garnir de stracciatella à la sortie du four."
    ],
-   "tip": "Les mains mouillées sont votre meilleur outil avec une pâte à 80 % : jamais de farine sur le plan de travail, sinon les bulles se referment."
+   "tip": "Les mains mouillées sont votre meilleur outil avec une pâte à 80 % : jamais de farine sur le plan de travail, sinon les bulles se referment.",
+   "art": {
+    "base": "teglia",
+    "toppings": [
+     "pommes-de-terre",
+     "romarin",
+     "stracciatella"
+    ]
+   }
   },
   {
    "id": "detroit-cheddar",
@@ -221,7 +244,14 @@
     "Cuire 14 à 16 minutes à 260 °C sur la grille du bas.",
     "Démouler avec une spatule en métal, puis verser la sauce chaude en deux bandes sur le dessus."
    ],
-   "tip": "Le fromage doit absolument toucher le métal du moule : c'est là que se forme le bord croustillant et presque brûlé qui fait la réputation de la Detroit."
+   "tip": "Le fromage doit absolument toucher le métal du moule : c'est là que se forme le bord croustillant et presque brûlé qui fait la réputation de la Detroit.",
+   "art": {
+    "base": "detroit",
+    "toppings": [
+     "sauce-bandes",
+     "pepperoni"
+    ]
+   }
   },
   {
    "id": "truite-fumee",
@@ -246,7 +276,19 @@
     "Laisser tiédir 1 minute, napper de crème à l'aneth par petites touches.",
     "Disposer la truite en rubans, l'oignon mariné bien égoutté et quelques câpres. Poivrer généreusement."
    ],
-   "tip": "Attendre une minute avant de garnir : sur une pizza brûlante, la crème fond et coule, et le poisson cuit."
+   "tip": "Attendre une minute avant de garnir : sur une pizza brûlante, la crème fond et coule, et le poisson cuit.",
+   "art": {
+    "base": "round",
+    "sauce": "white",
+    "toppings": [
+     "mozzarella",
+     "truite",
+     "creme",
+     "oignon-rouge",
+     "capres",
+     "aneth"
+    ]
+   }
   }
  ],
  "techniques": [

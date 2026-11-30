@@ -301,3 +301,184 @@ def vignette(icon, default):
 def oven(oid):
     f = OVENS.get(oid)
     return f() if f else ""
+
+
+# --- illustrations de recettes (1200 x 900, vue de dessus) ---------------
+import random as _random
+
+TOPPINGS = ("mozzarella", "basilic", "courge", "sauge", "gorgonzola", "noisettes", "citron", "pommes-de-terre", "romarin",
+            "stracciatella", "pepperoni", "sauce-bandes", "truite", "creme", "oignon-rouge", "capres", "aneth",
+            "champignons", "olives", "saucisse", "roquette", "prosciutto", "piments", "poire", "miel")
+BASES = ("round", "teglia", "detroit", "dough")
+
+
+def _pts(rng, n, inside, tries=4000):
+    out = []
+    for _ in range(tries):
+        if len(out) >= n:
+            break
+        p = inside(rng)
+        if p:
+            out.append(p)
+    return out
+
+
+def _topping(kind, rng, inside):
+    g = ""
+    if kind == "mozzarella":
+        for x, y in _pts(rng, 11, inside):
+            for k in range(4):
+                g += f'<circle cx="{x+rng.uniform(-22,22):.0f}" cy="{y+rng.uniform(-18,18):.0f}" r="{rng.uniform(20,30):.0f}" fill="#fbf4e6"/>'
+            g += f'<circle cx="{x+8:.0f}" cy="{y-8:.0f}" r="7" fill="#e8b46a" opacity=".6"/>'
+    elif kind == "stracciatella" or kind == "creme":
+        for x, y in _pts(rng, 9 if kind == "creme" else 7, inside):
+            for k in range(5):
+                g += f'<ellipse cx="{x+rng.uniform(-24,24):.0f}" cy="{y+rng.uniform(-16,16):.0f}" rx="{rng.uniform(16,26):.0f}" ry="{rng.uniform(12,20):.0f}" fill="#fffaf0"/>'
+            g += f'<ellipse cx="{x-6:.0f}" cy="{y-6:.0f}" rx="10" ry="6" fill="#fff"/>'
+    elif kind == "basilic":
+        for x, y in _pts(rng, 8, inside):
+            r = rng.uniform(0, 360)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><path d="M0-34C24-20 24 18 0 34C-24 18-24-20 0-34Z" fill="#256b2a"/><path d="M0-34C24-20 24 18 0 34Z" fill="#2f8a34"/><path d="M0-28V30" stroke="#6fb872" stroke-width="3"/></g>'
+    elif kind == "sauge":
+        for x, y in _pts(rng, 10, inside):
+            r = rng.uniform(0, 360)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><ellipse rx="12" ry="30" fill="#6f8f5e"/><ellipse rx="12" ry="30" fill="#4f6b44" opacity=".55" transform="translate(4 0) scale(.5 1)"/><path d="M0-26V28" stroke="#a9c09a" stroke-width="2"/></g>'
+    elif kind == "courge":
+        for x, y in _pts(rng, 26, inside):
+            r = rng.uniform(0, 90)
+            g += f'<rect x="{x-14:.0f}" y="{y-14:.0f}" width="28" height="28" rx="7" fill="#f0922e" transform="rotate({r:.0f} {x:.0f} {y:.0f})"/><rect x="{x-14:.0f}" y="{y-14:.0f}" width="28" height="10" rx="5" fill="#b8551c" opacity=".55" transform="rotate({r:.0f} {x:.0f} {y:.0f})"/>'
+    elif kind == "gorgonzola":
+        for x, y in _pts(rng, 10, inside):
+            g += f'<path d="M{x-22:.0f} {y+8:.0f}q8-26 26-24q20 4 18 24q-14 12-44 0Z" fill="#f4ecd2"/><circle cx="{x:.0f}" cy="{y:.0f}" r="3" fill="#4f8a7a"/><circle cx="{x+9:.0f}" cy="{y+6:.0f}" r="2.4" fill="#4f8a7a"/><circle cx="{x-9:.0f}" cy="{y+4:.0f}" r="2" fill="#4f8a7a"/>'
+    elif kind == "noisettes":
+        for x, y in _pts(rng, 18, inside):
+            g += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="9" ry="7" fill="#a86b33" transform="rotate({rng.uniform(0,180):.0f} {x:.0f} {y:.0f})"/><ellipse cx="{x-2:.0f}" cy="{y-2:.0f}" rx="4" ry="3" fill="#d6a067"/>'
+    elif kind == "citron":
+        for x, y in _pts(rng, 30, inside):
+            g += f'<rect x="{x:.0f}" y="{y:.0f}" width="12" height="3" rx="1.5" fill="#f2d23a" transform="rotate({rng.uniform(0,180):.0f} {x:.0f} {y:.0f})"/>'
+    elif kind == "pommes-de-terre":
+        for x, y in _pts(rng, 30, inside):
+            g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="34" fill="#f3d98c" stroke="#c98a3e" stroke-width="5"/><path d="M{x-18:.0f} {y-12:.0f}a24 24 0 0 1 24-14" stroke="#fff3c6" stroke-width="4" fill="none"/>'
+    elif kind == "romarin":
+        for x, y in _pts(rng, 16, inside):
+            r = rng.uniform(0, 180)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><path d="M0-22V22" stroke="#4b6b3a" stroke-width="3"/>' + "".join(f'<path d="M0 {k}l9-6M0 {k}l-9-6" stroke="#3f7a44" stroke-width="3" stroke-linecap="round"/>' for k in range(-16, 20, 8)) + "</g>"
+    elif kind == "pepperoni":
+        for x, y in _pts(rng, 22, inside):
+            g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="26" fill="#9e1c14"/><circle cx="{x:.0f}" cy="{y+2:.0f}" r="20" fill="#c9392b"/><circle cx="{x-6:.0f}" cy="{y-4:.0f}" r="3" fill="#f3c2b0"/><circle cx="{x+7:.0f}" cy="{y+5:.0f}" r="2.5" fill="#f3c2b0"/><path d="M{x-20:.0f} {y-14:.0f}a26 26 0 0 1 30-10" stroke="#5a0f0a" stroke-width="4" fill="none"/>'
+    elif kind == "truite":
+        for x, y in _pts(rng, 7, inside):
+            r = rng.uniform(0, 180)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f}) scale(1.7)"><path d="M-40 0q20-18 40 0t40 0q-20 18-40 4t-40-4Z" fill="#f08a62"/><path d="M-30 -2q16-8 30 0t30 0" stroke="#ffc2a6" stroke-width="3" fill="none"/></g>'
+    elif kind == "aneth":
+        for x, y in _pts(rng, 22, inside):
+            g += f'<path d="M{x:.0f} {y:.0f}l8-10M{x:.0f} {y:.0f}l-6-11M{x:.0f} {y:.0f}l11 2" stroke="#3f8f3f" stroke-width="2.5" stroke-linecap="round"/>'
+    elif kind == "oignon-rouge":
+        for x, y in _pts(rng, 14, inside):
+            g += f'<path d="M{x-22:.0f} {y:.0f}a22 18 0 0 1 44 0" stroke="#8e3a8a" stroke-width="6" fill="none" transform="rotate({rng.uniform(0,360):.0f} {x:.0f} {y:.0f})"/>'
+    elif kind == "capres":
+        for x, y in _pts(rng, 24, inside):
+            g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="7" fill="#6b7d2a"/><circle cx="{x-2:.0f}" cy="{y-2:.0f}" r="2.5" fill="#9fb04f"/>'
+    elif kind == "champignons":
+        for x, y in _pts(rng, 14, inside):
+            g += f'<g transform="rotate({rng.uniform(0,360):.0f} {x:.0f} {y:.0f})"><path d="M{x-24:.0f} {y:.0f}a24 20 0 0 1 48 0Z" fill="#c9a57a"/><rect x="{x-7:.0f}" y="{y:.0f}" width="14" height="22" rx="5" fill="#e8d6b8"/></g>'
+    elif kind == "olives":
+        for x, y in _pts(rng, 18, inside):
+            g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="12" fill="#2b2b2b"/><circle cx="{x:.0f}" cy="{y:.0f}" r="5" fill="#c9392b"/>'
+    elif kind == "saucisse":
+        for x, y in _pts(rng, 16, inside):
+            g += f'<path d="M{x-18:.0f} {y:.0f}q4-18 20-16q18 4 14 18q-6 14-22 12q-14-2-12-14Z" fill="#8a4a2a"/><circle cx="{x-2:.0f}" cy="{y-2:.0f}" r="3" fill="#c07a4a"/>'
+    elif kind == "roquette":
+        for x, y in _pts(rng, 18, inside):
+            r = rng.uniform(0, 360)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><path d="M0 30C-6 10 -14 4 -10 -8C-4 -2 -2 -14 2 -26C6 -14 8 -4 12 -8C14 6 6 12 0 30Z" fill="#3f8f3a"/></g>'
+    elif kind == "prosciutto":
+        for x, y in _pts(rng, 8, inside):
+            r = rng.uniform(0, 180)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><path d="M-46 0q12-26 30-6t30-4q16 10 0 24q-20 10-34-2t-26-12Z" fill="#e7948c"/><path d="M-40 2q14-12 26 0t30-4" stroke="#fbe1dc" stroke-width="5" fill="none"/></g>'
+    elif kind == "piments":
+        for x, y in _pts(rng, 20, inside):
+            g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="7" fill="#e0441f"/><circle cx="{x:.0f}" cy="{y:.0f}" r="3" fill="#ffd36b"/>'
+    elif kind == "poire":
+        for x, y in _pts(rng, 12, inside):
+            r = rng.uniform(0, 360)
+            g += f'<g transform="translate({x:.0f} {y:.0f}) rotate({r:.0f})"><path d="M0-34q14 6 14 22q10 8 8 18q-6 14-22 14t-22-14q-2-10 8-18q0-16 14-22Z" fill="#efe1a0" stroke="#c9b25a" stroke-width="3"/></g>'
+    elif kind == "miel":
+        for x, y in _pts(rng, 6, inside):
+            g += f'<path d="M{x-60:.0f} {y:.0f}q30-30 60 0t60 0" stroke="#f2a81d" stroke-width="5" fill="none" opacity=".85"/>'
+    return g
+
+
+def recipe_art(art, seed_text="pizza"):
+    art = art or {}
+    base = art.get("base") if art.get("base") in BASES else "round"
+    sauce = art.get("sauce", "tomato")
+    tops = [t for t in art.get("toppings", ["mozzarella", "basilic"]) if t in TOPPINGS]
+    rng = _random.Random(sum(ord(c) * (i + 1) for i, c in enumerate(seed_text)))
+    W, H = 1200, 900
+    g = '<rect width="1200" height="900" fill="#c8281e"/>'
+    g += "".join(f'<path d="M0 {y}H1200" stroke="#b5231a" stroke-width="3"/>' for y in range(60, 900, 120))
+    g += '<rect x="0" y="0" width="1200" height="900" fill="url(#vig)"/>'
+    if base == "round":
+        cx, cy, R = 600, 450, 360
+        g += f'<ellipse cx="{cx+18}" cy="{cy+22}" rx="{R+20}" ry="{R+20}" fill="#000" opacity=".25"/>'
+        g += f'<circle cx="{cx}" cy="{cy}" r="{R+18}" fill="#8a5a32"/><circle cx="{cx}" cy="{cy}" r="{R+18}" fill="none" stroke="#6b4426" stroke-width="6"/>'
+        g += f'<circle cx="{cx}" cy="{cy}" r="{R-20}" fill="url(#crust)"/>'
+        for _ in range(90):
+            a, r = rng.uniform(0, 6.283), rng.uniform(R - 75, R - 26)
+            import math
+            x, y = cx + math.cos(a) * r, cy + math.sin(a) * r
+            s = rng.uniform(5, 15)
+            g += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{s:.0f}" ry="{s*.65:.0f}" fill="#3b2216" opacity="{rng.uniform(.4,.85):.2f}" transform="rotate({a*57:.0f} {x:.0f} {y:.0f})"/>'
+        top_r = R - 80
+        fill = {"tomato": "url(#sauce)", "white": "#f4e6c4", "none": "#e9c48a"}.get(sauce, "url(#sauce)")
+        g += f'<circle cx="{cx}" cy="{cy}" r="{top_r}" fill="{fill}"/>'
+
+        def inside(rng):
+            import math
+            a, r = rng.uniform(0, 6.283), top_r * math.sqrt(rng.uniform(0, 1)) * .92
+            return (cx + math.cos(a) * r, cy + math.sin(a) * r)
+    elif base in ("teglia", "detroit"):
+        x0, y0, w, h = 170, 150, 860, 600
+        g += f'<rect x="{x0+18}" y="{y0+24}" width="{w}" height="{h}" rx="22" fill="#000" opacity=".25"/>'
+        if base == "detroit":
+            g += f'<rect x="{x0-22}" y="{y0-22}" width="{w+44}" height="{h+44}" rx="26" fill="#2f3338"/><rect x="{x0-10}" y="{y0-10}" width="{w+20}" height="{h+20}" rx="18" fill="#7a4a1f"/>'
+            g += f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="12" fill="#f3d27a"/>'
+            for _ in range(70):
+                x, y = rng.uniform(x0 + 10, x0 + w - 10), rng.uniform(y0 + 10, y0 + h - 10)
+                g += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rng.uniform(10,26):.0f}" fill="#f7e2a0" opacity=".8"/>'
+            g += "".join(f'<circle cx="{rng.uniform(x0, x0+w):.0f}" cy="{y:.0f}" r="{rng.uniform(4,9):.0f}" fill="#c9761a"/>' for y in (y0 + 6, y0 + h - 6) for _ in range(20))
+        else:
+            g += f'<rect x="{x0-22}" y="{y0-22}" width="{w+44}" height="{h+44}" rx="20" fill="#6f747a"/>'
+            g += f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="16" fill="url(#crust)"/>'
+            for _ in range(60):
+                x, y = rng.uniform(x0 + 20, x0 + w - 20), rng.uniform(y0 + 20, y0 + h - 20)
+                g += f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="{rng.uniform(8,22):.0f}" ry="{rng.uniform(6,16):.0f}" fill="#c98a3e" opacity=".55"/>'
+            g += "".join(f'<path d="M{x} {y0-10}V{y0+h+10}" stroke="#fff" stroke-width="3" opacity=".25"/>' for x in (x0 + w // 3, x0 + 2 * w // 3))
+
+        def inside(rng):
+            return (rng.uniform(x0 + 50, x0 + w - 50), rng.uniform(y0 + 50, y0 + h - 50))
+        if "sauce-bandes" in tops:
+            for yy in (y0 + h * .33, y0 + h * .66):
+                g += f'<path d="M{x0+30} {yy:.0f}C{x0+w*.3:.0f} {yy-30:.0f} {x0+w*.6:.0f} {yy+30:.0f} {x0+w-30} {yy:.0f}" stroke="#b5241a" stroke-width="58" stroke-linecap="round" fill="none"/>'
+            tops = [t for t in tops if t != "sauce-bandes"]
+    else:  # dough
+        x0, y0, w, h = 160, 170, 880, 560
+        g += f'<rect x="{x0+18}" y="{y0+24}" width="{w}" height="{h}" rx="22" fill="#000" opacity=".25"/>'
+        g += f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="22" fill="#c9965a"/><rect x="{x0+16}" y="{y0+16}" width="{w-32}" height="{h-32}" rx="14" fill="#e3b97c"/>'
+        for i in range(3):
+            g += f'<path d="M{x0+16} {y0+120+i*150}H{x0+w-16}" stroke="#d2a265" stroke-width="3"/>'
+        for r_ in range(2):
+            for c in range(3):
+                x, y = x0 + 170 + c * 270, y0 + 150 + r_ * 260
+                g += f'<ellipse cx="{x+10}" cy="{y+18}" rx="112" ry="90" fill="#000" opacity=".12"/><ellipse cx="{x}" cy="{y}" rx="110" ry="92" fill="#f6e3bd"/><ellipse cx="{x-30}" cy="{y-28}" rx="40" ry="22" fill="#fff7e6"/>'
+        for _ in range(140):
+            g += f'<circle cx="{rng.uniform(x0+20, x0+w-20):.0f}" cy="{rng.uniform(y0+20, y0+h-20):.0f}" r="{rng.uniform(1.5,3.5):.1f}" fill="#fff" opacity=".7"/>'
+        inside = None
+        tops = []
+    for t in tops:
+        g += _topping(t, rng, inside)
+    defs = ('<defs><radialGradient id="crust" cx="45%" cy="40%" r="65%"><stop offset="70%" stop-color="#f2c27c"/><stop offset="100%" stop-color="#c98a3e"/></radialGradient>'
+            '<radialGradient id="sauce" cx="42%" cy="38%" r="70%"><stop offset="0" stop-color="#d9452c"/><stop offset="1" stop-color="#a82a18"/></radialGradient>'
+            '<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs>')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">{defs}{g}</svg>'

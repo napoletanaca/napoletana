@@ -40,7 +40,7 @@ T = {
         "tomT": "Les tomates", "cheT": "Les fromages", "keep": "À retenir",
         "specTemp": "Température", "specTime": "Cuisson", "specPre": "Préchauffage",
         "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
-        "tickT": "Dernières nouvelles", "tickS": "Infos", "tickPause": "Mettre le défilement en pause", "tickPlay": "Reprendre le défilement",
+        "illus": "Illustration :", "nlT": "L'infolettre Napoletana", "nlL": "Les nouvelles recettes et l'essentiel de l'actualité de la pizza, directement dans votre boîte courriel. Désabonnement en un clic.", "nlPh": "votre@courriel.ca", "nlBtn": "S'abonner", "nlLabel": "Adresse courriel", "rss": "Flux RSS", "feedT": "Napoletana : actualité de la pizza et recettes", "tickT": "Dernières nouvelles", "tickS": "Infos", "tickPause": "Mettre le défilement en pause", "tickPlay": "Reprendre le défilement",
         "sOpen": "Rechercher", "sPh": "Recette, fromage, farine, nouvelle…", "sClose": "Fermer", "sNone": "Aucun résultat pour cette recherche.", "sHint": "Tapez au moins 2 lettres.",
         "kinds": {"news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
@@ -76,7 +76,7 @@ T = {
         "tomT": "Tomatoes", "cheT": "Cheeses", "keep": "Key points",
         "specTemp": "Temperature", "specTime": "Bake time", "specPre": "Preheat",
         "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
-        "tickT": "Latest news", "tickS": "News", "tickPause": "Pause the ticker", "tickPlay": "Resume the ticker",
+        "illus": "Illustration:", "nlT": "The Napoletana newsletter", "nlL": "New recipes and the best of pizza news, straight to your inbox. Unsubscribe in one click.", "nlPh": "you@email.ca", "nlBtn": "Subscribe", "nlLabel": "Email address", "rss": "RSS feed", "feedT": "Napoletana: pizza news and recipes", "tickT": "Latest news", "tickS": "News", "tickPause": "Pause the ticker", "tickPlay": "Resume the ticker",
         "sOpen": "Search", "sPh": "Recipe, cheese, flour, news…", "sClose": "Close", "sNone": "No results for this search.", "sHint": "Type at least 2 letters.",
         "kinds": {"news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
         "title": "Napoletana: world pizza news, recipes and technique",
@@ -148,7 +148,7 @@ def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
-def page(lang, title, desc, path, alt_path, body, ld=None):
+def page(lang, title, desc, path, alt_path, body, ld=None, image=None):
     other = "en" if lang == "fr" else "fr"
     alts = {lang: path, other: alt_path}
     t = T[lang]
@@ -181,9 +181,11 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:locale" content="{t['locale']}">
 <meta property="og:locale:alternate" content="{T[other]['locale']}">
+{f'<meta property="og:image" content="{SITE}{image}">' if image else ''}
 {FONTS}
 <link rel="stylesheet" href="/assets/site.css?v={asset_v('site.css')}">
-{ld or ''}
+<link rel="alternate" type="application/rss+xml" title="{e(t['feedT'])}" href="/{lang}/feed.xml">
+{ld or ''}{analytics()}
 </head>
 <body>
 <nav><div class="wrap">
@@ -197,9 +199,10 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
   <p class="shint" id="shint" aria-live="polite"></p><ol class="sres" id="sres"></ol></div>
 </div></nav>
 {body}
+{newsletter(lang)}
 <footer class="band"><div class="wrap">
   <div><h2>{e(t['abT'])}</h2><p>{e(t['abP'])}</p></div>
-  <div><p>{FOOT[lang]}</p><p><a href="#top">{e(t['back'])}</a></p></div>
+  <div><p>{FOOT[lang]}</p><p><a href="#top">{e(t['back'])}</a> · <a href="/{lang}/feed.xml">{e(t['rss'])}</a></p></div>
 </div>
 <div class="wrap legal"><p>© {YEAR} Napoletana.ca. {e(t['rights'])} {e(t['thirdParty'])}</p></div>
 </footer>
@@ -228,7 +231,8 @@ def home(lang, d, alt_d):
         f'<h3>{e(n["title"])}</h3><p>{e(n["summary"])}</p><a class="src" href="{url_ok(n["url"])}" rel="noopener" target="_blank">{e(t["src"])} {e(n["source"])}</a></article>'
         for n in news)
     recipes = "".join(
-        f'<article class="rec"><div class="style">{e(r["style"])}</div><h3><a href="{recipe_path(lang, r)}">{e(r["title"])}</a></h3>'
+        f'<article class="rec"><a class="rimg" href="{recipe_path(lang, r)}" tabindex="-1" aria-hidden="true"><img src="/assets/recipes/{e(r["id"])}.svg" alt="" width="1200" height="900" loading="lazy"></a>'
+        f'<div class="style">{e(r["style"])}</div><h3><a href="{recipe_path(lang, r)}">{e(r["title"])}</a></h3>'
         f'<div class="facts"><span>{e(r["time"])}</span><span>{e(r["yield"])}</span></div><p>{e(r["intro"])}</p>'
         f'<a class="more" href="{recipe_path(lang, r)}">{e(t["see"])}</a></article>'
         for r in d.get("recipes", []))
@@ -318,7 +322,7 @@ def recipe(lang, r, d, alt_r):
     <div class="facts"><span>{e(r['style'])}</span><span>{e(r['time'])}</span><span>{e(r['yield'])}</span></div>
     <p class="intro">{e(r['intro'])}</p>
   </div>
-  <div class="pie" aria-hidden="true"><svg id="pizza" viewBox="0 0 600 600"></svg></div>
+  <figure class="rhero"><img src="/assets/recipes/{e(r['id'])}.svg" alt="{e(t['illus'])} {e(r['title'])}" width="1200" height="900"></figure>
 </div></header>
 <main>
 <section class="band"><div class="wrap rgrid">
@@ -338,9 +342,10 @@ def recipe(lang, r, d, alt_r):
         "recipeIngredient": r.get("ingredients", []),
         "recipeInstructions": [{"@type": "HowToStep", "text": s} for s in r.get("steps", [])],
         "url": f"{SITE}{recipe_path(lang, r)}",
+        "image": [f"{SITE}{RIMG.get(r['id'], '')}"],
     })
     title = f"{r['title']} | Napoletana"
-    return page(lang, title, clip(r["intro"]), recipe_path(lang, r), recipe_path("en" if lang == "fr" else "fr", alt_r), body, ld)
+    return page(lang, title, clip(r["intro"]), recipe_path(lang, r), recipe_path("en" if lang == "fr" else "fr", alt_r), body, ld, RIMG.get(r["id"]))
 
 
 SEARCH_V = {}
@@ -371,6 +376,77 @@ def search_index(lang, d):
     for b in d.get("baking", []):
         add("bake", b["title"], f'{b.get("intro", "")} {b.get("temp", "")} {" ".join(b.get("points", []))} {b.get("tip", "")}', f'{t["bakePath"]}#{b["id"]}')
     return out
+
+
+def analytics():
+    code = str(CONFIG.get("goatcounter_code", "")).strip()
+    if not code or not code.replace("-", "").isalnum():
+        return ""
+    return f'<script data-goatcounter="https://{code}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
+
+def newsletter(lang):
+    user = str(CONFIG.get("buttondown_username", "")).strip()
+    if not user or not user.replace("-", "").replace("_", "").isalnum():
+        return ""
+    t = T[lang]
+    return f"""<section class="band newsletter" id="newsletter"><div class="wrap">
+  <div><h2>{e(t['nlT'])}</h2><p>{e(t['nlL'])}</p></div>
+  <form class="nlform" action="https://buttondown.com/api/emails/embed-subscribe/{e(user)}" method="post" target="_blank">
+    <label class="sr" for="nl-email">{e(t['nlLabel'])}</label>
+    <input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="{e(t['nlPh'])}">
+    <input type="hidden" name="embed" value="1"><input type="hidden" name="tag" value="{lang}">
+    <button type="submit">{e(t['nlBtn'])}</button>
+  </form>
+</div></section>"""
+
+
+def rss(lang, d):
+    t = T[lang]
+    items = []
+    for r in d.get("recipes", []):
+        items.append((str(r.get("date", "")), r["title"], f"{SITE}{recipe_path(lang, r)}", r.get("intro", ""), t["recT"]))
+    for n in d.get("news", []):
+        items.append((str(n.get("date", "")), n["title"], n["url"] if str(n.get("url", "")).startswith("https://") else f"{SITE}{home_path(lang)}#news", f'{n.get("summary", "")} ({n.get("source", "")})', n.get("tag", "")))
+    items.sort(key=lambda x: x[0], reverse=True)
+
+    def rfc(dt):
+        try:
+            x = datetime.date.fromisoformat(dt)
+        except ValueError:
+            x = datetime.date.today()
+        return datetime.datetime(x.year, x.month, x.day, 9, 0, tzinfo=datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    xml = "".join(f"<item><title>{e(ti)}</title><link>{e(li)}</link><guid isPermaLink=\"false\">{e(dt)}-{e(li)}</guid><pubDate>{rfc(dt)}</pubDate><category>{e(cat)}</category><description>{e(de)}</description></item>" for dt, ti, li, de, cat in items[:40])
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{e(t["feedT"])}</title>'
+            f'<link>{SITE}{home_path(lang)}</link><description>{e(t["intro"])}</description><language>{"fr-ca" if lang == "fr" else "en-ca"}</language>'
+            f'<atom:link href="{SITE}/{lang}/feed.xml" rel="self" type="application/rss+xml"/>{xml}</channel></rss>\n')
+
+
+def recipe_images(data):
+    """Écrit assets/recipes/<id>.svg (et .png si cairosvg est disponible). Renvoie {id: chemin de l'image pour Google}."""
+    out_dir = os.path.join(ROOT, "assets", "recipes")
+    os.makedirs(out_dir, exist_ok=True)
+    try:
+        import cairosvg
+    except ImportError:
+        cairosvg = None
+    best = {}
+    for r in data["fr"]["recipes"]:
+        rid = r["id"]
+        svg = illus.recipe_art(r.get("art"), rid)
+        svg_path, png_path = os.path.join(out_dir, rid + ".svg"), os.path.join(out_dir, rid + ".png")
+        old = open(svg_path, encoding="utf-8").read() if os.path.exists(svg_path) else None
+        if old != svg:
+            with open(svg_path, "w", encoding="utf-8") as f:
+                f.write(svg)
+        if cairosvg and (old != svg or not os.path.exists(png_path)):
+            cairosvg.svg2png(bytestring=svg.encode("utf-8"), write_to=png_path, output_width=1200, output_height=900)
+        best[rid] = f"/assets/recipes/{rid}.png" if os.path.exists(png_path) else f"/assets/recipes/{rid}.svg"
+    return best
+
+
+RIMG = {}
+CONFIG = {}
 
 
 def subpage_header(lang, title, lead, chips):
@@ -503,6 +579,11 @@ def main():
         upd = fdate(d["meta"]["updated"], l)
         FOOT[l] = f"{e(T[l]['upd'])} {upd}. {e(T[l]['count'](len(d['news']), len(d['recipes'])))}"
 
+    cfg_path = os.path.join(ROOT, "config.json")
+    if os.path.exists(cfg_path):
+        CONFIG.update(json.load(open(cfg_path, encoding="utf-8")))
+    RIMG.update(recipe_images(data))
+
     for l in LANGS:
         txt = json.dumps(search_index(l, data[l]), ensure_ascii=False, separators=(",", ":"))
         SEARCH_V[l] = hashlib.sha1(txt.encode("utf-8")).hexdigest()[:8]
@@ -512,6 +593,7 @@ def main():
         other = "en" if l == "fr" else "fr"
         write(home_path(l), home(l, data[l], data[other]))
         write(T[l]["ingPath"], ingredients_page(l, data[l]))
+        write(f"/{l}/feed.xml", rss(l, data[l]))
         write(T[l]["bakePath"], baking_page(l, data[l]))
         alt = {r["id"]: r for r in data[other]["recipes"]}
         for r in data[l]["recipes"]:
