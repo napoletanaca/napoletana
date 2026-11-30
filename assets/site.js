@@ -91,4 +91,66 @@ if(panel&&sbtn){
     else if(e.key==='/'&&panel.hidden&&!/input|textarea|select/i.test(document.activeElement.tagName)){e.preventDefault();open()}
   });
 }
+
+/* Home hero scene: a pizzaiolo tossing dough in front of a wood-fired oven, drawn in the band's reds */
+const scene=$('scene');
+if(scene){
+  let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  let g=`<defs>
+<radialGradient id="fadeg" cx="64%" cy="80%" r="78%"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="fade"><rect width="600" height="560" fill="url(#fadeg)"/></mask>
+<linearGradient id="fadelg"><stop offset="0" stop-color="#000"/><stop offset=".16" stop-color="#fff"/></linearGradient>
+<mask id="fadel"><rect x="0" y="0" width="600" height="600" fill="url(#fadelg)"/></mask>
+<radialGradient id="glowg"><stop offset="0" stop-color="#ffb347" stop-opacity=".75"/><stop offset=".45" stop-color="#ff7a2a" stop-opacity=".35"/><stop offset="1" stop-color="#c8281e" stop-opacity="0"/></radialGradient>
+<linearGradient id="shirt" x1="0" x2="1"><stop offset=".55" stop-color="#fff8f2"/><stop offset="1" stop-color="#ffd2a8"/></linearGradient>
+<linearGradient id="slab" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6ede2"/><stop offset="1" stop-color="#dccbbb"/></linearGradient>
+</defs>`;
+  /* wall: faint tiles, a darker dado, a shelf of bottles, all fading into the red */
+  g+='<g mask="url(#fade)">';
+  for(let x=0;x<=600;x+=38)g+=`<path d="M${x} 0V318" stroke="#b5231a" stroke-width="1.5"/>`;
+  for(let y=0;y<=318;y+=38)g+=`<path d="M0 ${y}H600" stroke="#b5231a" stroke-width="1.5"/>`;
+  g+='<rect x="0" y="318" width="600" height="130" fill="#b3241b"/><rect x="0" y="314" width="600" height="8" fill="#9e1c14"/>';
+  g+='<rect x="40" y="150" width="190" height="9" rx="2" fill="#8c1a12"/>';
+  [[52,92,14,'#8c1a12'],[72,104,16,'#7d1712'],[94,84,13,'#8c1a12'],[116,110,12,'#9a1e15'],[136,96,15,'#7d1712'],[160,118,12,'#8c1a12'],[180,100,14,'#9a1e15'],[202,112,13,'#7d1712']].forEach(([x,y,w,c])=>{g+=`<path d="M${x} 150V${y+20}q0-8 ${w*.3}-12V${y}h${w*.4}v${8}q${w*.3} 4 ${w*.3}12V150Z" fill="${c}"/><path d="M${x+3} 146V${y+24}" stroke="#d9473a" stroke-width="1.5" opacity=".5"/>`});
+  g+='</g>';
+  /* floor */
+  g+='<rect x="0" y="452" width="620" height="160" fill="#ad2219" mask="url(#fadel)"/>';
+  /* oven */
+  g+='<path d="M300 440V300A172 150 0 0 1 644 300V440Z" fill="#8f1b13"/>';
+  g+='<path d="M306 300A166 144 0 0 1 638 300" fill="none" stroke="#a8261b" stroke-width="6" opacity=".7"/>';
+  for(let i=0;i<14;i++){const x=318+rnd()*270,y=210+rnd()*200;g+=`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="30" height="11" rx="2" fill="#7f170f" opacity=".7"/>`}
+  g+='<path d="M404 440V378A66 58 0 0 1 536 378V440Z" fill="#7a160f"/><path d="M414 440V380A56 50 0 0 1 526 380V440Z" fill="#2a0d08"/>';
+  g+='<ellipse class="sc-glow" cx="470" cy="410" rx="230" ry="150" fill="url(#glowg)"/>';
+  g+='<path class="sc-f1" d="M438 440C432 414 448 404 446 380C462 400 466 414 462 440Z" fill="#f6a23a"/>';
+  g+='<path class="sc-f2" d="M458 440C455 406 474 394 472 362C492 396 494 414 488 440Z" fill="#ff7f2a"/>';
+  g+='<path class="sc-f1" d="M480 440C480 420 492 412 492 394C504 414 504 428 500 440Z" fill="#ffd36b"/>';
+  g+='<g fill="#5a120c"><rect x="432" y="432" width="56" height="9" rx="4"/><rect x="462" y="426" width="50" height="9" rx="4" transform="rotate(-9 487 430)"/></g>';
+  g+='<rect x="296" y="438" width="320" height="16" fill="#7a160f"/>';
+  /* logs on the floor */
+  g+='<g>'+[[520,506],[548,506],[576,506],[534,484],[562,484]].map(([x,y])=>`<rect x="${x-14}" y="${y-12}" width="70" height="24" rx="11" fill="#5a120c"/><circle cx="${x-12}" cy="${y}" r="11" fill="#b5552f"/><circle cx="${x-12}" cy="${y}" r="5" fill="#8a3a1f"/>`).join('')+'</g>';
+  /* peel leaning on the oven */
+  g+='<path d="M372 446L344 262" stroke="#6b3a22" stroke-width="7" stroke-linecap="round"/><ellipse cx="340" cy="240" rx="22" ry="30" fill="#8a5232" transform="rotate(-9 340 240)"/>';
+  /* pizzaiolo */
+  g+='<g>';
+  g+='<path d="M178 452C176 372 206 350 245 350C284 350 314 372 312 452Z" fill="url(#shirt)"/>';
+  g+='<path d="M206 392H284L280 452H210Z" fill="#fff" opacity=".92"/><path d="M206 392H284" stroke="#e8dccd" stroke-width="2"/>';
+  g+='<rect x="233" y="322" width="24" height="32" rx="6" fill="#d9956c"/>';
+  g+='<circle cx="245" cy="300" r="29" fill="#e3a37c"/><path d="M262 278A29 29 0 0 1 262 322" stroke="#ff9a4a" stroke-width="4" fill="none" opacity=".8"/>';
+  g+='<path d="M229 311C236 318 254 318 261 311" stroke="#4a2a1c" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="253" cy="296" r="2.6" fill="#3a2016"/>';
+  g+='<rect x="216" y="252" width="58" height="32" rx="6" fill="#fff8f2"/><ellipse cx="245" cy="252" rx="34" ry="14" fill="#fff"/><path d="M216 280H274" stroke="#e8dccd" stroke-width="2"/>';
+  g+='<g class="sc-arms">';
+  g+='<path d="M200 380L178 322" stroke="#fff8f2" stroke-width="20" stroke-linecap="round"/><path d="M178 322L188 252" stroke="#e3a37c" stroke-width="14" stroke-linecap="round"/><circle cx="189" cy="246" r="9" fill="#e3a37c"/>';
+  g+='<path d="M290 380L312 322" stroke="#ffe6cf" stroke-width="20" stroke-linecap="round"/><path d="M312 322L300 252" stroke="#e8a87e" stroke-width="14" stroke-linecap="round"/><circle cx="299" cy="246" r="9" fill="#e8a87e"/>';
+  g+='</g>';
+  g+='<ellipse class="sc-dough" cx="244" cy="232" rx="66" ry="11" fill="#f5dcaa" stroke="#e5c27f" stroke-width="2"/>';
+  for(let i=0;i<7;i++)g+=`<circle class="sc-flour" style="animation-delay:${(i*.37).toFixed(2)}s" cx="${(200+rnd()*90).toFixed(0)}" cy="${(244+rnd()*10).toFixed(0)}" r="${(1.5+rnd()*1.8).toFixed(1)}" fill="#fff8f2"/>`;
+  g+='</g>';
+  /* marble counter with dough balls */
+  g+='<g mask="url(#fadel)">';
+  g+='<rect x="-10" y="446" width="440" height="20" fill="url(#slab)"/><path d="M40 452q40 6 90-2M220 458q50-6 110 2" stroke="#c9b6a3" stroke-width="1.5" fill="none"/>';
+  g+='<rect x="-10" y="466" width="440" height="160" fill="#9e1c14"/><path d="M-10 466H430" stroke="#7d1712" stroke-width="3"/>';
+  [[60,436],[104,438],[148,436]].forEach(([x,y])=>{g+=`<ellipse cx="${x}" cy="${y+4}" rx="21" ry="5" fill="#000" opacity=".15"/><ellipse cx="${x}" cy="${y}" rx="19" ry="12" fill="#f3dcb4"/><ellipse cx="${x-5}" cy="${y-4}" rx="7" ry="3" fill="#fff8ea" opacity=".8"/>`});
+  g+='</g>';
+  scene.innerHTML=g;
+}
 }

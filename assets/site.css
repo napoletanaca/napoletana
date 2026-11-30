@@ -188,3 +188,21 @@ a.chip:hover,a.chip:focus-visible{border-color:var(--red);outline:none}
 .sres b{font-size:17px}
 .sres .sx{font-size:14px;color:var(--soft)}
 @media(max-width:900px){.sbtn{margin-left:auto}.sbtn+.lang{margin-left:0}}
+.pie.scene{align-self:stretch;margin:calc(-1*clamp(28px,4vw,64px)) calc(-1*max(5vw,16px)) calc(-1*clamp(28px,4vw,64px)) 0;min-height:440px;overflow:hidden}
+.pie.scene svg{position:absolute;inset:0;width:100%;height:100%;transform:none;max-width:none;left:0;top:0}
+@keyframes sc-toss{0%,100%{transform:translateY(0) rotate(0)}42%,58%{transform:translateY(-84px) rotate(180deg)}}
+@keyframes sc-arms{0%,100%{transform:translateY(0)}42%,58%{transform:translateY(-12px)}}
+@keyframes sc-fl{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.2) skewX(4deg)}}
+@keyframes sc-fl2{0%,100%{transform:scaleY(1.1)}50%{transform:scaleY(.88) skewX(-5deg)}}
+@keyframes sc-glow{0%,100%{opacity:.75}50%{opacity:1}}
+@keyframes sc-flour{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(110px);opacity:0}}
+.sc-dough{transform-box:fill-box;transform-origin:center;animation:sc-toss 2.8s ease-in-out infinite}
+.sc-arms{animation:sc-arms 2.8s ease-in-out infinite}
+.sc-f1{transform-box:fill-box;transform-origin:50% 100%;animation:sc-fl .9s ease-in-out infinite}
+.sc-f2{transform-box:fill-box;transform-origin:50% 100%;animation:sc-fl2 1.15s ease-in-out infinite}
+.sc-glow{animation:sc-glow 1.6s ease-in-out infinite}
+.sc-flour{animation:sc-flour 2.6s linear infinite}
+@media(prefers-reduced-motion:reduce){.sc-dough,.sc-arms,.sc-f1,.sc-f2,.sc-glow,.sc-flour{animation:none}}
+@media(max-width:600px){.pie.scene{margin:0 calc(-1*max(5vw,16px)) 18px;min-height:300px;order:2}}
+@media(min-width:601px){.hero.home{padding-bottom:0}.hero.home .htext{padding-bottom:clamp(28px,4vw,64px)}.hero.home .pie.scene{margin-bottom:0}}
+@media(min-width:601px){.hero.home .pie.scene{margin-top:0}}

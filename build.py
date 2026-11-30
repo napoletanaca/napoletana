@@ -240,13 +240,13 @@ def home(lang, d, alt_d):
     presets = "".join(f'<button type="button" class="chip" data-p="{i}">{e(p)}</button>' for i, p in enumerate(t["presets"]))
     opt = lambda o: "".join(f'<option value="{v}">{e(l)}</option>' for v, l in o)
     upd = fdate(d["meta"]["updated"], lang) if d.get("meta", {}).get("updated") else ""
-    body = f"""<header class="hero band" id="top"><div class="wrap">
+    body = f"""<header class="hero band home" id="top"><div class="wrap">
   <div class="htext">
     <h1 class="brand">Napoletana</h1>
     <p class="intro">{e(t['intro'])}</p>
     <div class="leadbox">{lead}</div>
   </div>
-  <div class="pie" aria-hidden="true"><svg id="pizza" viewBox="0 0 600 600"></svg></div>
+  <div class="pie scene" aria-hidden="true"><svg id="scene" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice"></svg></div>
 </div></header>
 <main>
 <section class="band" id="news"><div class="wrap">
