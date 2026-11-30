@@ -133,3 +133,5 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 @media(max-width:720px){.rgrid{grid-template-columns:minmax(0,1fr)}.side{position:static}}
 @media(max-width:600px){.hero.small .wrap{min-height:0}}
 @media(max-width:600px){.hero.small .pie{display:none}}
+.brand{font-family:"Bodoni Moda","Bodoni 72","Didot",Georgia,serif;font-weight:700;letter-spacing:0;font-optical-sizing:auto}
+.logo.brand{font-size:22px}

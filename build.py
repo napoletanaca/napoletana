@@ -15,7 +15,7 @@ import sys
 SITE = "https://napoletana.ca"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ("fr", "en")
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:opsz,wght@6..96,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">'
 
 T = {
     "fr": {
@@ -146,7 +146,7 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="{home_path(lang)}">Napoletana</a>
+  <a class="logo brand" href="{home_path(lang)}">Napoletana</a>
   <div class="links">{nav_links}</div>
   {switch}
 </div></nav>
@@ -196,7 +196,7 @@ def home(lang, d, alt_d):
     upd = fdate(d["meta"]["updated"], lang) if d.get("meta", {}).get("updated") else ""
     body = f"""<header class="hero band" id="top"><div class="wrap">
   <div class="htext">
-    <h1>Napoletana</h1>
+    <h1 class="brand">Napoletana</h1>
     <p class="intro">{e(t['intro'])}</p>
     <div class="leadbox">{lead}</div>
   </div>
@@ -354,7 +354,7 @@ def main():
 </head>
 <body>
 <main class="choose">
-  <h1>Napoletana</h1>
+  <h1 class="brand">Napoletana</h1>
   <p>{e(T['fr']['intro'])}<br><span lang="en">{e(T['en']['intro'])}</span></p>
   <nav><a href="/fr/" hreflang="fr">Français</a><a href="/en/" hreflang="en" lang="en">English</a></nav>
 </main>
