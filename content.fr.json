@@ -1,0 +1,374 @@
+{
+ "meta": {
+  "site": "Napoletana",
+  "updated": "2026-11-30",
+  "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
+ },
+ "news": [
+  {
+   "date": "2026-11-18",
+   "title": "Le miel piquant s'invite sur une sicilienne en série limitée",
+   "summary": "La chaîne californienne Pizza Factory s'associe à Mike's Hot Honey pour une pizza de style sicilien offerte pour une durée limitée à partir du 23 novembre. Le duo sucré-piquant, popularisé dans les pizzerias new-yorkaises, poursuit sa percée dans les grandes chaînes.",
+   "source": "Franchising.com",
+   "url": "https://www.franchising.com/news/20261118_pizza_factory_partners_with_mikes_hot_honey_to_introduce_limitedtime_sicili.html",
+   "tag": "Tendance"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Domino's lance la Sweet Heat Smokehouse",
+   "summary": "Domino's ajoute une nouvelle pizza de spécialité, la Sweet Heat Smokehouse, intégrée à son offre « Mix & Match ». Encore une preuve que le profil sucré, fumé et épicé domine les nouveautés de fin d'année.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/domino-s-adds-a-new-specialty-pizza-to-the-menu",
+   "tag": "Chaînes"
+  },
+  {
+   "date": "2026-11-05",
+   "title": "Papa Johns dévoile son plan « Unbox Better »",
+   "summary": "Face à des ventes en recul, Papa Johns présente un plan de relance visant à renforcer la marque et son réseau de franchisés. Plus tôt cette année, la chaîne avait déjà annoncé la fermeture de centaines de restaurants.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/papa-johns-unveils-unbox-better-plan-amid-continued-sales-slump",
+   "tag": "Industrie"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Canada : une pizza XL de 16 pouces chez Papa Johns",
+   "summary": "Papa Johns Canada propose une pizza XL de 16 pouces à une garniture à 19,99 $ dans les restaurants participants, du 2 novembre 2026 au 3 janvier 2027.",
+   "source": "Franchising.com",
+   "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-09-22",
+   "title": "Un pizzaiolo de Sydney sacré Pizza Maker of the Year",
+   "summary": "Daniel Semrani, fondateur de Gigi's à Balmain (Sydney), reçoit le titre de Pizza Maker of the Year au palmarès mondial 50 Top Pizza, tandis que sa pizzeria se classe 16e au monde.",
+   "source": "Time Out Sydney",
+   "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
+   "tag": "Palmarès"
+  },
+  {
+   "date": "2026-09-17",
+   "title": "50 Top Pizza 2026 : Londres détrône New York",
+   "summary": "Napoli on the Road, la pizzeria de Michele Pascarella dans le quartier de Chiswick à Londres, prend la tête du classement mondial 50 Top Pizza dévoilé à Naples. Una Pizza Napoletana (New York), double tenante du titre, glisse au 2e rang, devant Confine à Milan.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/culture/2026/09/17/napoli-on-the-road-london-pizzeria-crowned-worlds-best-at-global-awards",
+   "tag": "Palmarès"
+  },
+  {
+   "date": "2026-09-16",
+   "title": "Le Japon place trois pizzerias dans le top 100 mondial",
+   "summary": "Deux adresses de Tokyo et une de Nagoya figurent au classement 50 Top Pizza World 2026, qui évalue de façon anonyme la qualité de la pizza, le service, la carte des vins et l'ambiance. RistoPizza by Napoli sta' ca' se hisse dans le top 10.",
+   "source": "Time Out Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
+   "tag": "Palmarès"
+  },
+  {
+   "date": "2026-08-25",
+   "title": "Un Français remporte le REAL California Pizza Challenge",
+   "summary": "Boris Berard gagne la compétition d'Anaheim avec une pizza à l'agneau d'inspiration californienne. Il décroche ainsi un billet pour le Championnat du monde de la pizza 2027 à Parme, avec l'équipe américaine.",
+   "source": "PMQ Pizza Magazine",
+   "url": "https://www.pmq.com/boris-berard-claims-championship-trophy-in-real-california-pizza-challenge-nail-biter/",
+   "tag": "Compétition"
+  },
+  {
+   "date": "2026-04-13",
+   "title": "Toronto : champion du monde avant même d'ouvrir sa pizzeria",
+   "summary": "Paulo Guerra, pizzaiolo torontois qui n'a pas encore de restaurant, remporte la division Classica de l'International Pizza Challenge de Las Vegas avec une pizza à la sauce de truffe noire et aux champignons.",
+   "source": "Pizza Today",
+   "url": "https://pizzatoday.com/news/aspiring-restaurateur-paulo-guerra-racks-up-world-pizza-title-before-opening-his-first-pizzeria/617290/",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-04-06",
+   "title": "Montréal au sommet : Mirko D'Agata, Pizza Maker of the Year",
+   "summary": "Le chef exécutif de Pizzeria No. 900 remporte la division Pan et le titre suprême de l'International Pizza Challenge à Las Vegas. Le groupe montréalais repart avec des titres dans trois divisions.",
+   "source": "Pizza Today",
+   "url": "https://pizzatoday.com/news/2026-pizza-maker-of-the-year-is-mirko-dagata-of-pizzeria-no-900-in-montreal-quebec-canada-international-pizza-challenge/617253/",
+   "tag": "Canada"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "pate-napolitaine-48h",
+   "title": "Pâte napolitaine en 48 heures",
+   "style": "Napolitaine",
+   "time": "48 h (20 min de travail)",
+   "yield": "6 pâtons de 270 g",
+   "date": "2026-11-30",
+   "intro": "La base de toutes nos pizzas rondes. La fermentation lente au froid donne une croûte légère, digeste et pleine d'arômes, même avec très peu de levure.",
+   "ingredients": [
+    "1000 g de farine 00 (W 260 à 300) ou farine à pain",
+    "650 g d'eau froide (65 %)",
+    "28 g de sel fin (2,8 %)",
+    "1,2 g de levure sèche instantanée (ou 3,5 g de levure fraîche)"
+   ],
+   "steps": [
+    "Dissoudre la levure dans l'eau. Ajouter 90 % de la farine et mélanger jusqu'à ce qu'il ne reste plus de farine sèche.",
+    "Ajouter le sel, puis le reste de la farine. Pétrir 8 à 10 minutes jusqu'à obtenir une pâte lisse qui se tend sans se déchirer.",
+    "Laisser reposer 2 h à température ambiante, couvert, avec un rabat (étirer et replier) toutes les 30 minutes la première heure.",
+    "Placer la pâte en bac huilé au réfrigérateur (3 à 4 °C) pendant 40 à 44 h.",
+    "Sortir la pâte, diviser en pâtons de 270 g et bouler serré. Laisser lever 4 à 6 h à température ambiante, jusqu'à ce que les pâtons aient presque doublé.",
+    "Étirer à la main, du centre vers l'extérieur, en préservant un rebord de 1,5 cm. Garnir et cuire."
+   ],
+   "tip": "Au four domestique : pierre ou acier sur la grille du haut, préchauffé 1 h à la température maximale, puis 2 minutes sous le gril juste avant d'enfourner. Cuisson de 5 à 7 minutes."
+  },
+  {
+   "id": "bianca-courge-sauge",
+   "title": "Bianca courge rôtie, sauge au beurre noisette et gorgonzola",
+   "style": "Bianca d'automne",
+   "time": "45 min (avec pâte prête)",
+   "yield": "2 pizzas",
+   "date": "2026-11-30",
+   "intro": "Une pizza blanche de saison : la douceur de la courge, l'amertume de la sauge frite et le caractère du gorgonzola. Les noisettes apportent le croquant.",
+   "ingredients": [
+    "2 pâtons de 270 g",
+    "350 g de courge butternut en dés de 1 cm",
+    "160 g de fior di latte, égoutté et déchiré",
+    "70 g de gorgonzola dolce",
+    "40 g de beurre et 12 feuilles de sauge",
+    "30 g de noisettes torréfiées, concassées",
+    "Huile d'olive, sel, poivre, zeste de citron"
+   ],
+   "steps": [
+    "Rôtir la courge 25 minutes à 220 °C avec un filet d'huile et du sel. Elle doit caraméliser sur les bords.",
+    "Faire mousser le beurre jusqu'à ce qu'il soit noisette, y frire les feuilles de sauge 20 secondes. Réserver le beurre.",
+    "Étirer le pâton, badigeonner d'une cuillère de beurre noisette, répartir la fior di latte puis la courge.",
+    "Cuire, puis ajouter le gorgonzola en petits morceaux dès la sortie du four pour qu'il fonde à peine.",
+    "Finir avec la sauge frite, les noisettes, un peu de zeste de citron et du poivre."
+   ],
+   "tip": "Le zeste de citron n'est pas décoratif : il réveille le gras du beurre et du fromage. Ne le supprimez pas."
+  },
+  {
+   "id": "teglia-pommes-de-terre",
+   "title": "Teglia romaine pommes de terre, romarin et stracciatella",
+   "style": "Romaine en plaque",
+   "time": "26 h (30 min de travail)",
+   "yield": "1 plaque de 30 × 40 cm",
+   "date": "2026-11-30",
+   "intro": "Une pâte très hydratée, cuite en plaque, alvéolée comme une focaccia mais plus croustillante. On la coupe aux ciseaux et on la vend au poids.",
+   "ingredients": [
+    "500 g de farine à pain (12,5 à 13,5 % de protéines)",
+    "400 g d'eau (80 %), dont 50 g gardés pour le bassinage",
+    "13 g de sel, 15 g d'huile d'olive",
+    "1,5 g de levure sèche instantanée",
+    "2 pommes de terre Yukon Gold en tranches de 2 mm",
+    "125 g de stracciatella, romarin, fleur de sel"
+   ],
+   "steps": [
+    "Mélanger farine, levure et 350 g d'eau. Laisser reposer 20 minutes.",
+    "Ajouter le sel, puis le reste de l'eau en filet en pétrissant, et enfin l'huile. La pâte doit devenir brillante.",
+    "Faire 3 séries de rabats à 20 minutes d'intervalle, puis réfrigérer 24 h en bac huilé.",
+    "Verser sur une plaque généreusement huilée, étaler du bout des doigts sans écraser les bulles. Laisser lever 2 h.",
+    "Couvrir de pommes de terre trempées 10 minutes dans l'eau salée puis bien séchées. Ajouter le romarin et l'huile.",
+    "Cuire 18 à 22 minutes à 250 °C sur la sole la plus basse. Garnir de stracciatella à la sortie du four."
+   ],
+   "tip": "Les mains mouillées sont votre meilleur outil avec une pâte à 80 % : jamais de farine sur le plan de travail, sinon les bulles se referment."
+  },
+  {
+   "id": "detroit-cheddar",
+   "title": "Detroit au cheddar fort et pepperoni qui frise",
+   "style": "Detroit",
+   "time": "6 h (30 min de travail)",
+   "yield": "1 moule de 25 × 35 cm",
+   "date": "2026-11-30",
+   "intro": "Une version québécoise du carré de Detroit : le cheddar vieilli remplace la brick cheese américaine et forme une croûte de fromage caramélisée sur les bords.",
+   "ingredients": [
+    "350 g de farine à pain, 255 g d'eau (73 %), 8 g de sel, 2 g de levure instantanée",
+    "15 g de beurre fondu pour le moule",
+    "200 g de mozzarella pleine en dés + 150 g de cheddar fort 2 ans en dés",
+    "70 g de pepperoni à petit diamètre",
+    "250 ml de sauce tomate cuite à l'origan et à l'ail"
+   ],
+   "steps": [
+    "Mélanger tous les ingrédients de la pâte, laisser reposer 20 minutes, puis faire 2 séries de rabats.",
+    "Mettre la pâte dans le moule beurré. Après 1 h, l'étirer jusqu'aux coins. Laisser lever 3 à 4 h.",
+    "Poser le pepperoni directement sur la pâte, puis le fromage jusqu'à toucher les parois du moule.",
+    "Cuire 14 à 16 minutes à 260 °C sur la grille du bas.",
+    "Démouler avec une spatule en métal, puis verser la sauce chaude en deux bandes sur le dessus."
+   ],
+   "tip": "Le fromage doit absolument toucher le métal du moule : c'est là que se forme le bord croustillant et presque brûlé qui fait la réputation de la Detroit."
+  },
+  {
+   "id": "truite-fumee",
+   "title": "Pizza du Nord : truite fumée, crème à l'aneth et oignon mariné",
+   "style": "Napolitaine, garnie après cuisson",
+   "time": "30 min (avec pâte prête)",
+   "yield": "2 pizzas",
+   "date": "2026-11-30",
+   "intro": "La base cuit avec un peu de fromage, puis tout le reste se pose à froid. Le contraste chaud-froid fonctionne comme sur un bagel bien garni.",
+   "ingredients": [
+    "2 pâtons de 270 g",
+    "120 g de fior di latte, égouttée",
+    "150 g de truite fumée à froid",
+    "120 g de crème fraîche épaisse, 1 c. à soupe d'aneth haché, zeste de citron",
+    "1/2 oignon rouge mariné 30 minutes dans le vinaigre de cidre",
+    "Câpres, poivre noir, huile d'olive"
+   ],
+   "steps": [
+    "Mélanger la crème fraîche, l'aneth, le zeste et une pincée de sel. Réfrigérer.",
+    "Étirer le pâton, ajouter un filet d'huile et la fior di latte, puis cuire.",
+    "Laisser tiédir 1 minute, napper de crème à l'aneth par petites touches.",
+    "Disposer la truite en rubans, l'oignon mariné bien égoutté et quelques câpres. Poivrer généreusement."
+   ],
+   "tip": "Attendre une minute avant de garnir : sur une pizza brûlante, la crème fond et coule, et le poisson cuit."
+  }
+ ],
+ "techniques": [
+  {
+   "title": "Penser en pourcentages de boulanger",
+   "body": "Chaque ingrédient s'exprime en pourcentage du poids de la farine, qui vaut 100 %. Une pâte à 65 % contient 650 g d'eau pour 1 kg de farine. Ce langage permet de comparer les recettes et de les adapter à n'importe quelle quantité.",
+   "points": [
+    "Napolitaine : 58 à 68 %",
+    "New York : 60 à 65 %, avec 1 à 3 % d'huile",
+    "Detroit : 70 à 75 %",
+    "Romaine en plaque : 75 à 85 %"
+   ]
+  },
+  {
+   "title": "La fermentation froide, votre meilleure alliée",
+   "body": "Au réfrigérateur, la levure ralentit mais les enzymes continuent de transformer l'amidon en sucres et de développer les arômes. Résultat : une croûte plus dorée, plus goûteuse et plus digeste. Laisser la pâte reprendre à température ambiante avant de l'étirer.",
+   "points": [
+    "24 h : déjà une nette différence",
+    "48 h : le meilleur rapport goût et facilité",
+    "72 h : arômes plus prononcés, mais il faut une farine forte"
+   ]
+  },
+  {
+   "title": "Bouler serré",
+   "body": "Le boulage crée une peau tendue en surface qui retient le gaz et donne un rebord gonflé. Ramener les bords sous le pâton, puis le faire rouler sur le plan de travail en le pinçant dessous. Une surface lisse, sans déchirure, est le signe d'un bon boulage.",
+   "points": [
+    "Pâtons couverts pour éviter la croûte sèche",
+    "Assez d'espace entre eux pour gonfler",
+    "Si la pâte résiste, laisser reposer 15 minutes"
+   ]
+  },
+  {
+   "title": "Étirer sans rouleau",
+   "body": "Le rouleau chasse le gaz du rebord. Appuyer du bout des doigts du centre vers l'extérieur en laissant 1,5 cm intact, puis étirer en faisant passer la pâte d'une main à l'autre. La gravité fait le reste.",
+   "points": [
+    "Fariner avec de la semoule fine (rimacinata)",
+    "Un trou ? Pincer et continuer",
+    "Garnir vite, sur la pelle, pour éviter que la pâte colle"
+   ]
+  },
+  {
+   "title": "Cuire dans un four de maison",
+   "body": "Un four domestique ne dépasse pas 290 °C, loin des 450 °C d'un four à bois. On compense par la masse thermique : un acier de 6 mm stocke et transmet la chaleur bien mieux qu'une pierre. Placer l'acier près du gril pour cuire le dessus et le dessous en même temps.",
+   "points": [
+    "Préchauffer au moins 45 minutes",
+    "Gril à fond les 2 dernières minutes",
+    "Pâte un peu plus hydratée (66 à 70 %) pour compenser une cuisson plus longue"
+   ]
+  },
+  {
+   "title": "Ne pas cuire la sauce napolitaine",
+   "body": "Sur une pizza napolitaine, la tomate cuit une seule fois, dans le four. On écrase des tomates pelées à la main ou au moulin, avec seulement du sel. Une sauce déjà réduite devient terne et trop concentrée après la cuisson.",
+   "points": [
+    "Environ 80 g de sauce par pizza de 30 cm",
+    "Égoutter les tomates si elles sont très liquides",
+    "Basilic et huile après la cuisson, ou juste avant"
+   ]
+  }
+ ],
+ "flours": [
+  {
+   "type": "Farine 00 « pizzeria »",
+   "protein": "11,5 à 12,5 %",
+   "w": "W 260 à 320",
+   "use": "Napolitaine, fermentations de 24 à 72 h",
+   "hyd": "60 à 68 %"
+  },
+  {
+   "type": "Farine 0 / Manitoba",
+   "protein": "13 à 15 %",
+   "w": "W 330 à 400",
+   "use": "Longues maturations, coupée avec de la 00",
+   "hyd": "65 à 80 %"
+  },
+  {
+   "type": "Farine à pain canadienne",
+   "protein": "13 à 14 %",
+   "w": "Rarement indiqué",
+   "use": "New York, Detroit, teglia, four domestique",
+   "hyd": "62 à 80 %"
+  },
+  {
+   "type": "Farine tout usage canadienne",
+   "protein": "environ 12 à 13 %",
+   "w": "Rarement indiqué",
+   "use": "Correcte pour une pâte de 24 h",
+   "hyd": "60 à 66 %"
+  },
+  {
+   "type": "Semoule de blé dur rimacinata",
+   "protein": "12 à 13 %",
+   "w": "Non applicable",
+   "use": "Fariner la pelle, ou 10 à 20 % dans la pâte",
+   "hyd": "Non applicable"
+  },
+  {
+   "type": "Farine de blé entier",
+   "protein": "13 à 14 %",
+   "w": "Variable",
+   "use": "10 à 30 % pour le goût de noisette",
+   "hyd": "Ajouter 2 à 5 points d'eau"
+  }
+ ],
+ "flourNote": "Le W mesure la force d'une farine, c'est-à-dire sa capacité à retenir le gaz pendant une longue fermentation. Il figure surtout sur les sacs italiens. Pour les farines nord-américaines, fiez-vous au taux de protéines indiqué sur le tableau nutritionnel. Les valeurs ci-dessus sont des fourchettes habituelles.",
+ "yeasts": [
+  {
+   "type": "Levure fraîche",
+   "ratio": "3",
+   "note": "Pain de levure humide, se conserve 2 à 3 semaines au réfrigérateur. La référence des pizzerias italiennes."
+  },
+  {
+   "type": "Levure sèche active",
+   "ratio": "1,25",
+   "note": "Granules à réactiver dans un peu d'eau tiède (pas plus de 38 °C) pendant 10 minutes."
+  },
+  {
+   "type": "Levure sèche instantanée",
+   "ratio": "1",
+   "note": "Se mélange directement à la farine. La plus pratique et la plus stable à la maison."
+  },
+  {
+   "type": "Levain liquide",
+   "ratio": "15 à 25 % du poids de farine",
+   "note": "Plus d'acidité et de complexité. Fermentation moins prévisible : surveiller le volume plutôt que l'horloge."
+  }
+ ],
+ "yeastNote": "Colonne « équivalence » : quantité à utiliser pour remplacer 1 g de levure instantanée. Exemple : 1 g d'instantanée = 3 g de fraîche = 1,25 g de sèche active.",
+ "ingredients": [
+  {
+   "name": "Tomates",
+   "tip": "Des tomates pelées entières de bonne qualité, écrasées à la main. Les San Marzano DOP sont excellentes, mais beaucoup de tomates italiennes ou californiennes bien mûres font aussi bien. Méfiez-vous des mentions « style San Marzano » qui ne garantissent rien."
+  },
+  {
+   "name": "Fior di latte",
+   "tip": "La mozzarella de vache fraîche. Coupez-la la veille et laissez-la égoutter au réfrigérateur dans une passoire : moins d'eau, pas de pizza détrempée."
+  },
+  {
+   "name": "Mozzarella de bufflonne",
+   "tip": "Plus riche et plus acidulée, mais très humide. Ajoutez-la à mi-cuisson ou à la sortie du four plutôt qu'au début."
+  },
+  {
+   "name": "Mozzarella pleine faible humidité",
+   "tip": "Celle des pizzerias new-yorkaises et de la Detroit. Achetez-la en bloc et râpez-la vous-même : la version déjà râpée contient de l'amidon antiagglomérant qui gêne la fonte."
+  },
+  {
+   "name": "Huile d'olive",
+   "tip": "Une huile vierge extra fruitée en finition, à cru. Pour la cuisson, une huile plus neutre suffit."
+  },
+  {
+   "name": "Basilic",
+   "tip": "Ajouté avant cuisson, il noircit mais parfume la pizza. Ajouté après, il reste vert et frais. Les pizzaioli napolitains font souvent les deux."
+  },
+  {
+   "name": "Charcuteries",
+   "tip": "Le pepperoni à petit diamètre frise en cuisant et forme des coupelles croustillantes. Le prosciutto se pose toujours après la cuisson, sinon il durcit et devient salé."
+  },
+  {
+   "name": "Sel",
+   "tip": "Du sel fin de mer dans la pâte, pour qu'il se dissolve vite. Gardez la fleur de sel pour la finition des pizzas blanches."
+  }
+ ]
+}

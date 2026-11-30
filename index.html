@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Napoletana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a lively pizza news desk with a cook's practical depth
+   IDEA the printed label of an Italian tomato tin crossed with a pizzeria's daily menu sheet
+   PICTURE a large margherita seen from above, char-spotted, bleeding off the red band's edge
+   COLOUR tomato red field, white ground, basil green accent, warm charcoal ink; night = same tin under a dim kitchen light
+   TYPE Alfa Slab One (pizzeria signage) + Figtree
+   LAYOUT red band: name, intro and lead story left, pizza cropped right; phone stacks title, pizza, lead story */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100e);--ink:light-dark(#1d1512,#f6ede6);--soft:light-dark(#6b5a52,#c4b2a8);--red:light-dark(#c8281e,#a3201a);--red2:light-dark(#9e1c14,#7d1712);--basil:light-dark(#2e7d32,#7cc47f);--panel:light-dark(#fbf4ef,#221815);--line:light-dark(#ead9cf,#3a2a24);--on:#fff8f2}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);color:var(--red)}
+h3{font-size:21px;line-height:1.15}
+a{color:inherit}
+p{margin:0 0 12px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin:10px 0 24px}
+nav{position:sticky;top:0;z-index:5;background:var(--red2);color:var(--on)}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);max-width:none}
+.logo{flex:none;font-family:"Alfa Slab One",Georgia,serif;font-size:20px;text-decoration:none;white-space:nowrap;padding:12px 0}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;text-decoration:none;padding:12px 10px;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
+.links a:hover,.links a:focus-visible{border-color:var(--on);outline:none}
+.hero{background:var(--red);color:var(--on);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;min-height:min(78svh,640px)}
+.hero h1{font-size:clamp(52px,8vw,96px);color:var(--on)}
+.hero .intro{font-size:18px;max-width:34ch;margin:18px 0 26px;color:#ffe9de}
+.lead{background:var(--on);color:#1d1512;border-radius:6px;padding:18px 20px;max-width:520px;box-shadow:6px 6px 0 var(--red2)}
+.lead .k{font-weight:700;color:#c8281e;font-size:14px}
+.lead h3{margin:4px 0 8px}
+.lead p{font-size:15px;color:#4a3a33}
+.pie{position:relative;height:100%;min-height:420px}
+.pie svg{position:absolute;width:150%;max-width:none;height:auto;left:4%;top:50%;transform:translateY(-50%)}
+.spin{transform-origin:300px 300px;animation:spin 240s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}html{scroll-behavior:auto}}
+.meta{font-size:14px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{font:600 15px Figtree,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
+.chip:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--basil);outline-offset:2px}
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.item{border-top:2px solid var(--ink);padding:16px 0 22px}
+.item .top{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--soft);margin-bottom:6px}
+.tag{color:var(--basil);font-weight:700}
+.item h3{margin-bottom:8px}
+.item p{color:var(--ink)}
+.src{font-size:14px;font-weight:600;color:var(--red)}
+.calc{background:var(--panel)}
+.calc .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:22px;align-items:start}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form .full{grid-column:1/-1}
+input,select{font:16px Figtree,sans-serif;min-height:44px;padding:8px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+input[type=range]{padding:0;border:0;accent-color:var(--red);background:transparent}
+.presets{display:flex;flex-wrap:wrap;gap:8px;grid-column:1/-1}
+.out{background:var(--red);color:var(--on);border-radius:6px;padding:24px;position:sticky;top:76px}
+.out .total{font-size:15px;color:#ffe2d6;margin-bottom:14px}
+.rows{display:grid;gap:2px}
+.row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.25);padding:10px 0}
+.row b{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.out small{display:block;margin-top:14px;font-size:13px;color:#ffe2d6}
+.recipes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.rec{border:2px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column}
+.rec .style{color:var(--basil);font-weight:700;font-size:14px}
+.rec h3{margin:4px 0 10px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-bottom:12px}
+.facts span{white-space:nowrap}
+details summary{cursor:pointer;font-weight:700;color:var(--red);min-height:44px;display:flex;align-items:center}
+details ul,details ol{padding-left:20px;margin:6px 0 14px}
+details li{margin-bottom:6px}
+.tip{background:var(--panel);border-left:4px solid var(--basil);padding:12px 14px;font-size:15px;border-radius:0 6px 6px 0}
+.tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.tech article{border-top:6px solid var(--red);padding-top:14px}
+.tech ul{padding-left:18px;margin:8px 0 0;color:var(--soft);font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:start}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:14px;color:var(--soft);font-weight:600;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0}
+td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;vertical-align:top}
+td:first-child{font-weight:700}
+.note{font-size:15px;color:var(--soft);margin-top:14px}
+.ingr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
+.ingr div{border-top:1px solid var(--line);padding-top:12px}
+.ingr b{display:block;font-size:17px;margin-bottom:4px}
+footer{background:var(--red2);color:var(--on)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px}
+footer h2{color:var(--on);font-size:30px;margin-bottom:10px}
+footer p{color:#ffe2d6;font-size:15px}
+.lang{display:flex;flex:none;border:2px solid rgba(255,255,255,.6);border-radius:6px;overflow:hidden}
+.lang button{font:700 14px Figtree,sans-serif;min-height:36px;min-width:44px;padding:0 10px;border:0;background:transparent;color:var(--on);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--on);color:#9e1c14}
+.err{padding:20px;border:2px dashed var(--red);border-radius:6px}
+@media(max-width:900px){.tech{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.calc .grid,.recipes,.news,footer .wrap{grid-template-columns:minmax(0,1fr)}.out{position:static}}
+@media(max-width:600px){
+.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
+.htext{display:contents}.hero .intro{margin-bottom:8px}
+.pie{min-height:240px;order:2;margin:0 calc(-1*max(5vw,16px)) 18px;overflow:hidden}
+.pie svg{width:120%;left:-10%;top:-12%;transform:none}
+.leadbox{order:3}
+.tech,.ingr,.form{grid-template-columns:minmax(0,1fr)}
+.logo{font-size:17px}
+table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;color:var(--soft);text-align:left}.stack td:first-child{display:block;text-align:left;font-size:16px}.stack td:first-child::before{content:none}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Napoletana</a>
+  <div class="links">
+    <a href="#news" data-i="nNews"></a><a href="#calculator" data-i="nCalc"></a><a href="#recipes" data-i="nRec"></a><a href="#techniques" data-i="nTech"></a><a href="#flours" data-i="nFlour"></a><a href="#yeasts" data-i="nYeast"></a><a href="#ingredients" data-i="nIngr"></a>
+  </div>
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">FR</button><button type="button" data-l="en" lang="en">EN</button></div>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div class="htext">
+    <h1>Napoletana</h1>
+    <p class="intro" data-i="intro"></p>
+    <div class="leadbox" id="lead"></div>
+  </div>
+  <div class="pie" aria-hidden="true"><svg id="pizza" viewBox="0 0 600 600"></svg></div>
+</div></header>
+
+<main>
+<section class="band" id="news"><div class="wrap">
+  <h2 data-i="nNews"></h2>
+  <p class="lede" id="updated"></p>
+  <div class="chips" id="chips" role="group"></div>
+  <div class="news" id="newsList"></div>
+</div></section>
+
+<section class="band calc" id="calculator"><div class="wrap">
+  <h2 data-i="calcT"></h2>
+  <p class="lede" data-i="calcL"></p>
+  <div class="grid">
+    <div class="form">
+      <div class="presets" id="presets"></div>
+      <label><span data-i="lN"></span><input id="n" type="number" min="1" max="60" step="1" inputmode="numeric"></label>
+      <label><span data-i="lW"></span><input id="w" type="number" min="100" max="2000" step="10" inputmode="numeric"></label>
+      <label class="full"><span><span data-i="lH"></span> <span id="hv"></span></span><input id="h" type="range" min="55" max="85" step="1"></label>
+      <label><span data-i="lS"></span><input id="s" type="number" min="1.5" max="3.5" step="0.1" inputmode="decimal"></label>
+      <label><span data-i="lY"></span><select id="y"><option value="1" data-i="yI"></option><option value="1.25" data-i="yA"></option><option value="3" data-i="yF"></option></select></label>
+      <label class="full"><span data-i="lF"></span><select id="f"><option value="0.15" data-i="f8"></option><option value="0.2" data-i="f24"></option><option value="0.12" data-i="f48"></option><option value="0.08" data-i="f72"></option></select></label>
+    </div>
+    <div class="out" aria-live="polite">
+      <div class="total" id="total"></div>
+      <div class="rows" id="rows"></div>
+      <small data-i="calcN"></small>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="recipes"><div class="wrap">
+  <h2 data-i="recT"></h2>
+  <p class="lede" data-i="recL"></p>
+  <div class="recipes" id="recList"></div>
+</div></section>
+
+<section class="band calc" id="techniques"><div class="wrap">
+  <h2 data-i="nTech"></h2>
+  <p class="lede" data-i="techL"></p>
+  <div class="tech" id="tech"></div>
+</div></section>
+
+<section class="band" id="flours"><div class="wrap split">
+  <div>
+    <h2 data-i="flT"></h2>
+    <p class="lede" data-i="flL"></p>
+    <div class="scroll"><table class="stack" id="flourT"><thead><tr><th data-i="thF"></th><th data-i="thP"></th><th data-i="thW"></th><th data-i="thU"></th><th data-i="thH"></th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="flourNote"></p>
+  </div>
+  <div id="yeasts">
+    <h2 data-i="yeT"></h2>
+    <p class="lede" data-i="yeL"></p>
+    <div class="scroll"><table class="stack" id="yeastT"><thead><tr><th data-i="thY"></th><th data-i="thE"></th><th data-i="thK"></th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="yeastNote"></p>
+  </div>
+</div></section>
+
+<section class="band calc" id="ingredients"><div class="wrap">
+  <h2 data-i="inT"></h2>
+  <p class="lede" data-i="inL"></p>
+  <div class="ingr" id="ingr"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <div>
+    <h2 data-i="abT"></h2>
+    <p data-i="abP"></p>
+  </div>
+  <div>
+    <p id="foot"></p>
+    <p><a href="#top" data-i="back"></a></p>
+  </div>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u))?esc(u):'#';
+
+const T={
+fr:{nNews:'Actualités',nCalc:'Calculatrice',nRec:'Recettes',nTech:'Techniques',nFlour:'Farines',nYeast:'Levures',nIngr:'Ingrédients',
+intro:"L'actualité de la pizza dans le monde, des recettes originales et tout ce qu'il faut savoir sur la pâte, les farines et les levures.",
+newsL:'Les nouvelles des pizzerias, des chaînes et des compétitions, résumées et reliées à leur source.',upd:'Dernière mise à jour',all:'Tout',lead:'À la une',readAt:'Lire chez',src:'Source',none:'Aucune actualité dans cette catégorie.',
+calcT:'Calculatrice de pâte',calcL:"Choisissez un style, ajustez le nombre de pâtons et l'hydratation : les quantités se recalculent aussitôt.",lN:'Nombre de pâtons',lW:'Poids par pâton (g)',lH:'Hydratation :',lS:'Sel (%)',lY:'Levure',yI:'Sèche instantanée',yA:'Sèche active',yF:'Fraîche',lF:'Fermentation',f8:'8 h à température ambiante (environ 21 °C)',f24:'24 h au réfrigérateur',f48:'48 h au réfrigérateur',f72:'72 h au réfrigérateur',
+calcN:'Les quantités de levure sont des points de départ : ajustez selon la température de votre cuisine et la vitesse de levée observée.',balls:(n,w,t)=>`${n} pâton${n>1?'s':''} de ${w} g, soit ${t} g de pâte`,rF:'Farine',rW:'Eau',rS:'Sel',rY:'Levure',
+presets:['Napolitaine','New York','Detroit','Teglia romaine'],
+recT:'Recettes originales',recL:"Des recettes conçues pour la maison, de la pâte jusqu'à la garniture.",see:'Voir la recette',ing:'Ingrédients',steps:'Étapes',tip:'Astuce',
+techL:'Les gestes et les principes qui font la différence entre une bonne pizza et une grande pizza.',flT:'Les farines',flL:'Quelle farine choisir selon le style et la durée de fermentation.',yeT:'Les levures',yeL:"Équivalences et conseils d'emploi.",
+thF:'Farine',thP:'Protéines',thW:'Force',thU:'Usage',thH:'Hydratation',thY:'Levure',thE:'Équivalence',thK:'À savoir',inT:'Les ingrédients',inL:'Bien choisir et bien préparer ce qui va sur la pâte.',
+abT:'À propos',abP:"Napoletana est mis à jour automatiquement par Claude. Les actualités sont résumées dans nos propres mots, avec un lien vers l'article d'origine : consultez toujours la source pour les détails. Les recettes et les conseils sont originaux.",
+back:'Retour en haut',count:(n,r)=>`${n} actualités, ${r} recettes.`,err:"Le contenu n'a pas pu être chargé. Rechargez la page dans un instant.",filter:'Filtrer par sujet',loc:'fr-CA'},
+en:{nNews:'News',nCalc:'Calculator',nRec:'Recipes',nTech:'Technique',nFlour:'Flours',nYeast:'Yeasts',nIngr:'Ingredients',
+intro:'Pizza news from around the world, original recipes, and everything you need to know about dough, flour and yeast.',
+newsL:'News from pizzerias, chains and competitions, summarized and linked to the original source.',upd:'Last updated',all:'All',lead:'Top story',readAt:'Read at',src:'Source',none:'No news in this category.',
+calcT:'Dough calculator',calcL:'Pick a style, then adjust the number of dough balls and the hydration: quantities update instantly.',lN:'Number of dough balls',lW:'Weight per ball (g)',lH:'Hydration:',lS:'Salt (%)',lY:'Yeast',yI:'Instant dry',yA:'Active dry',yF:'Fresh',lF:'Fermentation',f8:'8 h at room temperature (about 21 °C)',f24:'24 h in the fridge',f48:'48 h in the fridge',f72:'72 h in the fridge',
+calcN:'Yeast amounts are a starting point: adjust to your kitchen temperature and how fast the dough rises.',balls:(n,w,t)=>`${n} dough ball${n>1?'s':''} of ${w} g, ${t} g of dough in total`,rF:'Flour',rW:'Water',rS:'Salt',rY:'Yeast',
+presets:['Neapolitan','New York','Detroit','Roman teglia'],
+recT:'Original recipes',recL:'Recipes designed for the home kitchen, from the dough to the toppings.',see:'See the recipe',ing:'Ingredients',steps:'Method',tip:'Tip',
+techL:'The skills and principles that separate a good pizza from a great one.',flT:'Flours',flL:'Which flour to choose for each style and fermentation time.',yeT:'Yeasts',yeL:'Conversions and how to use each one.',
+thF:'Flour',thP:'Protein',thW:'Strength',thU:'Best for',thH:'Hydration',thY:'Yeast',thE:'Equivalent',thK:'Good to know',inT:'Ingredients',inL:'Choosing and preparing what goes on the dough.',
+abT:'About',abP:'Napoletana is updated automatically by Claude. News items are summarized in our own words and link to the original article: always check the source for details. Recipes and tips are original.',
+back:'Back to top',count:(n,r)=>`${n} news items, ${r} recipes.`,err:'The content could not be loaded. Please reload the page in a moment.',filter:'Filter by topic',loc:'en-CA'}};
+
+let lang='fr';
+try{const s=localStorage.getItem('np-lang');lang=s||((navigator.language||'fr').toLowerCase().startsWith('en')?'en':'fr')}catch(e){}
+const t=k=>T[lang][k];
+const fmtDate=d=>{const x=new Date(String(d)+'T12:00:00');return isNaN(x)?esc(d):x.toLocaleDateString(t('loc'),{day:'numeric',month:'long',year:'numeric'})};
+
+/* Pizza drawing, seeded so it is the same on every visit */
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+{
+  let g='<defs><radialGradient id="cr" cx="45%" cy="40%" r="60%"><stop offset="70%" stop-color="#f2c27c"/><stop offset="100%" stop-color="#c98a3e"/></radialGradient><radialGradient id="sa" cx="42%" cy="38%" r="70%"><stop offset="0" stop-color="#d9452c"/><stop offset="1" stop-color="#a82a18"/></radialGradient></defs>';
+  g+='<ellipse cx="318" cy="322" rx="286" ry="286" fill="#000" opacity=".22"/><g class="spin"><circle cx="300" cy="300" r="282" fill="url(#cr)"/>';
+  for(let i=0;i<90;i++){const a=rnd()*6.283,r=248+rnd()*30,s=3+rnd()*9,x=(300+Math.cos(a)*r).toFixed(1),y=(300+Math.sin(a)*r).toFixed(1);g+=`<ellipse cx="${x}" cy="${y}" rx="${s.toFixed(1)}" ry="${(s*.7).toFixed(1)}" transform="rotate(${(a*57).toFixed(0)} ${x} ${y})" fill="#3b2216" opacity="${(.45+rnd()*.45).toFixed(2)}"/>`}
+  g+='<circle cx="300" cy="300" r="236" fill="url(#sa)"/>';
+  for(let i=0;i<60;i++){const a=rnd()*6.283,r=rnd()*226;g+=`<circle cx="${(300+Math.cos(a)*r).toFixed(1)}" cy="${(300+Math.sin(a)*r).toFixed(1)}" r="${(2+rnd()*5).toFixed(1)}" fill="#8f1f10" opacity=".35"/>`}
+  const blobs=[[210,190],[350,170],[440,280],[300,300],[180,330],[390,410],[260,440],[150,240],[330,390]];
+  for(const[x,y]of blobs)for(let k=0;k<5;k++){const dx=(rnd()-.5)*46,dy=(rnd()-.5)*40,r=18+rnd()*16;g+=`<circle cx="${(x+dx+2).toFixed(1)}" cy="${(y+dy+4).toFixed(1)}" r="${r.toFixed(1)}" fill="#e9cfa8"/>`}
+  for(const[x,y]of blobs){for(let k=0;k<5;k++){const dx=(rnd()-.5)*46,dy=(rnd()-.5)*40,r=17+rnd()*15;g+=`<circle cx="${(x+dx).toFixed(1)}" cy="${(y+dy).toFixed(1)}" r="${r.toFixed(1)}" fill="#fbf4e6"/>`}g+=`<circle cx="${x+6}" cy="${y-8}" r="5" fill="#c67a2c" opacity=".55"/>`}
+  for(const[x,y,r]of[[260,240,20],[410,220,-40],[230,390,70],[350,350,130],[460,360,-10],[300,180,95]])g+=`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0,-34 C22,-20 22,18 0,34 C-22,18 -22,-20 0,-34Z" fill="#256b2a"/><path d="M0,-34 C22,-20 22,18 0,34Z" fill="#2f8a34"/><path d="M0,-28 L0,30" stroke="#6fb872" stroke-width="2"/></g>`;
+  for(let i=0;i<8;i++){const a=rnd()*6.283,r=rnd()*200;g+=`<ellipse cx="${(300+Math.cos(a)*r).toFixed(1)}" cy="${(300+Math.sin(a)*r).toFixed(1)}" rx="${(6+rnd()*8).toFixed(1)}" ry="3" fill="#fff6c8" opacity=".35"/>`}
+  $('pizza').innerHTML=g+'</g>';
+}
+
+/* Dough calculator */
+const presets=[{n:6,w:270,h:65,s:2.8,f:'0.12'},{n:3,w:450,h:62,s:2.2,f:'0.12'},{n:1,w:620,h:73,s:2.3,f:'0.15'},{n:1,w:930,h:80,s:2.6,f:'0.2'}];
+const ids=['n','w','h','s','y','f'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('pd-calc')||'{}')}catch(e){}
+const st=Object.assign({},presets[0],{y:'1'},saved);
+for(const k of ids)$(k).value=st[k];
+const g1=v=>v<10?v.toLocaleString(t('loc'),{minimumFractionDigits:1,maximumFractionDigits:1}):Math.round(v).toLocaleString(t('loc'));
+const calc=()=>{
+  const n=Math.max(1,+$('n').value||1),w=Math.max(50,+$('w').value||250),hp=+$('h').value,h=hp/100,s=(+$('s').value||2.5)/100,yr=+$('f').value/100*(+$('y').value);
+  const total=n*w,flour=total/(1+h+s+yr);
+  $('hv').textContent=hp+' %';
+  $('total').textContent=t('balls')(n,w,g1(total));
+  const rows=[[t('rF'),flour],[t('rW'),flour*h],[t('rS'),flour*s],[t('rY')+' '+$('y').selectedOptions[0].textContent.toLowerCase(),flour*yr]];
+  $('rows').innerHTML=rows.map(([k,v])=>`<div class="row"><span>${esc(k)}</span><b>${g1(v)} g</b></div>`).join('');
+  $('presets').innerHTML=presets.map((p,i)=>`<button type="button" class="chip" data-p="${i}" aria-pressed="${p.n==n&&p.w==w&&p.h==hp&&p.s==+$('s').value&&p.f==$('f').value}">${esc(t('presets')[i])}</button>`).join('');
+  try{const o={};for(const k of ids)o[k]=$(k).value;localStorage.setItem('pd-calc',JSON.stringify(o))}catch(e){}
+};
+$('presets').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=presets[+b.dataset.p];for(const k of['n','w','h','s','f'])$(k).value=p[k];calc()});
+for(const k of ids)$(k).addEventListener('input',calc);
+
+/* Content */
+const cache={};let cur='*';
+const render=d=>{
+  const news=(d.news||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  const L=news[0];
+  $('lead').innerHTML=L?`<div class="lead"><div class="k">${esc(t('lead'))} · ${fmtDate(L.date)}</div><h3>${esc(L.title)}</h3><p>${esc(L.summary)}</p><a class="src" href="${safeUrl(L.url)}" target="_blank" rel="noopener">${esc(t('readAt'))} ${esc(L.source)}</a></div>`:'';
+  const upd=d.meta&&d.meta.updated?fmtDate(d.meta.updated):'';
+  $('updated').textContent=t('newsL')+(upd?` ${t('upd')} : ${upd}.`.replace(' :',lang==='en'?':':' :'):'');
+  $('foot').textContent=(upd?`${t('upd')}${lang==='en'?':':' :'} ${upd}. `:'')+t('count')(news.length,(d.recipes||[]).length);
+  const tags=[...new Set(news.map(n=>n.tag).filter(Boolean))];
+  if(cur!=='*'&&!tags.includes(cur))cur='*';
+  const drawNews=()=>{
+    $('chips').innerHTML=[['*',t('all')],...tags.map(x=>[x,x])].map(([v,l])=>`<button type="button" class="chip" data-t="${esc(v)}" aria-pressed="${v===cur}">${esc(l)}</button>`).join('');
+    const list=news.filter(n=>cur==='*'||n.tag===cur);
+    $('newsList').innerHTML=list.map(n=>`<article class="item"><div class="top"><span class="tag">${esc(n.tag)}</span><span>${fmtDate(n.date)}</span></div><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p><a class="src" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${esc(t('src'))}${lang==='en'?':':' :'} ${esc(n.source)}</a></article>`).join('')||`<p>${esc(t('none'))}</p>`;
+  };
+  $('chips').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;cur=b.dataset.t;drawNews()};
+  drawNews();
+  $('recList').innerHTML=(d.recipes||[]).map(r=>`<article class="rec"><div class="style">${esc(r.style)}</div><h3>${esc(r.title)}</h3><div class="facts"><span>${esc(r.time)}</span><span>${esc(r.yield)}</span></div><p>${esc(r.intro)}</p><details><summary>${esc(t('see'))}</summary><h4>${esc(t('ing'))}</h4><ul>${(r.ingredients||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ul><h4>${esc(t('steps'))}</h4><ol>${(r.steps||[]).map(i=>`<li>${esc(i)}</li>`).join('')}</ol>${r.tip?`<div class="tip"><b>${esc(t('tip'))} :</b> ${esc(r.tip)}</div>`.replace(' :</b>',lang==='en'?':</b>':' :</b>'):''}</details></article>`).join('');
+  $('tech').innerHTML=(d.techniques||[]).map(x=>`<article><h3>${esc(x.title)}</h3><p>${esc(x.body)}</p><ul>${(x.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul></article>`).join('');
+  const h=[...document.querySelectorAll('#flourT th')].map(e=>e.textContent),hy=[...document.querySelectorAll('#yeastT th')].map(e=>e.textContent);
+  $('flourT').tBodies[0].innerHTML=(d.flours||[]).map(f=>[f.type,f.protein,f.w,f.use,f.hyd].map((v,i)=>`<td data-l="${esc(h[i])}">${esc(v)}</td>`).join('')).map(r=>`<tr>${r}</tr>`).join('');
+  $('flourNote').textContent=d.flourNote||'';
+  $('yeastT').tBodies[0].innerHTML=(d.yeasts||[]).map(y=>[y.type,y.ratio,y.note].map((v,i)=>`<td data-l="${esc(hy[i])}">${esc(v)}</td>`).join('')).map(r=>`<tr>${r}</tr>`).join('');
+  $('yeastNote').textContent=d.yeastNote||'';
+  $('ingr').innerHTML=(d.ingredients||[]).map(i=>`<div><b>${esc(i.name)}</b>${esc(i.tip)}</div>`).join('');
+};
+const load=()=>{
+  if(cache[lang])return render(cache[lang]);
+  const l=lang;
+  fetch(`content.${l}.json`,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{cache[l]=d;if(l===lang)render(d)}).catch(()=>{$('newsList').innerHTML=`<p class="err">${esc(t('err'))}</p>`});
+};
+const setLang=l=>{
+  lang=l==='en'?'en':'fr';
+  document.documentElement.lang=lang;
+  try{localStorage.setItem('np-lang',lang)}catch(e){}
+  for(const e of document.querySelectorAll('[data-i]'))e.textContent=t(e.dataset.i);
+  $('chips').setAttribute('aria-label',t('filter'));
+  for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',String(b.dataset.l===lang));
+  calc();load();
+};
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b)setLang(b.dataset.l)});
+setLang(lang);
+}
+</script>
+</body>
+</html>
