@@ -291,7 +291,7 @@ def recipe(lang, r, d, alt_r):
         "recipeInstructions": [{"@type": "HowToStep", "text": s} for s in r.get("steps", [])],
         "url": f"{SITE}{recipe_path(lang, r)}",
     })
-    title = f"{r['title']} : {t['suffix']}" if lang == "fr" else f"{r['title']}: {t['suffix']}"
+    title = f"{r['title']} | Napoletana"
     return page(lang, title, clip(r["intro"]), recipe_path(lang, r), recipe_path("en" if lang == "fr" else "fr", alt_r), body, ld)
 
 
