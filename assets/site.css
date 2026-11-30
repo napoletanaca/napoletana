@@ -230,3 +230,21 @@ footer .legal p{font-size:14px;margin:0;color:#ffd9cc}
 .icard{grid-template-columns:96px minmax(0,1fr)}
 .icard .ill{width:96px;height:96px}
 @media(max-width:600px){.icard{grid-template-columns:72px minmax(0,1fr)}.icard .ill{width:72px;height:72px}}
+.ticker{display:flex;align-items:stretch;background:#5e100b;color:var(--on);font-size:15px;border-bottom:1px solid rgba(255,255,255,.12);overflow:hidden}
+.tlabel{flex:none;display:flex;align-items:center;gap:8px;padding:0 16px 0 max(5vw,16px);background:#1f6b3a;font-weight:700;white-space:nowrap;position:relative;z-index:1}
+.tlabel::before{content:"";width:8px;height:8px;border-radius:50%;background:#ffd36b;animation:tblink 1.6s ease-in-out infinite}
+@keyframes tblink{50%{opacity:.25}}
+.tview{flex:1;display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.ttrack{flex:none;display:flex;list-style:none;margin:0;padding:0;animation:tscroll 70s linear infinite}
+.ticker:hover .ttrack,.ticker:focus-within .ttrack,.ticker.paused .ttrack{animation-play-state:paused}
+@keyframes tscroll{to{transform:translateX(-100%)}}
+.ttrack li{display:flex;align-items:center;white-space:nowrap}
+.ttrack li::after{content:"";width:5px;height:5px;border-radius:50%;background:#ffcfbf;margin:0 22px;opacity:.7}
+.ttrack a{display:flex;align-items:center;gap:10px;min-height:42px;text-decoration:none;color:var(--on)}
+.ttrack a:hover,.ttrack a:focus-visible{text-decoration:underline;outline:none}
+.ttag{font-size:12px;font-weight:700;color:#ffd36b;text-transform:none}
+.tbtn{flex:none;width:44px;border:0;background:#4a0c08;color:var(--on);cursor:pointer;font-size:11px;letter-spacing:-1px}
+.tbtn:hover,.tbtn:focus-visible{background:#7d1712;outline:none}
+@media(prefers-reduced-motion:reduce){.ttrack{animation:none}.tview{overflow-x:auto}.ttrack[aria-hidden]{display:none}.tlabel::before{animation:none}.tbtn{display:none}}
+.tshort{display:none}
+@media(max-width:600px){.ticker{font-size:14px}.tlabel{padding:0 10px 0 16px}.tlong{display:none}.tshort{display:inline}}

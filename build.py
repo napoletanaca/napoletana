@@ -40,6 +40,7 @@ T = {
         "tomT": "Les tomates", "cheT": "Les fromages", "keep": "À retenir",
         "specTemp": "Température", "specTime": "Cuisson", "specPre": "Préchauffage",
         "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
+        "tickT": "Dernières nouvelles", "tickS": "Infos", "tickPause": "Mettre le défilement en pause", "tickPlay": "Reprendre le défilement",
         "sOpen": "Rechercher", "sPh": "Recette, fromage, farine, nouvelle…", "sClose": "Fermer", "sNone": "Aucun résultat pour cette recherche.", "sHint": "Tapez au moins 2 lettres.",
         "kinds": {"news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
@@ -75,6 +76,7 @@ T = {
         "tomT": "Tomatoes", "cheT": "Cheeses", "keep": "Key points",
         "specTemp": "Temperature", "specTime": "Bake time", "specPre": "Preheat",
         "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
+        "tickT": "Latest news", "tickS": "News", "tickPause": "Pause the ticker", "tickPlay": "Resume the ticker",
         "sOpen": "Search", "sPh": "Recipe, cheese, flour, news…", "sClose": "Close", "sNone": "No results for this search.", "sHint": "Type at least 2 letters.",
         "kinds": {"news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
         "title": "Napoletana: world pizza news, recipes and technique",
@@ -245,7 +247,13 @@ def home(lang, d, alt_d):
     presets = "".join(f'<button type="button" class="chip" data-p="{i}">{e(p)}</button>' for i, p in enumerate(t["presets"]))
     opt = lambda o: "".join(f'<option value="{v}">{e(l)}</option>' for v, l in o)
     upd = fdate(d["meta"]["updated"], lang) if d.get("meta", {}).get("updated") else ""
-    body = f"""<header class="hero band home" id="top"><div class="wrap">
+    tick_items = "".join(
+        f'<li><a href="{url_ok(n["url"])}" target="_blank" rel="noopener"><span class="ttag">{e(n.get("tag"))}</span>{e(n["title"])}</a></li>'
+        for n in news[:10])
+    ticker = (f'<div class="ticker" role="region" aria-label="{e(t["tickT"])}"><span class="tlabel"><span class="tlong">{e(t["tickT"])}</span><span class="tshort" aria-hidden="true">{e(t["tickS"])}</span></span>'
+              f'<div class="tview"><ul class="ttrack">{tick_items}</ul><ul class="ttrack" aria-hidden="true">{tick_items.replace("<a ", "<a tabindex=\"-1\" ")}</ul></div>'
+              f'<button type="button" class="tbtn" id="tbtn" aria-pressed="false" data-pause="{e(t["tickPause"])}" data-play="{e(t["tickPlay"])}" aria-label="{e(t["tickPause"])}"><span aria-hidden="true">❚❚</span></button></div>')
+    body = ticker + f"""<header class="hero band home" id="top"><div class="wrap">
   <div class="htext">
     <h1 class="brand">Napoletana</h1>
     <p class="intro">{e(t['intro'])}</p>

@@ -161,4 +161,8 @@ if(scene){
   g+='</g>';
   scene.innerHTML=g;
 }
+
+/* News ticker: pause button */
+const tb=$('tbtn');
+if(tb){const tk=tb.closest('.ticker');tb.addEventListener('click',()=>{const p=tk.classList.toggle('paused');tb.setAttribute('aria-pressed',String(p));tb.setAttribute('aria-label',p?tb.dataset.play:tb.dataset.pause);tb.firstElementChild.textContent=p?'▶':'❚❚'})}
 }
