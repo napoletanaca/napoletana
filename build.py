@@ -37,6 +37,8 @@ T = {
         "tomT": "Les tomates", "cheT": "Les fromages", "keep": "À retenir",
         "specTemp": "Température", "specTime": "Cuisson", "specPre": "Préchauffage",
         "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
+        "sOpen": "Rechercher", "sPh": "Recette, fromage, farine, nouvelle…", "sClose": "Fermer", "sNone": "Aucun résultat pour cette recherche.", "sHint": "Tapez au moins 2 lettres.",
+        "kinds": {"news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
         "intro": "L'actualité de la pizza dans le monde, des recettes originales et tout ce qu'il faut savoir sur la pâte, les farines et les levures.",
         "newsL": "Les nouvelles des pizzerias, des chaînes et des compétitions, résumées et reliées à leur source.",
@@ -70,6 +72,8 @@ T = {
         "tomT": "Tomatoes", "cheT": "Cheeses", "keep": "Key points",
         "specTemp": "Temperature", "specTime": "Bake time", "specPre": "Preheat",
         "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
+        "sOpen": "Search", "sPh": "Recipe, cheese, flour, news…", "sClose": "Close", "sNone": "No results for this search.", "sHint": "Type at least 2 letters.",
+        "kinds": {"news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
         "title": "Napoletana: world pizza news, recipes and technique",
         "intro": "Pizza news from around the world, original recipes, and everything you need to know about dough, flour and yeast.",
         "newsL": "News from pizzerias, chains and competitions, summarized and linked to the original source.",
@@ -180,7 +184,12 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 <nav><div class="wrap">
   <a class="logo brand" href="{home_path(lang)}">Napoletana</a>
   <div class="links">{nav_links}</div>
+  <button type="button" class="sbtn" id="sbtn" aria-label="{e(t['sOpen'])}" aria-expanded="false" aria-controls="spanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   {switch}
+</div>
+<div class="spanel" id="spanel" hidden data-index="/search.{lang}.json?v={SEARCH_V.get(lang, '')}" data-none="{e(t['sNone'])}" data-hint="{e(t['sHint'])}">
+  <div class="wrap"><div class="sform"><label class="sr" for="sq">{e(t['sOpen'])}</label><input id="sq" type="search" autocomplete="off" placeholder="{e(t['sPh'])}"><button type="button" class="sclose" id="sclose">{e(t['sClose'])}</button></div>
+  <p class="shint" id="shint" aria-live="polite"></p><ol class="sres" id="sres"></ol></div>
 </div></nav>
 {body}
 <footer class="band"><div class="wrap">
@@ -321,6 +330,35 @@ def recipe(lang, r, d, alt_r):
     return page(lang, title, clip(r["intro"]), recipe_path(lang, r), recipe_path("en" if lang == "fr" else "fr", alt_r), body, ld)
 
 
+SEARCH_V = {}
+
+
+def search_index(lang, d):
+    t = T[lang]
+    k = t["kinds"]
+    out = []
+    add = lambda kind, title, text, url, ext=False: out.append({"k": k[kind], "t": str(title), "x": " ".join(str(text).split()), "u": url, "e": ext})
+    for n in sorted(d.get("news", []), key=lambda n: str(n.get("date", "")), reverse=True):
+        add("news", n["title"], f'{n.get("summary", "")} {n.get("source", "")} {n.get("tag", "")} {fdate(n.get("date"), lang)}', n["url"] if str(n.get("url", "")).startswith("https://") else home_path(lang) + "#news", True)
+    for r in d.get("recipes", []):
+        add("recipe", r["title"], f'{r.get("style", "")} {r.get("intro", "")} {" ".join(r.get("ingredients", []))} {r.get("tip", "")}', recipe_path(lang, r))
+    for x in d.get("techniques", []):
+        add("tech", x["title"], f'{x.get("body", "")} {" ".join(x.get("points", []))}', home_path(lang) + "#techniques")
+    subs = [a for _, a in next(m[2] for m in t["menu"] if m[1] == t["ingPath"])]
+    for kind, key, anchor in (("tomato", "tomatoes", subs[0]), ("cheese", "cheeses", subs[1])):
+        for i in d.get(key, {}).get("items", []):
+            add(kind, i["name"], i["tip"], f'{t["ingPath"]}#{anchor}')
+    for f in d.get("flours", []):
+        add("flour", f["type"], f'{f.get("protein", "")} {f.get("use", "")} {f.get("hyd", "")}', f'{t["ingPath"]}#{subs[2]}')
+    for y in d.get("yeasts", []):
+        add("yeast", y["type"], y.get("note", ""), f'{t["ingPath"]}#{subs[3]}')
+    for i in d.get("ingredients", []):
+        add("ingr", i["name"], i["tip"], f'{t["ingPath"]}#{t["otherId"]}')
+    for b in d.get("baking", []):
+        add("bake", b["title"], f'{b.get("intro", "")} {b.get("temp", "")} {" ".join(b.get("points", []))} {b.get("tip", "")}', f'{t["bakePath"]}#{b["id"]}')
+    return out
+
+
 def subpage_header(lang, title, lead, chips):
     t = T[lang]
     return f"""<header class="hero band small" id="top"><div class="wrap">
@@ -442,6 +480,11 @@ def main():
         d = data[l]
         upd = fdate(d["meta"]["updated"], l)
         FOOT[l] = f"{e(T[l]['upd'])} {upd}. {e(T[l]['count'](len(d['news']), len(d['recipes'])))}"
+
+    for l in LANGS:
+        txt = json.dumps(search_index(l, data[l]), ensure_ascii=False, separators=(",", ":"))
+        SEARCH_V[l] = hashlib.sha1(txt.encode("utf-8")).hexdigest()[:8]
+        write(f"/search.{l}.json", txt)
 
     for l in LANGS:
         other = "en" if l == "fr" else "fr"

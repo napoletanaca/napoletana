@@ -170,3 +170,21 @@ a.chip:hover,a.chip:focus-visible{border-color:var(--red);outline:none}
 @media(max-width:600px){html{scroll-padding-top:150px}.side{top:150px}}
 .hero .intro{font-family:"EB Garamond",Garamond,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(20px,2.1vw,23px);line-height:1.4;max-width:36ch}
 .choose p{font-family:"EB Garamond",Garamond,Georgia,serif;font-style:italic;font-size:21px;line-height:1.4}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sbtn{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:40px;border:0;border-radius:6px;background:transparent;color:var(--on);cursor:pointer}
+.sbtn:hover,.sbtn[aria-expanded=true]{background:rgba(255,255,255,.16)}
+.sbtn:focus-visible,.sclose:focus-visible{outline:3px solid var(--on);outline-offset:1px}
+.spanel{background:var(--bg);color:var(--ink);border-bottom:4px solid var(--red);box-shadow:0 12px 24px rgba(0,0,0,.18);max-height:min(70vh,640px);overflow-y:auto}
+.spanel .wrap{display:block;padding:18px max(5vw,16px) 20px;max-width:900px}
+.sform{display:flex;gap:10px}
+.sform input{flex:1;font-size:18px;min-height:50px;border-color:var(--red)}
+.sclose{font:600 15px Figtree,sans-serif;min-height:50px;padding:0 16px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+.shint{margin:10px 0 0;color:var(--soft);font-size:15px}
+.shint:empty{display:none}
+.sres{list-style:none;margin:8px 0 0;padding:0}
+.sres a{display:grid;gap:2px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.sres a:hover,.sres a:focus-visible{background:var(--panel);outline:none}
+.sres .sk{font-size:13px;font-weight:700;color:var(--basil)}
+.sres b{font-size:17px}
+.sres .sx{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.sbtn{margin-left:auto}.sbtn+.lang{margin-left:0}}

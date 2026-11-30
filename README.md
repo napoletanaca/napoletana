@@ -11,7 +11,7 @@ Site bilingue (FR/EN) sur l'actualité mondiale de la pizza : https://napoletana
   python3 build.py
   ```
 
-- Fichiers générés (ne pas modifier à la main) : `index.html` (choix de langue), `fr/` (accueil, `ingredients/`, `cuisson/`, `recettes/`), `en/` (accueil, `ingredients/`, `baking/`, `recipes/`), `404.html`, `sitemap.xml`, `robots.txt`.
+- Fichiers générés (ne pas modifier à la main) : `index.html` (choix de langue), `fr/` (accueil, `ingredients/`, `cuisson/`, `recettes/`), `en/` (accueil, `ingredients/`, `baking/`, `recipes/`), `404.html`, `sitemap.xml`, `robots.txt`, `search.fr.json`, `search.en.json` (index du moteur de recherche).
 - `assets/site.css`, `assets/site.js` : apparence, dessin de la pizza, filtre des actualités et calculatrice de pâte.
 - `CNAME` : domaine personnalisé.
 
