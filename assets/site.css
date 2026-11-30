@@ -206,3 +206,7 @@ a.chip:hover,a.chip:focus-visible{border-color:var(--red);outline:none}
 @media(max-width:600px){.pie.scene{margin:0 calc(-1*max(5vw,16px)) 18px;min-height:300px;order:2}}
 @media(min-width:601px){.hero.home{padding-bottom:0}.hero.home .htext{padding-bottom:clamp(28px,4vw,64px)}.hero.home .pie.scene{margin-bottom:0}}
 @media(min-width:601px){.hero.home .pie.scene{margin-top:0}}
+.hero.home .pie.scene{overflow:visible}
+.hero.home .pie.scene svg{overflow:visible}
+.hero.home .htext{position:relative;z-index:1}
+@media(max-width:600px){.hero.home .pie.scene,.hero.home .pie.scene svg{overflow:hidden}}

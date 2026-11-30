@@ -109,12 +109,14 @@ if(scene){
   g+='<g mask="url(#fadel)"><g mask="url(#fade)">';
   for(let x=0;x<=600;x+=38)g+=`<path d="M${x} 0V318" stroke="#b5231a" stroke-width="1.5"/>`;
   for(let y=0;y<=318;y+=38)g+=`<path d="M0 ${y}H600" stroke="#b5231a" stroke-width="1.5"/>`;
-  g+='<rect x="0" y="318" width="600" height="134" fill="#1f6b3a"/>';
-  for(let x=0;x<=600;x+=34)for(let y=322;y<452;y+=34){g+=`<rect x="${x+2}" y="${y}" width="30" height="30" rx="2" fill="#24794a"/><path d="M${x+17} ${y+5}l10 10-10 10-10-10Z" fill="#2f8a57"/>`}
-  g+='<rect x="0" y="312" width="600" height="8" fill="#e9e0cf"/><rect x="0" y="320" width="600" height="3" fill="#174f2b"/>';
+
   g+='<rect x="40" y="150" width="190" height="9" rx="2" fill="#8c1a12"/>';
   [[52,92,14,'#2f6b3a'],[72,104,16,'#7d1712'],[94,84,13,'#1f5a30'],[116,110,12,'#9a1e15'],[136,96,15,'#3b7d45'],[160,118,12,'#8c1a12'],[180,100,14,'#2f6b3a'],[202,112,13,'#7d1712']].forEach(([x,y,w,c])=>{g+=`<path d="M${x} 150V${y+20}q0-8 ${w*.3}-12V${y}h${w*.4}v${8}q${w*.3} 4 ${w*.3}12V150Z" fill="${c}"/><path d="M${x+3} 146V${y+24}" stroke="#d9473a" stroke-width="1.5" opacity=".5"/>`});
   g+='</g></g>';
+  /* green majolica tiles: run across the whole band, behind the text column too */
+  g+='<rect x="-1600" y="318" width="2300" height="134" fill="#1f6b3a"/>';
+  for(let x=-1598;x<=640;x+=34)for(let y=322;y<452;y+=34){g+=`<rect x="${x}" y="${y}" width="30" height="30" rx="2" fill="#24794a"/><path d="M${x+15} ${y+5}l10 10-10 10-10-10Z" fill="#2f8a57"/>`}
+  g+='<rect x="-1600" y="312" width="2300" height="8" fill="#e9e0cf"/><rect x="-1600" y="320" width="2300" height="3" fill="#174f2b"/><rect x="-1600" y="450" width="2300" height="4" fill="#174f2b"/>';
   /* floor */
   g+='<rect x="0" y="452" width="620" height="160" fill="#ad2219" mask="url(#fadel)"/>';
   /* oven */
