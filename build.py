@@ -20,7 +20,16 @@ FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="p
 T = {
     "fr": {
         "dir": "recettes", "locale": "fr_CA",
-        "nav": [("news", "Actualités"), ("calculator", "Calculatrice"), ("recipes", "Recettes"), ("techniques", "Techniques"), ("flours", "Farines"), ("yeasts", "Levures"), ("ingredients", "Ingrédients")],
+        "menu": [("Actualités", "/fr/#news", []), ("Recettes", "/fr/#recipes", []),
+                 ("Ingrédients", "/fr/ingredients/", [("Tomates", "tomates"), ("Fromages", "fromages"), ("Farines", "farines"), ("Levures", "levures")]),
+                 ("Cuisson", "/fr/cuisson/", [("Bois", "bois"), ("Électrique", "electrique"), ("Gaz", "gaz")]),
+                 ("Techniques", "/fr/#techniques", [])],
+        "ingPath": "/fr/ingredients/", "bakePath": "/fr/cuisson/", "otherId": "autres", "otherT": "Huile, basilic et autres",
+        "ingPageT": "Ingrédients", "ingPageL": "Tomates, fromages, farines et levures : bien les choisir et bien les préparer.",
+        "bakePageT": "Cuisson", "bakePageL": "Four à bois, électrique ou au gaz : températures, temps de cuisson et gestes pour chaque type de four.",
+        "tomT": "Les tomates", "cheT": "Les fromages", "keep": "À retenir",
+        "specTemp": "Température", "specTime": "Cuisson", "specPre": "Préchauffage",
+        "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
         "intro": "L'actualité de la pizza dans le monde, des recettes originales et tout ce qu'il faut savoir sur la pâte, les farines et les levures.",
         "newsL": "Les nouvelles des pizzerias, des chaînes et des compétitions, résumées et reliées à leur source.",
@@ -44,7 +53,16 @@ T = {
     },
     "en": {
         "dir": "recipes", "locale": "en_CA",
-        "nav": [("news", "News"), ("calculator", "Calculator"), ("recipes", "Recipes"), ("techniques", "Technique"), ("flours", "Flours"), ("yeasts", "Yeasts"), ("ingredients", "Ingredients")],
+        "menu": [("News", "/en/#news", []), ("Recipes", "/en/#recipes", []),
+                 ("Ingredients", "/en/ingredients/", [("Tomatoes", "tomatoes"), ("Cheeses", "cheeses"), ("Flours", "flours"), ("Yeasts", "yeasts")]),
+                 ("Baking", "/en/baking/", [("Wood-fired", "wood"), ("Electric", "electric"), ("Gas", "gas")]),
+                 ("Technique", "/en/#techniques", [])],
+        "ingPath": "/en/ingredients/", "bakePath": "/en/baking/", "otherId": "other", "otherT": "Oil, basil and more",
+        "ingPageT": "Ingredients", "ingPageL": "Tomatoes, cheeses, flours and yeasts: how to choose them and how to prepare them.",
+        "bakePageT": "Baking", "bakePageL": "Wood-fired, electric or gas: temperatures, baking times and technique for each kind of oven.",
+        "tomT": "Tomatoes", "cheT": "Cheeses", "keep": "Key points",
+        "specTemp": "Temperature", "specTime": "Bake time", "specPre": "Preheat",
+        "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
         "title": "Napoletana: world pizza news, recipes and technique",
         "intro": "Pizza news from around the world, original recipes, and everything you need to know about dough, flour and yeast.",
         "newsL": "News from pizzerias, chains and competitions, summarized and linked to the original source.",
@@ -118,7 +136,14 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
     other = "en" if lang == "fr" else "fr"
     alts = {lang: path, other: alt_path}
     t = T[lang]
-    nav_links = "".join(f'<a href="{home_path(lang) if path != home_path(lang) else ""}#{i}">{e(l)}</a>' for i, l in t["nav"])
+    nav_links = ""
+    for label, href, subs in t["menu"]:
+        if subs:
+            items = "".join(f'<a href="{href}#{a}">{e(l)}</a>' for l, a in subs)
+            nav_links += f'<div class="dd"><a href="{href}" aria-haspopup="true">{e(label)}</a><div class="sub">{items}</div></div>'
+        else:
+            nav_links += f'<a href="{href}">{e(label)}</a>'
+
     switch = (f'<div class="lang" role="group" aria-label="Langue / Language">'
               + "".join(f'<span lang="{x}" aria-current="true">{x.upper()}</span>' if x == lang else f'<a href="{alts[x]}" lang="{x}" hreflang="{x}" data-setlang="{x}">{x.upper()}</a>' for x in LANGS)
               + "</div>")
@@ -190,7 +215,12 @@ def home(lang, d, alt_d):
     th = lambda hs: "".join(f"<th>{e(h)}</th>" for h in hs)
     flours = "".join("<tr>" + "".join(f'<td data-l="{e(t["flH"][i])}">{e(v)}</td>' for i, v in enumerate([f["type"], f["protein"], f["w"], f["use"], f["hyd"]])) + "</tr>" for f in d.get("flours", []))
     yeasts = "".join("<tr>" + "".join(f'<td data-l="{e(t["yeH"][i])}">{e(v)}</td>' for i, v in enumerate([y["type"], y["ratio"], y["note"]])) + "</tr>" for y in d.get("yeasts", []))
-    ingr = "".join(f'<div><b>{e(i["name"])}</b>{e(i["tip"])}</div>' for i in d.get("ingredients", []))
+    guides = ""
+    for label, href, subs in t["menu"]:
+        if subs:
+            lead_txt = t["ingPageL"] if href == t["ingPath"] else t["bakePageL"]
+            guides += (f'<article class="guide"><h3><a href="{href}">{e(label)}</a></h3><p>{e(lead_txt)}</p>'
+                       f'<div class="chips">' + "".join(f'<a class="chip" href="{href}#{a}">{e(l)}</a>' for l, a in subs) + '</div></article>')
     presets = "".join(f'<button type="button" class="chip" data-p="{i}">{e(p)}</button>' for i, p in enumerate(t["presets"]))
     opt = lambda o: "".join(f'<option value="{v}">{e(l)}</option>' for v, l in o)
     upd = fdate(d["meta"]["updated"], lang) if d.get("meta", {}).get("updated") else ""
@@ -204,12 +234,27 @@ def home(lang, d, alt_d):
 </div></header>
 <main>
 <section class="band" id="news"><div class="wrap">
-  <h2>{e(t['nav'][0][1])}</h2>
+  <h2>{e(t['menu'][0][0])}</h2>
   <p class="lede">{e(t['newsL'])} {e(t['upd'])} {upd}.</p>
   <div class="chips" id="chips" role="group" aria-label="{e(t['filter'])}">{chips}</div>
   <div class="news" id="newsList">{items}</div>
 </div></section>
-<section class="band calc" id="calculator"><div class="wrap">
+<section class="band calc" id="recipes"><div class="wrap">
+  <h2>{e(t['recT'])}</h2>
+  <p class="lede">{e(t['recL'])}</p>
+  <div class="recipes">{recipes}</div>
+</div></section>
+<section class="band" id="guides"><div class="wrap">
+  <h2>{e(t['guidesT'])}</h2>
+  <p class="lede">{e(t['guidesL'])}</p>
+  <div class="guides">{guides}</div>
+</div></section>
+<section class="band calc" id="techniques"><div class="wrap">
+  <h2>{e(t['techT'])}</h2>
+  <p class="lede">{e(t['techL'])}</p>
+  <div class="tech">{tech}</div>
+</div></section>
+<section class="band calc plain" id="calculator"><div class="wrap">
   <h2>{e(t['calcT'])}</h2>
   <p class="lede">{e(t['calcL'])}</p>
   <div class="grid">
@@ -225,32 +270,6 @@ def home(lang, d, alt_d):
     <div class="out" aria-live="polite"><div class="total" id="total"></div><div class="rows" id="rows"></div><small>{e(t['calcN'])}</small></div>
   </div>
 </div></section>
-<section class="band" id="recipes"><div class="wrap">
-  <h2>{e(t['recT'])}</h2>
-  <p class="lede">{e(t['recL'])}</p>
-  <div class="recipes">{recipes}</div>
-</div></section>
-<section class="band calc" id="techniques"><div class="wrap">
-  <h2>{e(t['techT'])}</h2>
-  <p class="lede">{e(t['techL'])}</p>
-  <div class="tech">{tech}</div>
-</div></section>
-<section class="band" id="flours"><div class="wrap split">
-  <div>
-    <h2>{e(t['flT'])}</h2><p class="lede">{e(t['flL'])}</p>
-    <div class="scroll"><table class="stack"><thead><tr>{th(t['flH'])}</tr></thead><tbody>{flours}</tbody></table></div>
-    <p class="note">{e(d.get('flourNote', ''))}</p>
-  </div>
-  <div id="yeasts">
-    <h2>{e(t['yeT'])}</h2><p class="lede">{e(t['yeL'])}</p>
-    <div class="scroll"><table class="stack"><thead><tr>{th(t['yeH'])}</tr></thead><tbody>{yeasts}</tbody></table></div>
-    <p class="note">{e(d.get('yeastNote', ''))}</p>
-  </div>
-</div></section>
-<section class="band calc" id="ingredients"><div class="wrap">
-  <h2>{e(t['inT'])}</h2><p class="lede">{e(t['inL'])}</p>
-  <div class="ingr">{ingr}</div>
-</div></section>
 </main>"""
     ld = jsonld({"@context": "https://schema.org", "@type": "WebSite", "name": "Napoletana", "url": f"{SITE}{home_path(lang)}", "inLanguage": lang, "description": t["intro"]})
     return page(lang, t["title"], t["intro"], home_path(lang), home_path("en" if lang == "fr" else "fr"), body, ld)
@@ -265,7 +284,7 @@ def recipe(lang, r, d, alt_r):
     more = "".join(f'<a href="{recipe_path(lang, x)}"><span>{e(x["style"])}</span>{e(x["title"])}</a>' for x in others)
     body = f"""<header class="hero band small" id="top"><div class="wrap">
   <div class="htext">
-    <p class="crumb"><a href="{home_path(lang)}">{e(t['home'])}</a> › <a href="{home_path(lang)}#recipes">{e(t['nav'][2][1])}</a></p>
+    <p class="crumb"><a href="{home_path(lang)}">{e(t['home'])}</a> › <a href="{home_path(lang)}#recipes">{e(t['menu'][1][0])}</a></p>
     <h1>{e(r['title'])}</h1>
     <div class="facts"><span>{e(r['style'])}</span><span>{e(r['time'])}</span><span>{e(r['yield'])}</span></div>
     <p class="intro">{e(r['intro'])}</p>
@@ -295,12 +314,100 @@ def recipe(lang, r, d, alt_r):
     return page(lang, title, clip(r["intro"]), recipe_path(lang, r), recipe_path("en" if lang == "fr" else "fr", alt_r), body, ld)
 
 
+def subpage_header(lang, title, lead, chips):
+    t = T[lang]
+    return f"""<header class="hero band small" id="top"><div class="wrap">
+  <div class="htext">
+    <p class="crumb"><a href="{home_path(lang)}">{e(t['home'])}</a></p>
+    <h1>{e(title)}</h1>
+    <p class="intro">{e(lead)}</p>
+    <div class="chips onred">{chips}</div>
+  </div>
+  <div class="pie" aria-hidden="true"><svg id="pizza" viewBox="0 0 600 600"></svg></div>
+</div></header>"""
+
+
+def card_list(items):
+    return '<div class="ingr">' + "".join(f'<div><b>{e(i["name"])}</b>{e(i["tip"])}</div>' for i in items) + "</div>"
+
+
+def keep_list(lang, points):
+    if not points:
+        return ""
+    return f'<div class="tip keep"><b>{e(T[lang]["keep"])}</b><ul>' + "".join(f"<li>{e(p)}</li>" for p in points) + "</ul></div>"
+
+
+def ingredients_page(lang, d):
+    t = T[lang]
+    subs = dict((a, l) for l, a in next(m[2] for m in t["menu"] if m[1] == t["ingPath"]))
+    ids = list(subs)
+    chips = "".join(f'<a class="chip" href="#{a}">{e(l)}</a>' for a, l in subs.items()) + f'<a class="chip" href="#{t["otherId"]}">{e(t["otherT"])}</a>'
+    th = lambda hs: "".join(f"<th>{e(h)}</th>" for h in hs)
+    flours = "".join("<tr>" + "".join(f'<td data-l="{e(t["flH"][i])}">{e(v)}</td>' for i, v in enumerate([f["type"], f["protein"], f["w"], f["use"], f["hyd"]])) + "</tr>" for f in d.get("flours", []))
+    yeasts = "".join("<tr>" + "".join(f'<td data-l="{e(t["yeH"][i])}">{e(v)}</td>' for i, v in enumerate([y["type"], y["ratio"], y["note"]])) + "</tr>" for y in d.get("yeasts", []))
+    tom, che = d.get("tomatoes", {}), d.get("cheeses", {})
+    body = subpage_header(lang, t["ingPageT"], t["ingPageL"], chips) + f"""
+<main>
+<section class="band" id="{ids[0]}"><div class="wrap">
+  <h2>{e(t['tomT'])}</h2><p class="lede">{e(tom.get('intro', ''))}</p>
+  {card_list(tom.get('items', []))}
+  {keep_list(lang, tom.get('points', []))}
+</div></section>
+<section class="band calc" id="{ids[1]}"><div class="wrap">
+  <h2>{e(t['cheT'])}</h2><p class="lede">{e(che.get('intro', ''))}</p>
+  {card_list(che.get('items', []))}
+  {keep_list(lang, che.get('points', []))}
+</div></section>
+<section class="band" id="{ids[2]}"><div class="wrap">
+  <h2>{e(t['flT'])}</h2><p class="lede">{e(t['flL'])}</p>
+  <div class="scroll"><table class="stack"><thead><tr>{th(t['flH'])}</tr></thead><tbody>{flours}</tbody></table></div>
+  <p class="note">{e(d.get('flourNote', ''))}</p>
+</div></section>
+<section class="band calc" id="{ids[3]}"><div class="wrap">
+  <h2>{e(t['yeT'])}</h2><p class="lede">{e(t['yeL'])}</p>
+  <div class="scroll"><table class="stack"><thead><tr>{th(t['yeH'])}</tr></thead><tbody>{yeasts}</tbody></table></div>
+  <p class="note">{e(d.get('yeastNote', ''))}</p>
+</div></section>
+<section class="band" id="{t['otherId']}"><div class="wrap">
+  <h2>{e(t['otherT'])}</h2>
+  {card_list(d.get('ingredients', []))}
+</div></section>
+</main>"""
+    other = "en" if lang == "fr" else "fr"
+    return page(lang, f"{t['ingPageT']} | Napoletana", t["ingPageL"], t["ingPath"], T[other]["ingPath"], body)
+
+
+def baking_page(lang, d):
+    t = T[lang]
+    bk = d.get("baking", [])
+    chips = "".join(f'<a class="chip" href="#{e(b["id"])}">{e(b["title"])}</a>' for b in bk)
+    secs = ""
+    for i, b in enumerate(bk):
+        specs = "".join(f'<div class="spec"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in ((t["specTemp"], b.get("temp")), (t["specTime"], b.get("time")), (t["specPre"], b.get("preheat"))) if v)
+        tip = f'<div class="tip" style="margin-top:18px"><b>{e(t["tip"])}{":" if lang == "en" else " :"}</b> {e(b["tip"])}</div>' if b.get("tip") else ""
+        secs += f"""<section class="band{' calc' if i % 2 else ''}" id="{e(b['id'])}"><div class="wrap">
+  <h2>{e(b['title'])}</h2><p class="lede">{e(b.get('intro', ''))}</p>
+  <div class="specs">{specs}</div>
+  <ul class="steps">{"".join(f"<li>{e(p)}</li>" for p in b.get('points', []))}</ul>
+  {tip}
+</div></section>
+"""
+    body = subpage_header(lang, t["bakePageT"], t["bakePageL"], chips) + f"\n<main>\n{secs}</main>"
+    other = "en" if lang == "fr" else "fr"
+    return page(lang, f"{t['bakePageT']} | Napoletana", t["bakePageL"], t["bakePath"], T[other]["bakePath"], body)
+
+
 def check(data):
     fr, en = data["fr"], data["en"]
     problems = []
     for key in ("news", "recipes", "techniques", "flours", "yeasts", "ingredients"):
         if len(fr.get(key, [])) != len(en.get(key, [])):
             problems.append(f"nombre différent de « {key} » : fr={len(fr.get(key, []))} en={len(en.get(key, []))}")
+    for key in ("tomatoes", "cheeses"):
+        if len(fr.get(key, {}).get("items", [])) != len(en.get(key, {}).get("items", [])):
+            problems.append(f"nombre différent d'éléments dans « {key} »")
+    if len(fr.get("baking", [])) != 3 or len(en.get("baking", [])) != 3:
+        problems.append("« baking » doit contenir exactement 3 modes de cuisson (bois, électrique, gaz) dans chaque langue")
     if sorted((n["date"], n["url"]) for n in fr["news"]) != sorted((n["date"], n["url"]) for n in en["news"]):
         problems.append("les nouvelles FR et EN n'ont pas les mêmes dates et URL")
     if [r["id"] for r in fr["recipes"]] != [r["id"] for r in en["recipes"]]:
@@ -332,6 +439,8 @@ def main():
     for l in LANGS:
         other = "en" if l == "fr" else "fr"
         write(home_path(l), home(l, data[l], data[other]))
+        write(T[l]["ingPath"], ingredients_page(l, data[l]))
+        write(T[l]["bakePath"], baking_page(l, data[l]))
         alt = {r["id"]: r for r in data[other]["recipes"]}
         for r in data[l]["recipes"]:
             write(recipe_path(l, r), recipe(l, r, data[l], alt[r["id"]]))
@@ -385,7 +494,7 @@ def main():
     # Sitemap avec les versions linguistiques
     urls = []
     lastmod = max(data["fr"]["meta"]["updated"], data["en"]["meta"]["updated"])
-    pairs = [(home_path("fr"), home_path("en"), lastmod)]
+    pairs = [(home_path("fr"), home_path("en"), lastmod), (T["fr"]["ingPath"], T["en"]["ingPath"], lastmod), (T["fr"]["bakePath"], T["en"]["bakePath"], lastmod)]
     en_by_id = {r["id"]: r for r in data["en"]["recipes"]}
     for r in data["fr"]["recipes"]:
         pairs.append((recipe_path("fr", r), recipe_path("en", en_by_id[r["id"]]), r.get("date", lastmod)))
@@ -396,7 +505,7 @@ def main():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
-    n = 2 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
+    n = 6 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
     print(f"OK : {n} pages générées, plus index.html, 404.html, sitemap.xml et robots.txt.")
 
 

@@ -376,22 +376,6 @@
  "yeastNote": "\"Equivalent\" column: the amount to use in place of 1 g of instant yeast. Example: 1 g instant = 3 g fresh = 1.25 g active dry.",
  "ingredients": [
   {
-   "name": "Tomatoes",
-   "tip": "Good-quality whole peeled tomatoes, crushed by hand. San Marzano DOP are excellent, but many ripe Italian or Californian tomatoes do just as well. Be wary of \"San Marzano style\" labels, which guarantee nothing."
-  },
-  {
-   "name": "Fior di latte",
-   "tip": "Fresh cow's-milk mozzarella. Cut it the day before and let it drain in a sieve in the fridge: less water, no soggy pizza."
-  },
-  {
-   "name": "Buffalo mozzarella",
-   "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven rather than at the start."
-  },
-  {
-   "name": "Low-moisture mozzarella",
-   "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains anti-caking starch that hurts the melt."
-  },
-  {
    "name": "Olive oil",
    "tip": "A fruity extra-virgin oil to finish, raw. For baking, a more neutral oil is fine."
   },
@@ -406,6 +390,140 @@
   {
    "name": "Salt",
    "tip": "Fine sea salt in the dough so it dissolves quickly. Save flaky salt for finishing white pizzas."
+  }
+ ],
+ "tomatoes": {
+  "intro": "Tomato sauce is half of a pizza's flavour. The right choice depends on the style: raw and simple for Neapolitan, cooked and seasoned for New York or Detroit.",
+  "items": [
+   {
+    "name": "San Marzano dell'Agro Sarnese-Nocerino DOP",
+    "tip": "A long, meaty, low-acid tomato grown near Naples. Check the can for the DOP logo and lot number: \"San Marzano style\" guarantees neither the origin nor the variety."
+   },
+   {
+    "name": "Whole peeled tomatoes (pelati)",
+    "tip": "The base in most pizzerias. Buy them whole rather than crushed, as whole tomatoes are usually better quality, and crush them by hand or with a food mill."
+   },
+   {
+    "name": "Pomodorino del Piennolo del Vesuvio DOP",
+    "tip": "Small tomatoes from the slopes of Vesuvius, kept in clusters. Their concentrated flavour suits pizzas where the tomato is the star."
+   },
+   {
+    "name": "Red or yellow datterini",
+    "tip": "Small, sweet tomatoes, jarred or fresh. They add colour and sweetness to contemporary pizzas, often dotted on rather than used as a sauce."
+   },
+   {
+    "name": "Passata",
+    "tip": "A smooth, convenient purée with no texture. It works better in a cooked New York or Detroit sauce than on a Neapolitan."
+   },
+   {
+    "name": "Fresh tomatoes",
+    "tip": "Too watery for sauce. In season, use them thinly sliced and well drained, or raw after baking."
+   }
+  ],
+  "points": [
+   "Neapolitan sauce: crushed tomatoes and 1 to 1.5% salt, uncooked",
+   "About 80 g of sauce per 30 cm pizza",
+   "Drain for 10 minutes in a sieve if the can is very watery",
+   "New York or Detroit sauce: simmered 20 to 30 minutes with garlic, oregano and oil"
+  ]
+ },
+ "cheeses": {
+  "intro": "The hotter the oven, the drier and colder the cheese should be so it doesn't release water or burn. Here are the cheeses you'll most often find on pizza, and how to use them.",
+  "items": [
+   {
+    "name": "Fior di latte",
+    "tip": "Fresh cow's-milk mozzarella, the cheese of the classic Neapolitan. Cut it the day before and let it drain in the fridge. Allow 80 to 100 g per pizza."
+   },
+   {
+    "name": "Mozzarella di bufala Campana DOP",
+    "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven, torn into pieces."
+   },
+   {
+    "name": "Low-moisture whole-milk mozzarella",
+    "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains starch that hurts the melt."
+   },
+   {
+    "name": "Provola affumicata",
+    "tip": "Smoked, drier mozzarella. Its smoky aroma suits white pizzas, grilled vegetables and sausage."
+   },
+   {
+    "name": "Parmigiano Reggiano and Grana Padano",
+    "tip": "Finely grated to finish, or in small amounts before baking. They add salt, so cut back elsewhere."
+   },
+   {
+    "name": "Pecorino Romano",
+    "tip": "Saltier and sharper than Parmesan. Perfect on a cacio e pepe pizza or with guanciale."
+   },
+   {
+    "name": "Ricotta",
+    "tip": "In spoonfuls after baking, or inside a calzone. Drain it for an hour if it's very wet."
+   },
+   {
+    "name": "Gorgonzola",
+    "tip": "Melts very fast: add it near the end of baking or right out of the oven, in small pieces."
+   },
+   {
+    "name": "Stracciatella and burrata",
+    "tip": "Always after baking, cold. Heat would melt them and release their cream."
+   },
+   {
+    "name": "Aged sharp cheddar",
+    "tip": "A great Quebec option for Detroit: mixed with mozzarella, it forms a caramelized crust around the edges of the pan."
+   }
+  ],
+  "points": [
+   "For Neapolitan, cut into 2 cm pieces rather than grating",
+   "Keep the cheese cold until you top the pizza",
+   "Cheese that's too wet makes the centre soggy"
+  ]
+ },
+ "baking": [
+  {
+   "id": "wood",
+   "title": "Wood-fired",
+   "temp": "430 to 480 °C (oven floor)",
+   "time": "60 to 90 seconds",
+   "preheat": "1 to 3 h (masonry), 20 to 40 min (portable)",
+   "intro": "The Neapolitan pizza oven. The very hot floor cooks the base in seconds, and the flame rolling across the dome puffs and leopard-spots the rim.",
+   "points": [
+    "Use well-seasoned hardwood (maple, oak, ash, beech), dried for at least a year, and never treated or painted wood",
+    "Keep the fire to the side or the back, with a flame that reaches the dome",
+    "Check the floor with an infrared thermometer before launching",
+    "Turn the pizza a quarter turn every 15 to 20 seconds with a small round peel",
+    "Brush the floor between pizzas to remove burnt flour"
+   ],
+   "tip": "If the base burns before the top is done, the floor is too hot compared with the dome: wait a few minutes, or add a small log to bring the flame back up."
+  },
+  {
+   "id": "electric",
+   "title": "Electric",
+   "temp": "260 to 290 °C (kitchen oven), about 400 to 450 °C (countertop pizza oven, depending on the model)",
+   "time": "5 to 8 minutes (kitchen oven), 90 seconds to 3 minutes (pizza oven)",
+   "preheat": "45 to 60 min with a steel or stone",
+   "intro": "The indoor option, and the most consistent. A well-equipped kitchen oven makes excellent New York or Roman-style pizza, and countertop electric pizza ovens come close to Neapolitan.",
+   "points": [
+    "A 6 to 10 mm steel stores and transfers heat better than a stone",
+    "Place it on the top rack, 15 to 20 cm from the broiler",
+    "Turn the broiler to high for the last 2 minutes to brown the top",
+    "For a longer bake, raise hydration to 66 to 70% and add 1 to 2% oil",
+    "On a countertop pizza oven, set the top and bottom elements separately if you can"
+   ],
+   "tip": "At lower temperatures the crust browns less. A little sugar or diastatic malt (1 to 2% of the flour weight) helps it colour without a longer bake."
+  },
+  {
+   "id": "gas",
+   "title": "Gas",
+   "temp": "400 to 500 °C (portable propane oven), 315 to 370 °C (barbecue with a stone)",
+   "time": "60 to 120 seconds (portable oven), 6 to 8 minutes (barbecue)",
+   "preheat": "20 to 30 min",
+   "intro": "Portable propane ovens brought high-heat pizza into backyards. They heat up fast and are easy to control, but the flame, often on one side only, needs your attention.",
+   "points": [
+    "Turn the pizza often: the side near the flame cooks much faster",
+    "Lower the flame when you launch so the base can cook, then turn it up to colour the rim",
+    "Always use it outdoors, away from walls and anything flammable",
+    "On a gas barbecue, bake on a stone or steel with the lid closed and every burner on"
+   ],
+   "tip": "In a Canadian winter, propane tank pressure drops in the cold and the flame weakens. Keep the tank out of the wind and plan a longer preheat. Never warm the tank with a heat source."
   }
  ]
 }

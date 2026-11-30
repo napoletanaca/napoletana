@@ -376,22 +376,6 @@
  "yeastNote": "Colonne « équivalence » : quantité à utiliser pour remplacer 1 g de levure instantanée. Exemple : 1 g d'instantanée = 3 g de fraîche = 1,25 g de sèche active.",
  "ingredients": [
   {
-   "name": "Tomates",
-   "tip": "Des tomates pelées entières de bonne qualité, écrasées à la main. Les San Marzano DOP sont excellentes, mais beaucoup de tomates italiennes ou californiennes bien mûres font aussi bien. Méfiez-vous des mentions « style San Marzano » qui ne garantissent rien."
-  },
-  {
-   "name": "Fior di latte",
-   "tip": "La mozzarella de vache fraîche. Coupez-la la veille et laissez-la égoutter au réfrigérateur dans une passoire : moins d'eau, pas de pizza détrempée."
-  },
-  {
-   "name": "Mozzarella de bufflonne",
-   "tip": "Plus riche et plus acidulée, mais très humide. Ajoutez-la à mi-cuisson ou à la sortie du four plutôt qu'au début."
-  },
-  {
-   "name": "Mozzarella pleine faible humidité",
-   "tip": "Celle des pizzerias new-yorkaises et de la Detroit. Achetez-la en bloc et râpez-la vous-même : la version déjà râpée contient de l'amidon antiagglomérant qui gêne la fonte."
-  },
-  {
    "name": "Huile d'olive",
    "tip": "Une huile vierge extra fruitée en finition, à cru. Pour la cuisson, une huile plus neutre suffit."
   },
@@ -406,6 +390,140 @@
   {
    "name": "Sel",
    "tip": "Du sel fin de mer dans la pâte, pour qu'il se dissolve vite. Gardez la fleur de sel pour la finition des pizzas blanches."
+  }
+ ],
+ "tomatoes": {
+  "intro": "La sauce tomate fait la moitié du goût d'une pizza. Le bon choix dépend du style : crue et simple pour la napolitaine, cuite et assaisonnée pour la New York ou la Detroit.",
+  "items": [
+   {
+    "name": "San Marzano dell'Agro Sarnese-Nocerino DOP",
+    "tip": "Tomate allongée, à chair épaisse et peu acide, cultivée près de Naples. Vérifiez le logo DOP et le numéro de lot sur la boîte : la mention « type San Marzano » ne garantit ni l'origine ni la variété."
+   },
+   {
+    "name": "Tomates pelées entières (pelati)",
+    "tip": "La base de la plupart des pizzerias. Achetez-les entières plutôt que concassées, elles sont généralement de meilleure qualité, et écrasez-les à la main ou au moulin à légumes."
+   },
+   {
+    "name": "Pomodorino del Piennolo del Vesuvio DOP",
+    "tip": "Petites tomates des pentes du Vésuve, conservées en grappes. Leur goût très concentré convient aux pizzas où la tomate est l'ingrédient vedette."
+   },
+   {
+    "name": "Datterini rouges ou jaunes",
+    "tip": "Petites tomates sucrées, en bocal ou fraîches. Elles apportent couleur et douceur aux pizzas contemporaines, souvent en touches plutôt qu'en sauce."
+   },
+   {
+    "name": "Passata",
+    "tip": "Purée lisse et pratique, mais sans texture. Elle convient mieux à une sauce cuite pour la New York ou la Detroit qu'à une napolitaine."
+   },
+   {
+    "name": "Tomates fraîches",
+    "tip": "Trop aqueuses pour une sauce. En saison, utilisez-les en tranches fines bien égouttées, ou crues après la cuisson."
+   }
+  ],
+  "points": [
+   "Sauce napolitaine : tomates écrasées et 1 à 1,5 % de sel, sans cuisson",
+   "Environ 80 g de sauce par pizza de 30 cm",
+   "Égouttez 10 minutes dans une passoire si la boîte est très liquide",
+   "Sauce New York ou Detroit : mijotée 20 à 30 minutes avec ail, origan et huile"
+  ]
+ },
+ "cheeses": {
+  "intro": "Plus le four est chaud, plus le fromage doit être sec et frais pour ne pas rendre d'eau ni brûler. Voici les fromages qu'on rencontre le plus souvent sur une pizza, et comment les utiliser.",
+  "items": [
+   {
+    "name": "Fior di latte",
+    "tip": "La mozzarella de vache fraîche, fromage de la napolitaine classique. Coupez-la la veille et laissez-la égoutter au réfrigérateur. Comptez 80 à 100 g par pizza."
+   },
+   {
+    "name": "Mozzarella di bufala Campana DOP",
+    "tip": "Plus riche et plus acidulée, mais très humide. Ajoutez-la à mi-cuisson ou à la sortie du four, déchirée en morceaux."
+   },
+   {
+    "name": "Mozzarella pleine faible humidité",
+    "tip": "Le fromage des pizzerias new-yorkaises et de la Detroit. Achetez-la en bloc et râpez-la vous-même : la version déjà râpée contient de l'amidon qui gêne la fonte."
+   },
+   {
+    "name": "Provola affumicata",
+    "tip": "Mozzarella fumée, plus sèche. Son parfum fumé convient aux pizzas blanches, aux légumes grillés et à la saucisse."
+   },
+   {
+    "name": "Parmigiano Reggiano et Grana Padano",
+    "tip": "En finition, râpés finement, ou en petite quantité avant la cuisson. Ils salent la pizza : réduisez le sel ailleurs."
+   },
+   {
+    "name": "Pecorino Romano",
+    "tip": "Plus salé et plus piquant que le parmesan. Parfait sur une pizza cacio e pepe ou avec du guanciale."
+   },
+   {
+    "name": "Ricotta",
+    "tip": "En cuillerées après la cuisson, ou dans un calzone. Égouttez-la une heure si elle est très humide."
+   },
+   {
+    "name": "Gorgonzola",
+    "tip": "Fond très vite : ajoutez-le en fin de cuisson ou à la sortie du four, en petits morceaux."
+   },
+   {
+    "name": "Stracciatella et burrata",
+    "tip": "Toujours après la cuisson, à froid. La chaleur les ferait fondre et rendre leur crème."
+   },
+   {
+    "name": "Cheddar fort vieilli",
+    "tip": "Une excellente option québécoise pour la Detroit : mélangé à la mozzarella, il forme une croûte caramélisée sur les bords du moule."
+   }
+  ],
+  "points": [
+   "Pour une napolitaine, coupez en morceaux de 2 cm plutôt que de râper",
+   "Gardez le fromage au froid jusqu'au moment de garnir",
+   "Un fromage trop humide détrempe le centre de la pizza"
+  ]
+ },
+ "baking": [
+  {
+   "id": "bois",
+   "title": "Four à bois",
+   "temp": "430 à 480 °C (sole)",
+   "time": "60 à 90 secondes",
+   "preheat": "1 à 3 h (maçonnerie), 20 à 40 min (portatif)",
+   "intro": "Le four de la pizza napolitaine. La sole très chaude cuit le dessous en quelques secondes, et la flamme qui lèche la voûte gonfle et tachète le rebord.",
+   "points": [
+    "Utilisez du bois dur bien sec (érable, chêne, frêne, hêtre), séché au moins un an, jamais de bois traité ou peint",
+    "Gardez le feu sur le côté ou au fond, avec une flamme qui monte jusqu'à la voûte",
+    "Mesurez la sole avec un thermomètre infrarouge avant d'enfourner",
+    "Tournez la pizza d'un quart de tour toutes les 15 à 20 secondes avec une petite pelle ronde",
+    "Brossez la sole entre deux pizzas pour retirer la farine brûlée"
+   ],
+   "tip": "Si le dessous brûle avant que le dessus soit cuit, la sole est trop chaude par rapport à la voûte : attendez quelques minutes ou ajoutez une petite bûche pour relancer la flamme."
+  },
+  {
+   "id": "electrique",
+   "title": "Électrique",
+   "temp": "260 à 290 °C (four de cuisine), environ 400 à 450 °C (four à pizza de comptoir, selon le modèle)",
+   "time": "5 à 8 minutes (four de cuisine), 90 secondes à 3 minutes (four à pizza)",
+   "preheat": "45 à 60 min avec un acier ou une pierre",
+   "intro": "La solution d'intérieur, la plus régulière. Un four de cuisine bien équipé fait d'excellentes pizzas de style New York ou romaines, et les fours électriques à pizza de comptoir s'approchent de la napolitaine.",
+   "points": [
+    "Un acier de 6 à 10 mm stocke et transmet la chaleur mieux qu'une pierre",
+    "Placez-le sur la grille du haut, à 15 à 20 cm du gril",
+    "Allumez le gril à fond les 2 dernières minutes pour colorer le dessus",
+    "Pour une cuisson plus longue, montez l'hydratation à 66 à 70 % et ajoutez 1 à 2 % d'huile",
+    "Sur un four à pizza de comptoir, réglez séparément les résistances du haut et du bas si c'est possible"
+   ],
+   "tip": "À basse température, la croûte colore moins. Un peu de sucre ou de malt diastasique (1 à 2 % du poids de farine) aide à obtenir une belle couleur sans prolonger la cuisson."
+  },
+  {
+   "id": "gaz",
+   "title": "Gaz",
+   "temp": "400 à 500 °C (four portatif au propane), 315 à 370 °C (barbecue avec pierre)",
+   "time": "60 à 120 secondes (four portatif), 6 à 8 minutes (barbecue)",
+   "preheat": "20 à 30 min",
+   "intro": "Les fours portatifs au propane ont démocratisé la pizza à haute température à la maison. Ils chauffent vite et se règlent facilement, mais la flamme, souvent placée d'un seul côté, demande de l'attention.",
+   "points": [
+    "Tournez la pizza souvent : le côté près de la flamme cuit beaucoup plus vite",
+    "Baissez la flamme au moment d'enfourner pour laisser la base cuire, puis remontez-la pour colorer le rebord",
+    "Utilisez-le toujours à l'extérieur, loin des murs et des matières inflammables",
+    "Sur un barbecue au gaz, cuisez sur une pierre ou un acier, couvercle fermé, tous les brûleurs allumés"
+   ],
+   "tip": "En hiver canadien, la pression de la bonbonne de propane baisse avec le froid et la flamme faiblit. Gardez la bonbonne à l'abri du vent et prévoyez un préchauffage plus long. Ne la réchauffez jamais avec une source de chaleur."
   }
  ]
 }
