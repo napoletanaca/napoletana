@@ -6,6 +6,7 @@ sitemap.xml, robots.txt et 404.html. À relancer après chaque modification
 du contenu :  python3 build.py
 """
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -15,6 +16,12 @@ import sys
 SITE = "https://napoletana.ca"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ("fr", "en")
+
+
+def asset_v(name):
+    with open(os.path.join(ROOT, "assets", name), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
+
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:opsz,wght@6..96,700&family=EB+Garamond:ital,wght@1,400;1,500&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">'
 
 T = {
@@ -166,7 +173,7 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 <meta property="og:locale" content="{t['locale']}">
 <meta property="og:locale:alternate" content="{T[other]['locale']}">
 {FONTS}
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={asset_v('site.css')}">
 {ld or ''}
 </head>
 <body>
@@ -180,7 +187,7 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
   <div><h2>{e(t['abT'])}</h2><p>{e(t['abP'])}</p></div>
   <div><p>{FOOT[lang]}</p><p><a href="#top">{e(t['back'])}</a></p></div>
 </div></footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v={asset_v('site.js')}" defer></script>
 </body>
 </html>
 """
@@ -459,7 +466,7 @@ def main():
 <link rel="alternate" hreflang="x-default" href="{SITE}/">
 <script>try{{var l=localStorage.getItem('np-lang')||((navigator.language||'fr').toLowerCase().indexOf('en')===0?'en':'fr');location.replace('/'+(l==='en'?'en':'fr')+'/'+location.hash)}}catch(e){{location.replace('/fr/')}}</script>
 {FONTS}
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={asset_v('site.css')}">
 </head>
 <body>
 <main class="choose">
@@ -479,7 +486,7 @@ def main():
 <title>404 | Napoletana</title>
 <meta name="robots" content="noindex">
 {FONTS}
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={asset_v('site.css')}">
 </head>
 <body>
 <main class="choose">
