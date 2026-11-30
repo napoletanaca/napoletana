@@ -1,273 +1,379 @@
 {
-  "meta": {
-    "site": "Napoletana",
-    "updated": "2026-11-30",
-    "note": "News summarized in our own words with a link to the source. Original recipes and tips."
+ "meta": {
+  "site": "Napoletana",
+  "updated": "2026-11-30",
+  "note": "News summarized in our own words with a link to the source. Original recipes and tips."
+ },
+ "news": [
+  {
+   "date": "2026-11-18",
+   "title": "Hot honey lands on a limited-run Sicilian pie",
+   "summary": "California chain Pizza Factory has teamed up with Mike's Hot Honey on a Sicilian-style pizza available for a limited time starting November 23. The sweet-and-spicy pairing that took off in New York pizzerias keeps spreading to the big chains.",
+   "source": "Franchising.com",
+   "url": "https://www.franchising.com/news/20261118_pizza_factory_partners_with_mikes_hot_honey_to_introduce_limitedtime_sicili.html",
+   "tag": "Trends"
   },
-  "news": [
-    {
-      "date": "2026-11-18",
-      "title": "Hot honey lands on a limited-run Sicilian pie",
-      "summary": "California chain Pizza Factory has teamed up with Mike's Hot Honey on a Sicilian-style pizza available for a limited time starting November 23. The sweet-and-spicy pairing that took off in New York pizzerias keeps spreading to the big chains.",
-      "source": "Franchising.com",
-      "url": "https://www.franchising.com/news/20261118_pizza_factory_partners_with_mikes_hot_honey_to_introduce_limitedtime_sicili.html",
-      "tag": "Trends"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Domino's launches the Sweet Heat Smokehouse",
-      "summary": "Domino's has added a new specialty pizza, the Sweet Heat Smokehouse, to its Mix & Match deal. It's one more sign that sweet, smoky and spicy flavours are driving this season's new menu items.",
-      "source": "Nation's Restaurant News",
-      "url": "https://www.nrn.com/quick-service/domino-s-adds-a-new-specialty-pizza-to-the-menu",
-      "tag": "Chains"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Papa Johns unveils its \"Unbox Better\" plan",
-      "summary": "With sales still sliding, Papa Johns has laid out a turnaround plan meant to strengthen both the brand and its franchise system. Earlier this year the chain had already announced hundreds of store closures.",
-      "source": "Nation's Restaurant News",
-      "url": "https://www.nrn.com/quick-service/papa-johns-unveils-unbox-better-plan-amid-continued-sales-slump",
-      "tag": "Industry"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Canada: Papa Johns adds a 16-inch XL pizza",
-      "summary": "Papa Johns Canada is offering a 16-inch one-topping XL pizza for $19.99 at participating restaurants from November 2, 2026 to January 3, 2027.",
-      "source": "Franchising.com",
-      "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
-      "tag": "Canada"
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Sydney pizzaiolo named Pizza Maker of the Year",
-      "summary": "Daniel Semrani, founder of Gigi's in Balmain, Sydney, received the Pizza Maker of the Year title in the 50 Top Pizza world awards, while his pizzeria placed 16th in the global ranking.",
-      "source": "Time Out Sydney",
-      "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
-      "tag": "Rankings"
-    },
-    {
-      "date": "2026-09-17",
-      "title": "50 Top Pizza 2026: London dethrones New York",
-      "summary": "Napoli on the Road, Michele Pascarella's pizzeria in London's Chiswick neighbourhood, took first place in the 50 Top Pizza world ranking announced in Naples. Two-time winner Una Pizza Napoletana in New York slipped to second, ahead of Confine in Milan.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/culture/2026/09/17/napoli-on-the-road-london-pizzeria-crowned-worlds-best-at-global-awards",
-      "tag": "Rankings"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Japan places three pizzerias in the world top 100",
-      "summary": "Two Tokyo spots and one in Nagoya made the 50 Top Pizza World 2026 list, which anonymously rates the pizza, service, wine list and atmosphere. RistoPizza by Napoli sta' ca' broke into the top 10.",
-      "source": "Time Out Tokyo",
-      "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
-      "tag": "Rankings"
-    },
-    {
-      "date": "2026-08-25",
-      "title": "French pizzaiolo wins the REAL California Pizza Challenge",
-      "summary": "Boris Berard won the Anaheim competition with a California-inspired lamb pizza. The victory earns him a spot at the 2027 World Pizza Championship in Parma, Italy, with the U.S. Pizza Team.",
-      "source": "PMQ Pizza Magazine",
-      "url": "https://www.pmq.com/boris-berard-claims-championship-trophy-in-real-california-pizza-challenge-nail-biter/",
-      "tag": "Competition"
-    },
-    {
-      "date": "2026-04-13",
-      "title": "Toronto: a world title before opening a pizzeria",
-      "summary": "Paulo Guerra, a Toronto pizza maker who does not yet have his own restaurant, won the Classica division of the International Pizza Challenge in Las Vegas with a black-truffle and mushroom pizza.",
-      "source": "Pizza Today",
-      "url": "https://pizzatoday.com/news/aspiring-restaurateur-paulo-guerra-racks-up-world-pizza-title-before-opening-his-first-pizzeria/617290/",
-      "tag": "Canada"
-    },
-    {
-      "date": "2026-04-06",
-      "title": "Montreal on top: Mirko D'Agata is Pizza Maker of the Year",
-      "summary": "The executive chef of Pizzeria No. 900 won the Pan division and the top title at the International Pizza Challenge in Las Vegas. The Montreal group came home with titles in three divisions.",
-      "source": "Pizza Today",
-      "url": "https://pizzatoday.com/news/2026-pizza-maker-of-the-year-is-mirko-dagata-of-pizzeria-no-900-in-montreal-quebec-canada-international-pizza-challenge/617253/",
-      "tag": "Canada"
-    }
-  ],
-  "recipes": [
-    {
-      "id": "pate-napolitaine-48h",
-      "title": "48-hour Neapolitan dough",
-      "style": "Neapolitan",
-      "time": "48 h (20 min hands-on)",
-      "yield": "6 balls of 270 g",
-      "date": "2026-11-30",
-      "intro": "The base for all our round pizzas. A slow, cold fermentation gives a light, easy-to-digest crust full of flavour, using very little yeast.",
-      "ingredients": [
-        "1000 g 00 flour (W 260 to 300) or bread flour",
-        "650 g cold water (65%)",
-        "28 g fine salt (2.8%)",
-        "1.2 g instant dry yeast (or 3.5 g fresh yeast)"
-      ],
-      "steps": [
-        "Dissolve the yeast in the water. Add 90% of the flour and mix until no dry flour remains.",
-        "Add the salt, then the rest of the flour. Knead for 8 to 10 minutes until the dough is smooth and stretches without tearing.",
-        "Rest for 2 hours at room temperature, covered, with a stretch and fold every 30 minutes during the first hour.",
-        "Transfer to an oiled container and refrigerate (3 to 4 °C) for 40 to 44 hours.",
-        "Divide into 270 g pieces and shape into tight balls. Let them rise 4 to 6 hours at room temperature until almost doubled.",
-        "Open by hand from the centre outward, keeping a 1.5 cm rim. Top and bake."
-      ],
-      "tip": "In a home oven: put a stone or steel on the top rack, preheat for 1 hour at the highest setting, then switch on the broiler for 2 minutes right before launching the pizza. Bake 5 to 7 minutes."
-    },
-    {
-      "id": "bianca-courge-sauge",
-      "title": "Roasted squash bianca with brown-butter sage and gorgonzola",
-      "style": "Autumn bianca",
-      "time": "45 min (with dough ready)",
-      "yield": "2 pizzas",
-      "date": "2026-11-30",
-      "intro": "A seasonal white pizza: sweet squash, bitter fried sage and bold gorgonzola. Hazelnuts bring the crunch.",
-      "ingredients": [
-        "2 dough balls of 270 g",
-        "350 g butternut squash in 1 cm cubes",
-        "160 g fior di latte, drained and torn",
-        "70 g gorgonzola dolce",
-        "40 g butter and 12 sage leaves",
-        "30 g toasted hazelnuts, roughly chopped",
-        "Olive oil, salt, pepper, lemon zest"
-      ],
-      "steps": [
-        "Roast the squash for 25 minutes at 220 °C with a drizzle of oil and some salt. It should caramelize at the edges.",
-        "Cook the butter until it foams and turns nutty brown, then fry the sage leaves in it for 20 seconds. Keep the butter.",
-        "Open the dough, brush with a spoonful of brown butter, add the fior di latte, then the squash.",
-        "Bake, then dot with small pieces of gorgonzola as soon as it comes out of the oven so it barely melts.",
-        "Finish with the fried sage, hazelnuts, a little lemon zest and black pepper."
-      ],
-      "tip": "The lemon zest isn't decoration: it cuts through the richness of the butter and cheese. Don't skip it."
-    },
-    {
-      "id": "teglia-pommes-de-terre",
-      "title": "Roman teglia with potato, rosemary and stracciatella",
-      "style": "Roman pan pizza",
-      "time": "26 h (30 min hands-on)",
-      "yield": "1 tray, 30 × 40 cm",
-      "date": "2026-11-30",
-      "intro": "A very wet dough baked in a tray, open-crumbed like focaccia but crispier. In Rome it's cut with scissors and sold by weight.",
-      "ingredients": [
-        "500 g bread flour (12.5 to 13.5% protein)",
-        "400 g water (80%), 50 g of it held back",
-        "13 g salt, 15 g olive oil",
-        "1.5 g instant dry yeast",
-        "2 Yukon Gold potatoes, sliced 2 mm thick",
-        "125 g stracciatella, rosemary, flaky salt"
-      ],
-      "steps": [
-        "Mix the flour, yeast and 350 g of water. Rest for 20 minutes.",
-        "Add the salt, then trickle in the remaining water while kneading, and finally the oil. The dough should turn glossy.",
-        "Do 3 sets of folds 20 minutes apart, then refrigerate for 24 hours in an oiled container.",
-        "Tip onto a well-oiled tray and spread with your fingertips without crushing the bubbles. Rise for 2 hours.",
-        "Cover with potato slices that have soaked 10 minutes in salted water and been patted dry. Add rosemary and oil.",
-        "Bake 18 to 22 minutes at 250 °C on the lowest rack. Top with stracciatella straight out of the oven."
-      ],
-      "tip": "Wet hands are your best tool with an 80% dough: never flour the counter, or the bubbles will close up."
-    },
-    {
-      "id": "detroit-cheddar",
-      "title": "Detroit with aged cheddar and cupping pepperoni",
-      "style": "Detroit",
-      "time": "6 h (30 min hands-on)",
-      "yield": "1 pan, 25 × 35 cm",
-      "date": "2026-11-30",
-      "intro": "A Quebec take on the Detroit square: aged cheddar stands in for American brick cheese and forms a caramelized cheese crust around the edges.",
-      "ingredients": [
-        "350 g bread flour, 255 g water (73%), 8 g salt, 2 g instant yeast",
-        "15 g melted butter for the pan",
-        "200 g whole-milk mozzarella, cubed, plus 150 g 2-year aged cheddar, cubed",
-        "70 g small-diameter pepperoni",
-        "250 ml cooked tomato sauce with oregano and garlic"
-      ],
-      "steps": [
-        "Mix all the dough ingredients, rest 20 minutes, then do 2 sets of folds.",
-        "Place the dough in the buttered pan. After 1 hour, stretch it into the corners. Let it rise 3 to 4 hours.",
-        "Lay the pepperoni directly on the dough, then the cheese, all the way to the walls of the pan.",
-        "Bake 14 to 16 minutes at 260 °C on the bottom rack.",
-        "Release with a metal spatula, then spoon the hot sauce over the top in two stripes."
-      ],
-      "tip": "The cheese has to touch the metal of the pan: that's where the crispy, almost burnt edge that makes Detroit famous forms."
-    },
-    {
-      "id": "truite-fumee",
-      "title": "Northern pie: smoked trout, dill cream and pickled onion",
-      "style": "Neapolitan, topped after baking",
-      "time": "30 min (with dough ready)",
-      "yield": "2 pizzas",
-      "date": "2026-11-30",
-      "intro": "The base bakes with a little cheese, then everything else goes on cold. The hot-cold contrast works like a well-loaded bagel.",
-      "ingredients": [
-        "2 dough balls of 270 g",
-        "120 g fior di latte, drained",
-        "150 g cold-smoked trout",
-        "120 g thick crème fraîche, 1 tbsp chopped dill, lemon zest",
-        "1/2 red onion, pickled 30 minutes in cider vinegar",
-        "Capers, black pepper, olive oil"
-      ],
-      "steps": [
-        "Mix the crème fraîche, dill, zest and a pinch of salt. Refrigerate.",
-        "Open the dough, add a drizzle of oil and the fior di latte, then bake.",
-        "Let it cool for 1 minute, then dot with the dill cream.",
-        "Lay the trout in ribbons, add the well-drained pickled onion and a few capers. Finish with plenty of pepper."
-      ],
-      "tip": "Wait a minute before topping: on a blazing-hot pizza the cream melts and runs, and the fish cooks."
-    }
-  ],
-  "techniques": [
-    {
-      "title": "Think in baker's percentages",
-      "body": "Every ingredient is expressed as a percentage of the flour weight, which counts as 100%. A 65% dough has 650 g of water per 1 kg of flour. This makes recipes easy to compare and to scale to any quantity.",
-      "points": ["Neapolitan: 58 to 68%", "New York: 60 to 65%, with 1 to 3% oil", "Detroit: 70 to 75%", "Roman pan: 75 to 85%"]
-    },
-    {
-      "title": "Cold fermentation is your best friend",
-      "body": "In the fridge the yeast slows down, but enzymes keep turning starch into sugars and building flavour. The result is a crust that browns better, tastes richer and is easier to digest. Let the dough warm up before opening it.",
-      "points": ["24 h: already a clear difference", "48 h: the best balance of flavour and ease", "72 h: deeper flavour, but you need a strong flour"]
-    },
-    {
-      "title": "Ball tightly",
-      "body": "Balling creates a taut skin that traps gas and gives a puffy rim. Tuck the edges underneath, then roll the ball on the counter while pinching the bottom. A smooth, untorn surface means you got it right.",
-      "points": ["Keep the balls covered so they don't form a crust", "Leave room between them to expand", "If the dough fights back, let it rest 15 minutes"]
-    },
-    {
-      "title": "Open without a rolling pin",
-      "body": "A rolling pin pushes the gas out of the rim. Press with your fingertips from the centre outward, leaving 1.5 cm untouched, then stretch the dough by passing it from hand to hand. Gravity does the rest.",
-      "points": ["Dust with fine semolina (rimacinata)", "Got a hole? Pinch it closed and keep going", "Top quickly, on the peel, so the dough doesn't stick"]
-    },
-    {
-      "title": "Baking in a home oven",
-      "body": "A home oven tops out around 290 °C, far from the 450 °C of a wood-fired oven. Thermal mass makes up for it: a 6 mm steel stores and transfers heat much better than a stone. Put the steel close to the broiler so the top and bottom cook together.",
-      "points": ["Preheat at least 45 minutes", "Broiler on high for the last 2 minutes", "Use a slightly wetter dough (66 to 70%) for the longer bake"]
-    },
-    {
-      "title": "Don't cook Neapolitan sauce",
-      "body": "On a Neapolitan pizza the tomato cooks only once, in the oven. Crush whole peeled tomatoes by hand or with a food mill, with nothing but salt. A pre-reduced sauce turns dull and too concentrated after baking.",
-      "points": ["About 80 g of sauce per 30 cm pizza", "Drain the tomatoes if they're very watery", "Basil and oil after baking, or just before"]
-    }
-  ],
-  "flours": [
-    {"type": "\"Pizzeria\" 00 flour", "protein": "11.5 to 12.5%", "w": "W 260 to 320", "use": "Neapolitan, 24 to 72 h fermentation", "hyd": "60 to 68%"},
-    {"type": "Type 0 / Manitoba flour", "protein": "13 to 15%", "w": "W 330 to 400", "use": "Long maturations, blended with 00", "hyd": "65 to 80%"},
-    {"type": "Canadian bread flour", "protein": "13 to 14%", "w": "Rarely listed", "use": "New York, Detroit, teglia, home oven", "hyd": "62 to 80%"},
-    {"type": "Canadian all-purpose flour", "protein": "about 12 to 13%", "w": "Rarely listed", "use": "Fine for a 24 h dough", "hyd": "60 to 66%"},
-    {"type": "Semola rimacinata (durum)", "protein": "12 to 13%", "w": "Not applicable", "use": "Dusting the peel, or 10 to 20% in the dough", "hyd": "Not applicable"},
-    {"type": "Whole wheat flour", "protein": "13 to 14%", "w": "Varies", "use": "10 to 30% for a nutty flavour", "hyd": "Add 2 to 5 points of water"}
-  ],
-  "flourNote": "W measures a flour's strength, meaning its ability to hold gas through a long fermentation. It mostly appears on Italian bags. For North American flours, go by the protein content on the nutrition label. The values above are typical ranges.",
-  "yeasts": [
-    {"type": "Fresh yeast", "ratio": "3", "note": "Moist cake yeast, keeps 2 to 3 weeks in the fridge. The standard in Italian pizzerias."},
-    {"type": "Active dry yeast", "ratio": "1.25", "note": "Granules to activate in a little warm water (no hotter than 38 °C) for 10 minutes."},
-    {"type": "Instant dry yeast", "ratio": "1", "note": "Mixes straight into the flour. The most convenient and stable choice at home."},
-    {"type": "Liquid sourdough starter", "ratio": "15 to 25% of flour weight", "note": "More acidity and complexity. Less predictable fermentation: watch the volume, not the clock."}
-  ],
-  "yeastNote": "\"Equivalent\" column: the amount to use in place of 1 g of instant yeast. Example: 1 g instant = 3 g fresh = 1.25 g active dry.",
-  "ingredients": [
-    {"name": "Tomatoes", "tip": "Good-quality whole peeled tomatoes, crushed by hand. San Marzano DOP are excellent, but many ripe Italian or Californian tomatoes do just as well. Be wary of \"San Marzano style\" labels, which guarantee nothing."},
-    {"name": "Fior di latte", "tip": "Fresh cow's-milk mozzarella. Cut it the day before and let it drain in a sieve in the fridge: less water, no soggy pizza."},
-    {"name": "Buffalo mozzarella", "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven rather than at the start."},
-    {"name": "Low-moisture mozzarella", "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains anti-caking starch that hurts the melt."},
-    {"name": "Olive oil", "tip": "A fruity extra-virgin oil to finish, raw. For baking, a more neutral oil is fine."},
-    {"name": "Basil", "tip": "Added before baking it darkens but perfumes the pizza. Added after, it stays green and fresh. Neapolitan pizzaioli often do both."},
-    {"name": "Cured meats", "tip": "Small-diameter pepperoni curls up as it bakes into crispy cups. Prosciutto always goes on after baking, or it toughens and turns salty."},
-    {"name": "Salt", "tip": "Fine sea salt in the dough so it dissolves quickly. Save flaky salt for finishing white pizzas."}
-  ]
+  {
+   "date": "2026-11-16",
+   "title": "Domino's launches the Sweet Heat Smokehouse",
+   "summary": "Domino's has added a new specialty pizza, the Sweet Heat Smokehouse, to its Mix & Match deal. It's one more sign that sweet, smoky and spicy flavours are driving this season's new menu items.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/domino-s-adds-a-new-specialty-pizza-to-the-menu",
+   "tag": "Chains"
+  },
+  {
+   "date": "2026-11-05",
+   "title": "Papa Johns unveils its \"Unbox Better\" plan",
+   "summary": "With sales still sliding, Papa Johns has laid out a turnaround plan meant to strengthen both the brand and its franchise system. Earlier this year the chain had already announced hundreds of store closures.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/papa-johns-unveils-unbox-better-plan-amid-continued-sales-slump",
+   "tag": "Industry"
+  },
+  {
+   "date": "2026-11-02",
+   "title": "Canada: Papa Johns adds a 16-inch XL pizza",
+   "summary": "Papa Johns Canada is offering a 16-inch one-topping XL pizza for $19.99 at participating restaurants from November 2, 2026 to January 3, 2027.",
+   "source": "Franchising.com",
+   "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-09-22",
+   "title": "Sydney pizzaiolo named Pizza Maker of the Year",
+   "summary": "Daniel Semrani, founder of Gigi's in Balmain, Sydney, received the Pizza Maker of the Year title in the 50 Top Pizza world awards, while his pizzeria placed 16th in the global ranking.",
+   "source": "Time Out Sydney",
+   "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
+   "tag": "Rankings"
+  },
+  {
+   "date": "2026-09-17",
+   "title": "50 Top Pizza 2026: London dethrones New York",
+   "summary": "Napoli on the Road, Michele Pascarella's pizzeria in London's Chiswick neighbourhood, took first place in the 50 Top Pizza world ranking announced in Naples. Two-time winner Una Pizza Napoletana in New York slipped to second, ahead of Confine in Milan.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/culture/2026/09/17/napoli-on-the-road-london-pizzeria-crowned-worlds-best-at-global-awards",
+   "tag": "Rankings"
+  },
+  {
+   "date": "2026-09-16",
+   "title": "Japan places three pizzerias in the world top 100",
+   "summary": "Two Tokyo spots and one in Nagoya made the 50 Top Pizza World 2026 list, which anonymously rates the pizza, service, wine list and atmosphere. RistoPizza by Napoli sta' ca' broke into the top 10.",
+   "source": "Time Out Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
+   "tag": "Rankings"
+  },
+  {
+   "date": "2026-08-25",
+   "title": "French pizzaiolo wins the REAL California Pizza Challenge",
+   "summary": "Boris Berard won the Anaheim competition with a California-inspired lamb pizza. The victory earns him a spot at the 2027 World Pizza Championship in Parma, Italy, with the U.S. Pizza Team.",
+   "source": "PMQ Pizza Magazine",
+   "url": "https://www.pmq.com/boris-berard-claims-championship-trophy-in-real-california-pizza-challenge-nail-biter/",
+   "tag": "Competition"
+  },
+  {
+   "date": "2026-04-13",
+   "title": "Toronto: a world title before opening a pizzeria",
+   "summary": "Paulo Guerra, a Toronto pizza maker who does not yet have his own restaurant, won the Classica division of the International Pizza Challenge in Las Vegas with a black-truffle and mushroom pizza.",
+   "source": "Pizza Today",
+   "url": "https://pizzatoday.com/news/aspiring-restaurateur-paulo-guerra-racks-up-world-pizza-title-before-opening-his-first-pizzeria/617290/",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-04-06",
+   "title": "Montreal on top: Mirko D'Agata is Pizza Maker of the Year",
+   "summary": "The executive chef of Pizzeria No. 900 won the Pan division and the top title at the International Pizza Challenge in Las Vegas. The Montreal group came home with titles in three divisions.",
+   "source": "Pizza Today",
+   "url": "https://pizzatoday.com/news/2026-pizza-maker-of-the-year-is-mirko-dagata-of-pizzeria-no-900-in-montreal-quebec-canada-international-pizza-challenge/617253/",
+   "tag": "Canada"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "pate-napolitaine-48h",
+   "slug": "48-hour-neapolitan-dough",
+   "title": "48-hour Neapolitan dough",
+   "style": "Neapolitan",
+   "time": "48 h (20 min hands-on)",
+   "yield": "6 balls of 270 g",
+   "date": "2026-11-30",
+   "intro": "The base for all our round pizzas. A slow, cold fermentation gives a light, easy-to-digest crust full of flavour, using very little yeast.",
+   "ingredients": [
+    "1000 g 00 flour (W 260 to 300) or bread flour",
+    "650 g cold water (65%)",
+    "28 g fine salt (2.8%)",
+    "1.2 g instant dry yeast (or 3.5 g fresh yeast)"
+   ],
+   "steps": [
+    "Dissolve the yeast in the water. Add 90% of the flour and mix until no dry flour remains.",
+    "Add the salt, then the rest of the flour. Knead for 8 to 10 minutes until the dough is smooth and stretches without tearing.",
+    "Rest for 2 hours at room temperature, covered, with a stretch and fold every 30 minutes during the first hour.",
+    "Transfer to an oiled container and refrigerate (3 to 4 °C) for 40 to 44 hours.",
+    "Divide into 270 g pieces and shape into tight balls. Let them rise 4 to 6 hours at room temperature until almost doubled.",
+    "Open by hand from the centre outward, keeping a 1.5 cm rim. Top and bake."
+   ],
+   "tip": "In a home oven: put a stone or steel on the top rack, preheat for 1 hour at the highest setting, then switch on the broiler for 2 minutes right before launching the pizza. Bake 5 to 7 minutes."
+  },
+  {
+   "id": "bianca-courge-sauge",
+   "slug": "squash-sage-gorgonzola-bianca",
+   "title": "Roasted squash bianca with brown-butter sage and gorgonzola",
+   "style": "Autumn bianca",
+   "time": "45 min (with dough ready)",
+   "yield": "2 pizzas",
+   "date": "2026-11-30",
+   "intro": "A seasonal white pizza: sweet squash, bitter fried sage and bold gorgonzola. Hazelnuts bring the crunch.",
+   "ingredients": [
+    "2 dough balls of 270 g",
+    "350 g butternut squash in 1 cm cubes",
+    "160 g fior di latte, drained and torn",
+    "70 g gorgonzola dolce",
+    "40 g butter and 12 sage leaves",
+    "30 g toasted hazelnuts, roughly chopped",
+    "Olive oil, salt, pepper, lemon zest"
+   ],
+   "steps": [
+    "Roast the squash for 25 minutes at 220 °C with a drizzle of oil and some salt. It should caramelize at the edges.",
+    "Cook the butter until it foams and turns nutty brown, then fry the sage leaves in it for 20 seconds. Keep the butter.",
+    "Open the dough, brush with a spoonful of brown butter, add the fior di latte, then the squash.",
+    "Bake, then dot with small pieces of gorgonzola as soon as it comes out of the oven so it barely melts.",
+    "Finish with the fried sage, hazelnuts, a little lemon zest and black pepper."
+   ],
+   "tip": "The lemon zest isn't decoration: it cuts through the richness of the butter and cheese. Don't skip it."
+  },
+  {
+   "id": "teglia-pommes-de-terre",
+   "slug": "roman-teglia-potato-rosemary",
+   "title": "Roman teglia with potato, rosemary and stracciatella",
+   "style": "Roman pan pizza",
+   "time": "26 h (30 min hands-on)",
+   "yield": "1 tray, 30 × 40 cm",
+   "date": "2026-11-30",
+   "intro": "A very wet dough baked in a tray, open-crumbed like focaccia but crispier. In Rome it's cut with scissors and sold by weight.",
+   "ingredients": [
+    "500 g bread flour (12.5 to 13.5% protein)",
+    "400 g water (80%), 50 g of it held back",
+    "13 g salt, 15 g olive oil",
+    "1.5 g instant dry yeast",
+    "2 Yukon Gold potatoes, sliced 2 mm thick",
+    "125 g stracciatella, rosemary, flaky salt"
+   ],
+   "steps": [
+    "Mix the flour, yeast and 350 g of water. Rest for 20 minutes.",
+    "Add the salt, then trickle in the remaining water while kneading, and finally the oil. The dough should turn glossy.",
+    "Do 3 sets of folds 20 minutes apart, then refrigerate for 24 hours in an oiled container.",
+    "Tip onto a well-oiled tray and spread with your fingertips without crushing the bubbles. Rise for 2 hours.",
+    "Cover with potato slices that have soaked 10 minutes in salted water and been patted dry. Add rosemary and oil.",
+    "Bake 18 to 22 minutes at 250 °C on the lowest rack. Top with stracciatella straight out of the oven."
+   ],
+   "tip": "Wet hands are your best tool with an 80% dough: never flour the counter, or the bubbles will close up."
+  },
+  {
+   "id": "detroit-cheddar",
+   "slug": "detroit-aged-cheddar-pepperoni",
+   "title": "Detroit with aged cheddar and cupping pepperoni",
+   "style": "Detroit",
+   "time": "6 h (30 min hands-on)",
+   "yield": "1 pan, 25 × 35 cm",
+   "date": "2026-11-30",
+   "intro": "A Quebec take on the Detroit square: aged cheddar stands in for American brick cheese and forms a caramelized cheese crust around the edges.",
+   "ingredients": [
+    "350 g bread flour, 255 g water (73%), 8 g salt, 2 g instant yeast",
+    "15 g melted butter for the pan",
+    "200 g whole-milk mozzarella, cubed, plus 150 g 2-year aged cheddar, cubed",
+    "70 g small-diameter pepperoni",
+    "250 ml cooked tomato sauce with oregano and garlic"
+   ],
+   "steps": [
+    "Mix all the dough ingredients, rest 20 minutes, then do 2 sets of folds.",
+    "Place the dough in the buttered pan. After 1 hour, stretch it into the corners. Let it rise 3 to 4 hours.",
+    "Lay the pepperoni directly on the dough, then the cheese, all the way to the walls of the pan.",
+    "Bake 14 to 16 minutes at 260 °C on the bottom rack.",
+    "Release with a metal spatula, then spoon the hot sauce over the top in two stripes."
+   ],
+   "tip": "The cheese has to touch the metal of the pan: that's where the crispy, almost burnt edge that makes Detroit famous forms."
+  },
+  {
+   "id": "truite-fumee",
+   "slug": "smoked-trout-dill-pizza",
+   "title": "Northern pie: smoked trout, dill cream and pickled onion",
+   "style": "Neapolitan, topped after baking",
+   "time": "30 min (with dough ready)",
+   "yield": "2 pizzas",
+   "date": "2026-11-30",
+   "intro": "The base bakes with a little cheese, then everything else goes on cold. The hot-cold contrast works like a well-loaded bagel.",
+   "ingredients": [
+    "2 dough balls of 270 g",
+    "120 g fior di latte, drained",
+    "150 g cold-smoked trout",
+    "120 g thick crème fraîche, 1 tbsp chopped dill, lemon zest",
+    "1/2 red onion, pickled 30 minutes in cider vinegar",
+    "Capers, black pepper, olive oil"
+   ],
+   "steps": [
+    "Mix the crème fraîche, dill, zest and a pinch of salt. Refrigerate.",
+    "Open the dough, add a drizzle of oil and the fior di latte, then bake.",
+    "Let it cool for 1 minute, then dot with the dill cream.",
+    "Lay the trout in ribbons, add the well-drained pickled onion and a few capers. Finish with plenty of pepper."
+   ],
+   "tip": "Wait a minute before topping: on a blazing-hot pizza the cream melts and runs, and the fish cooks."
+  }
+ ],
+ "techniques": [
+  {
+   "title": "Think in baker's percentages",
+   "body": "Every ingredient is expressed as a percentage of the flour weight, which counts as 100%. A 65% dough has 650 g of water per 1 kg of flour. This makes recipes easy to compare and to scale to any quantity.",
+   "points": [
+    "Neapolitan: 58 to 68%",
+    "New York: 60 to 65%, with 1 to 3% oil",
+    "Detroit: 70 to 75%",
+    "Roman pan: 75 to 85%"
+   ]
+  },
+  {
+   "title": "Cold fermentation is your best friend",
+   "body": "In the fridge the yeast slows down, but enzymes keep turning starch into sugars and building flavour. The result is a crust that browns better, tastes richer and is easier to digest. Let the dough warm up before opening it.",
+   "points": [
+    "24 h: already a clear difference",
+    "48 h: the best balance of flavour and ease",
+    "72 h: deeper flavour, but you need a strong flour"
+   ]
+  },
+  {
+   "title": "Ball tightly",
+   "body": "Balling creates a taut skin that traps gas and gives a puffy rim. Tuck the edges underneath, then roll the ball on the counter while pinching the bottom. A smooth, untorn surface means you got it right.",
+   "points": [
+    "Keep the balls covered so they don't form a crust",
+    "Leave room between them to expand",
+    "If the dough fights back, let it rest 15 minutes"
+   ]
+  },
+  {
+   "title": "Open without a rolling pin",
+   "body": "A rolling pin pushes the gas out of the rim. Press with your fingertips from the centre outward, leaving 1.5 cm untouched, then stretch the dough by passing it from hand to hand. Gravity does the rest.",
+   "points": [
+    "Dust with fine semolina (rimacinata)",
+    "Got a hole? Pinch it closed and keep going",
+    "Top quickly, on the peel, so the dough doesn't stick"
+   ]
+  },
+  {
+   "title": "Baking in a home oven",
+   "body": "A home oven tops out around 290 °C, far from the 450 °C of a wood-fired oven. Thermal mass makes up for it: a 6 mm steel stores and transfers heat much better than a stone. Put the steel close to the broiler so the top and bottom cook together.",
+   "points": [
+    "Preheat at least 45 minutes",
+    "Broiler on high for the last 2 minutes",
+    "Use a slightly wetter dough (66 to 70%) for the longer bake"
+   ]
+  },
+  {
+   "title": "Don't cook Neapolitan sauce",
+   "body": "On a Neapolitan pizza the tomato cooks only once, in the oven. Crush whole peeled tomatoes by hand or with a food mill, with nothing but salt. A pre-reduced sauce turns dull and too concentrated after baking.",
+   "points": [
+    "About 80 g of sauce per 30 cm pizza",
+    "Drain the tomatoes if they're very watery",
+    "Basil and oil after baking, or just before"
+   ]
+  }
+ ],
+ "flours": [
+  {
+   "type": "\"Pizzeria\" 00 flour",
+   "protein": "11.5 to 12.5%",
+   "w": "W 260 to 320",
+   "use": "Neapolitan, 24 to 72 h fermentation",
+   "hyd": "60 to 68%"
+  },
+  {
+   "type": "Type 0 / Manitoba flour",
+   "protein": "13 to 15%",
+   "w": "W 330 to 400",
+   "use": "Long maturations, blended with 00",
+   "hyd": "65 to 80%"
+  },
+  {
+   "type": "Canadian bread flour",
+   "protein": "13 to 14%",
+   "w": "Rarely listed",
+   "use": "New York, Detroit, teglia, home oven",
+   "hyd": "62 to 80%"
+  },
+  {
+   "type": "Canadian all-purpose flour",
+   "protein": "about 12 to 13%",
+   "w": "Rarely listed",
+   "use": "Fine for a 24 h dough",
+   "hyd": "60 to 66%"
+  },
+  {
+   "type": "Semola rimacinata (durum)",
+   "protein": "12 to 13%",
+   "w": "Not applicable",
+   "use": "Dusting the peel, or 10 to 20% in the dough",
+   "hyd": "Not applicable"
+  },
+  {
+   "type": "Whole wheat flour",
+   "protein": "13 to 14%",
+   "w": "Varies",
+   "use": "10 to 30% for a nutty flavour",
+   "hyd": "Add 2 to 5 points of water"
+  }
+ ],
+ "flourNote": "W measures a flour's strength, meaning its ability to hold gas through a long fermentation. It mostly appears on Italian bags. For North American flours, go by the protein content on the nutrition label. The values above are typical ranges.",
+ "yeasts": [
+  {
+   "type": "Fresh yeast",
+   "ratio": "3",
+   "note": "Moist cake yeast, keeps 2 to 3 weeks in the fridge. The standard in Italian pizzerias."
+  },
+  {
+   "type": "Active dry yeast",
+   "ratio": "1.25",
+   "note": "Granules to activate in a little warm water (no hotter than 38 °C) for 10 minutes."
+  },
+  {
+   "type": "Instant dry yeast",
+   "ratio": "1",
+   "note": "Mixes straight into the flour. The most convenient and stable choice at home."
+  },
+  {
+   "type": "Liquid sourdough starter",
+   "ratio": "15 to 25% of flour weight",
+   "note": "More acidity and complexity. Less predictable fermentation: watch the volume, not the clock."
+  }
+ ],
+ "yeastNote": "\"Equivalent\" column: the amount to use in place of 1 g of instant yeast. Example: 1 g instant = 3 g fresh = 1.25 g active dry.",
+ "ingredients": [
+  {
+   "name": "Tomatoes",
+   "tip": "Good-quality whole peeled tomatoes, crushed by hand. San Marzano DOP are excellent, but many ripe Italian or Californian tomatoes do just as well. Be wary of \"San Marzano style\" labels, which guarantee nothing."
+  },
+  {
+   "name": "Fior di latte",
+   "tip": "Fresh cow's-milk mozzarella. Cut it the day before and let it drain in a sieve in the fridge: less water, no soggy pizza."
+  },
+  {
+   "name": "Buffalo mozzarella",
+   "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven rather than at the start."
+  },
+  {
+   "name": "Low-moisture mozzarella",
+   "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains anti-caking starch that hurts the melt."
+  },
+  {
+   "name": "Olive oil",
+   "tip": "A fruity extra-virgin oil to finish, raw. For baking, a more neutral oil is fine."
+  },
+  {
+   "name": "Basil",
+   "tip": "Added before baking it darkens but perfumes the pizza. Added after, it stays green and fresh. Neapolitan pizzaioli often do both."
+  },
+  {
+   "name": "Cured meats",
+   "tip": "Small-diameter pepperoni curls up as it bakes into crispy cups. Prosciutto always goes on after baking, or it toughens and turns salty."
+  },
+  {
+   "name": "Salt",
+   "tip": "Fine sea salt in the dough so it dissolves quickly. Save flaky salt for finishing white pizzas."
+  }
+ ]
 }

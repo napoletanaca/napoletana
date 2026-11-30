@@ -89,6 +89,7 @@
  "recipes": [
   {
    "id": "pate-napolitaine-48h",
+   "slug": "pate-napolitaine-48h",
    "title": "Pâte napolitaine en 48 heures",
    "style": "Napolitaine",
    "time": "48 h (20 min de travail)",
@@ -113,6 +114,7 @@
   },
   {
    "id": "bianca-courge-sauge",
+   "slug": "bianca-courge-sauge",
    "title": "Bianca courge rôtie, sauge au beurre noisette et gorgonzola",
    "style": "Bianca d'automne",
    "time": "45 min (avec pâte prête)",
@@ -139,6 +141,7 @@
   },
   {
    "id": "teglia-pommes-de-terre",
+   "slug": "teglia-pommes-de-terre",
    "title": "Teglia romaine pommes de terre, romarin et stracciatella",
    "style": "Romaine en plaque",
    "time": "26 h (30 min de travail)",
@@ -165,6 +168,7 @@
   },
   {
    "id": "detroit-cheddar",
+   "slug": "detroit-cheddar",
    "title": "Detroit au cheddar fort et pepperoni qui frise",
    "style": "Detroit",
    "time": "6 h (30 min de travail)",
@@ -189,6 +193,7 @@
   },
   {
    "id": "truite-fumee",
+   "slug": "truite-fumee",
    "title": "Pizza du Nord : truite fumée, crème à l'aneth et oignon mariné",
    "style": "Napolitaine, garnie après cuisson",
    "time": "30 min (avec pâte prête)",
