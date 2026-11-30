@@ -312,42 +312,48 @@
    "protein": "11.5 to 12.5%",
    "w": "W 260 to 320",
    "use": "Neapolitan, 24 to 72 h fermentation",
-   "hyd": "60 to 68%"
+   "hyd": "60 to 68%",
+   "icon": "farine-00"
   },
   {
    "type": "Type 0 / Manitoba flour",
    "protein": "13 to 15%",
    "w": "W 330 to 400",
    "use": "Long maturations, blended with 00",
-   "hyd": "65 to 80%"
+   "hyd": "65 to 80%",
+   "icon": "farine-0"
   },
   {
    "type": "Canadian bread flour",
    "protein": "13 to 14%",
    "w": "Rarely listed",
    "use": "New York, Detroit, teglia, home oven",
-   "hyd": "62 to 80%"
+   "hyd": "62 to 80%",
+   "icon": "farine-pain"
   },
   {
    "type": "Canadian all-purpose flour",
    "protein": "about 12 to 13%",
    "w": "Rarely listed",
    "use": "Fine for a 24 h dough",
-   "hyd": "60 to 66%"
+   "hyd": "60 to 66%",
+   "icon": "farine-tout-usage"
   },
   {
    "type": "Semola rimacinata (durum)",
    "protein": "12 to 13%",
    "w": "Not applicable",
    "use": "Dusting the peel, or 10 to 20% in the dough",
-   "hyd": "Not applicable"
+   "hyd": "Not applicable",
+   "icon": "semoule"
   },
   {
    "type": "Whole wheat flour",
    "protein": "13 to 14%",
    "w": "Varies",
    "use": "10 to 30% for a nutty flavour",
-   "hyd": "Add 2 to 5 points of water"
+   "hyd": "Add 2 to 5 points of water",
+   "icon": "farine-entiere"
   }
  ],
  "flourNote": "W measures a flour's strength, meaning its ability to hold gas through a long fermentation. It mostly appears on Italian bags. For North American flours, go by the protein content on the nutrition label. The values above are typical ranges.",
@@ -355,41 +361,49 @@
   {
    "type": "Fresh yeast",
    "ratio": "3",
-   "note": "Moist cake yeast, keeps 2 to 3 weeks in the fridge. The standard in Italian pizzerias."
+   "note": "Moist cake yeast, keeps 2 to 3 weeks in the fridge. The standard in Italian pizzerias.",
+   "icon": "levure-fraiche"
   },
   {
    "type": "Active dry yeast",
    "ratio": "1.25",
-   "note": "Granules to activate in a little warm water (no hotter than 38 °C) for 10 minutes."
+   "note": "Granules to activate in a little warm water (no hotter than 38 °C) for 10 minutes.",
+   "icon": "levure-active"
   },
   {
    "type": "Instant dry yeast",
    "ratio": "1",
-   "note": "Mixes straight into the flour. The most convenient and stable choice at home."
+   "note": "Mixes straight into the flour. The most convenient and stable choice at home.",
+   "icon": "levure-instantanee"
   },
   {
    "type": "Liquid sourdough starter",
    "ratio": "15 to 25% of flour weight",
-   "note": "More acidity and complexity. Less predictable fermentation: watch the volume, not the clock."
+   "note": "More acidity and complexity. Less predictable fermentation: watch the volume, not the clock.",
+   "icon": "levain"
   }
  ],
  "yeastNote": "\"Equivalent\" column: the amount to use in place of 1 g of instant yeast. Example: 1 g instant = 3 g fresh = 1.25 g active dry.",
  "ingredients": [
   {
    "name": "Olive oil",
-   "tip": "A fruity extra-virgin oil to finish, raw. For baking, a more neutral oil is fine."
+   "tip": "A fruity extra-virgin oil to finish, raw. For baking, a more neutral oil is fine.",
+   "icon": "huile"
   },
   {
    "name": "Basil",
-   "tip": "Added before baking it darkens but perfumes the pizza. Added after, it stays green and fresh. Neapolitan pizzaioli often do both."
+   "tip": "Added before baking it darkens but perfumes the pizza. Added after, it stays green and fresh. Neapolitan pizzaioli often do both.",
+   "icon": "basilic"
   },
   {
    "name": "Cured meats",
-   "tip": "Small-diameter pepperoni curls up as it bakes into crispy cups. Prosciutto always goes on after baking, or it toughens and turns salty."
+   "tip": "Small-diameter pepperoni curls up as it bakes into crispy cups. Prosciutto always goes on after baking, or it toughens and turns salty.",
+   "icon": "charcuterie"
   },
   {
    "name": "Salt",
-   "tip": "Fine sea salt in the dough so it dissolves quickly. Save flaky salt for finishing white pizzas."
+   "tip": "Fine sea salt in the dough so it dissolves quickly. Save flaky salt for finishing white pizzas.",
+   "icon": "sel"
   }
  ],
  "tomatoes": {
@@ -397,27 +411,33 @@
   "items": [
    {
     "name": "San Marzano dell'Agro Sarnese-Nocerino DOP",
-    "tip": "A long, meaty, low-acid tomato grown near Naples. Check the can for the DOP logo and lot number: \"San Marzano style\" guarantees neither the origin nor the variety."
+    "tip": "A long, meaty, low-acid tomato grown near Naples. Check the can for the DOP logo and lot number: \"San Marzano style\" guarantees neither the origin nor the variety.",
+    "icon": "san-marzano"
    },
    {
     "name": "Whole peeled tomatoes (pelati)",
-    "tip": "The base in most pizzerias. Buy them whole rather than crushed, as whole tomatoes are usually better quality, and crush them by hand or with a food mill."
+    "tip": "The base in most pizzerias. Buy them whole rather than crushed, as whole tomatoes are usually better quality, and crush them by hand or with a food mill.",
+    "icon": "pelati"
    },
    {
     "name": "Pomodorino del Piennolo del Vesuvio DOP",
-    "tip": "Small tomatoes from the slopes of Vesuvius, kept in clusters. Their concentrated flavour suits pizzas where the tomato is the star."
+    "tip": "Small tomatoes from the slopes of Vesuvius, kept in clusters. Their concentrated flavour suits pizzas where the tomato is the star.",
+    "icon": "piennolo"
    },
    {
     "name": "Red or yellow datterini",
-    "tip": "Small, sweet tomatoes, jarred or fresh. They add colour and sweetness to contemporary pizzas, often dotted on rather than used as a sauce."
+    "tip": "Small, sweet tomatoes, jarred or fresh. They add colour and sweetness to contemporary pizzas, often dotted on rather than used as a sauce.",
+    "icon": "datterini"
    },
    {
     "name": "Passata",
-    "tip": "A smooth, convenient purée with no texture. It works better in a cooked New York or Detroit sauce than on a Neapolitan."
+    "tip": "A smooth, convenient purée with no texture. It works better in a cooked New York or Detroit sauce than on a Neapolitan.",
+    "icon": "passata"
    },
    {
     "name": "Fresh tomatoes",
-    "tip": "Too watery for sauce. In season, use them thinly sliced and well drained, or raw after baking."
+    "tip": "Too watery for sauce. In season, use them thinly sliced and well drained, or raw after baking.",
+    "icon": "tomate-fraiche"
    }
   ],
   "points": [
@@ -432,43 +452,53 @@
   "items": [
    {
     "name": "Fior di latte",
-    "tip": "Fresh cow's-milk mozzarella, the cheese of the classic Neapolitan. Cut it the day before and let it drain in the fridge. Allow 80 to 100 g per pizza."
+    "tip": "Fresh cow's-milk mozzarella, the cheese of the classic Neapolitan. Cut it the day before and let it drain in the fridge. Allow 80 to 100 g per pizza.",
+    "icon": "fior-di-latte"
    },
    {
     "name": "Mozzarella di bufala Campana DOP",
-    "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven, torn into pieces."
+    "tip": "Richer and tangier, but very wet. Add it halfway through baking or right out of the oven, torn into pieces.",
+    "icon": "bufala"
    },
    {
     "name": "Low-moisture whole-milk mozzarella",
-    "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains starch that hurts the melt."
+    "tip": "The cheese of New York slice shops and Detroit pies. Buy it as a block and grate it yourself: pre-shredded cheese contains starch that hurts the melt.",
+    "icon": "mozza-bloc"
    },
    {
     "name": "Provola affumicata",
-    "tip": "Smoked, drier mozzarella. Its smoky aroma suits white pizzas, grilled vegetables and sausage."
+    "tip": "Smoked, drier mozzarella. Its smoky aroma suits white pizzas, grilled vegetables and sausage.",
+    "icon": "provola"
    },
    {
     "name": "Parmigiano Reggiano and Grana Padano",
-    "tip": "Finely grated to finish, or in small amounts before baking. They add salt, so cut back elsewhere."
+    "tip": "Finely grated to finish, or in small amounts before baking. They add salt, so cut back elsewhere.",
+    "icon": "parmigiano"
    },
    {
     "name": "Pecorino Romano",
-    "tip": "Saltier and sharper than Parmesan. Perfect on a cacio e pepe pizza or with guanciale."
+    "tip": "Saltier and sharper than Parmesan. Perfect on a cacio e pepe pizza or with guanciale.",
+    "icon": "pecorino"
    },
    {
     "name": "Ricotta",
-    "tip": "In spoonfuls after baking, or inside a calzone. Drain it for an hour if it's very wet."
+    "tip": "In spoonfuls after baking, or inside a calzone. Drain it for an hour if it's very wet.",
+    "icon": "ricotta"
    },
    {
     "name": "Gorgonzola",
-    "tip": "Melts very fast: add it near the end of baking or right out of the oven, in small pieces."
+    "tip": "Melts very fast: add it near the end of baking or right out of the oven, in small pieces.",
+    "icon": "gorgonzola"
    },
    {
     "name": "Stracciatella and burrata",
-    "tip": "Always after baking, cold. Heat would melt them and release their cream."
+    "tip": "Always after baking, cold. Heat would melt them and release their cream.",
+    "icon": "burrata"
    },
    {
     "name": "Aged sharp cheddar",
-    "tip": "A great Quebec option for Detroit: mixed with mozzarella, it forms a caramelized crust around the edges of the pan."
+    "tip": "A great Quebec option for Detroit: mixed with mozzarella, it forms a caramelized crust around the edges of the pan.",
+    "icon": "cheddar"
    }
   ],
   "points": [

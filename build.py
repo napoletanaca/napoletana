@@ -13,6 +13,9 @@ import os
 import shutil
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import illus  # noqa: E402
+
 SITE = "https://napoletana.ca"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ("fr", "en")
@@ -375,8 +378,12 @@ def subpage_header(lang, title, lead, chips):
 </div></header>"""
 
 
-def card_list(items):
-    return '<div class="ingr">' + "".join(f'<div><b>{e(i["name"])}</b>{e(i["tip"])}</div>' for i in items) + "</div>"
+def card_list(items, default="basilic"):
+    return '<div class="ingr icards">' + "".join(f'<div class="icard">{illus.vignette(i.get("icon"), default)}<div><b>{e(i["name"])}</b>{e(i["tip"])}</div></div>' for i in items) + "</div>"
+
+
+def strip(items, label_key, default):
+    return '<div class="istrip">' + "".join(f'<figure>{illus.vignette(i.get("icon"), default)}<figcaption>{e(i[label_key])}</figcaption></figure>' for i in items) + "</div>"
 
 
 def keep_list(lang, points):
@@ -398,21 +405,23 @@ def ingredients_page(lang, d):
 <main>
 <section class="band" id="{ids[0]}"><div class="wrap">
   <h2>{e(t['tomT'])}</h2><p class="lede">{e(tom.get('intro', ''))}</p>
-  {card_list(tom.get('items', []))}
+  {card_list(tom.get('items', []), 'tomate-fraiche')}
   {keep_list(lang, tom.get('points', []))}
 </div></section>
 <section class="band calc" id="{ids[1]}"><div class="wrap">
   <h2>{e(t['cheT'])}</h2><p class="lede">{e(che.get('intro', ''))}</p>
-  {card_list(che.get('items', []))}
+  {card_list(che.get('items', []), 'fior-di-latte')}
   {keep_list(lang, che.get('points', []))}
 </div></section>
 <section class="band" id="{ids[2]}"><div class="wrap">
   <h2>{e(t['flT'])}</h2><p class="lede">{e(t['flL'])}</p>
+  {strip(d.get('flours', []), 'type', 'farine-00')}
   <div class="scroll"><table class="stack"><thead><tr>{th(t['flH'])}</tr></thead><tbody>{flours}</tbody></table></div>
   <p class="note">{e(d.get('flourNote', ''))}</p>
 </div></section>
 <section class="band calc" id="{ids[3]}"><div class="wrap">
   <h2>{e(t['yeT'])}</h2><p class="lede">{e(t['yeL'])}</p>
+  {strip(d.get('yeasts', []), 'type', 'levure-instantanee')}
   <div class="scroll"><table class="stack"><thead><tr>{th(t['yeH'])}</tr></thead><tbody>{yeasts}</tbody></table></div>
   <p class="note">{e(d.get('yeastNote', ''))}</p>
 </div></section>
@@ -434,10 +443,12 @@ def baking_page(lang, d):
         specs = "".join(f'<div class="spec"><span>{e(k)}</span><b>{e(v)}</b></div>' for k, v in ((t["specTemp"], b.get("temp")), (t["specTime"], b.get("time")), (t["specPre"], b.get("preheat"))) if v)
         tip = f'<div class="tip" style="margin-top:18px"><b>{e(t["tip"])}{":" if lang == "en" else " :"}</b> {e(b["tip"])}</div>' if b.get("tip") else ""
         secs += f"""<section class="band{' calc' if i % 2 else ''}" id="{e(b['id'])}"><div class="wrap">
+  <div class="bgrid"><div>
   <h2>{e(b['title'])}</h2><p class="lede">{e(b.get('intro', ''))}</p>
   <div class="specs">{specs}</div>
   <ul class="steps">{"".join(f"<li>{e(p)}</li>" for p in b.get('points', []))}</ul>
   {tip}
+  </div><figure class="bfig">{illus.oven(b['id'])}</figure></div>
 </div></section>
 """
     body = subpage_header(lang, t["bakePageT"], t["bakePageL"], chips) + f"\n<main>\n{secs}</main>"

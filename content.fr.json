@@ -312,42 +312,48 @@
    "protein": "11,5 à 12,5 %",
    "w": "W 260 à 320",
    "use": "Napolitaine, fermentations de 24 à 72 h",
-   "hyd": "60 à 68 %"
+   "hyd": "60 à 68 %",
+   "icon": "farine-00"
   },
   {
    "type": "Farine 0 / Manitoba",
    "protein": "13 à 15 %",
    "w": "W 330 à 400",
    "use": "Longues maturations, coupée avec de la 00",
-   "hyd": "65 à 80 %"
+   "hyd": "65 à 80 %",
+   "icon": "farine-0"
   },
   {
    "type": "Farine à pain canadienne",
    "protein": "13 à 14 %",
    "w": "Rarement indiqué",
    "use": "New York, Detroit, teglia, four domestique",
-   "hyd": "62 à 80 %"
+   "hyd": "62 à 80 %",
+   "icon": "farine-pain"
   },
   {
    "type": "Farine tout usage canadienne",
    "protein": "environ 12 à 13 %",
    "w": "Rarement indiqué",
    "use": "Correcte pour une pâte de 24 h",
-   "hyd": "60 à 66 %"
+   "hyd": "60 à 66 %",
+   "icon": "farine-tout-usage"
   },
   {
    "type": "Semoule de blé dur rimacinata",
    "protein": "12 à 13 %",
    "w": "Non applicable",
    "use": "Fariner la pelle, ou 10 à 20 % dans la pâte",
-   "hyd": "Non applicable"
+   "hyd": "Non applicable",
+   "icon": "semoule"
   },
   {
    "type": "Farine de blé entier",
    "protein": "13 à 14 %",
    "w": "Variable",
    "use": "10 à 30 % pour le goût de noisette",
-   "hyd": "Ajouter 2 à 5 points d'eau"
+   "hyd": "Ajouter 2 à 5 points d'eau",
+   "icon": "farine-entiere"
   }
  ],
  "flourNote": "Le W mesure la force d'une farine, c'est-à-dire sa capacité à retenir le gaz pendant une longue fermentation. Il figure surtout sur les sacs italiens. Pour les farines nord-américaines, fiez-vous au taux de protéines indiqué sur le tableau nutritionnel. Les valeurs ci-dessus sont des fourchettes habituelles.",
@@ -355,41 +361,49 @@
   {
    "type": "Levure fraîche",
    "ratio": "3",
-   "note": "Pain de levure humide, se conserve 2 à 3 semaines au réfrigérateur. La référence des pizzerias italiennes."
+   "note": "Pain de levure humide, se conserve 2 à 3 semaines au réfrigérateur. La référence des pizzerias italiennes.",
+   "icon": "levure-fraiche"
   },
   {
    "type": "Levure sèche active",
    "ratio": "1,25",
-   "note": "Granules à réactiver dans un peu d'eau tiède (pas plus de 38 °C) pendant 10 minutes."
+   "note": "Granules à réactiver dans un peu d'eau tiède (pas plus de 38 °C) pendant 10 minutes.",
+   "icon": "levure-active"
   },
   {
    "type": "Levure sèche instantanée",
    "ratio": "1",
-   "note": "Se mélange directement à la farine. La plus pratique et la plus stable à la maison."
+   "note": "Se mélange directement à la farine. La plus pratique et la plus stable à la maison.",
+   "icon": "levure-instantanee"
   },
   {
    "type": "Levain liquide",
    "ratio": "15 à 25 % du poids de farine",
-   "note": "Plus d'acidité et de complexité. Fermentation moins prévisible : surveiller le volume plutôt que l'horloge."
+   "note": "Plus d'acidité et de complexité. Fermentation moins prévisible : surveiller le volume plutôt que l'horloge.",
+   "icon": "levain"
   }
  ],
  "yeastNote": "Colonne « équivalence » : quantité à utiliser pour remplacer 1 g de levure instantanée. Exemple : 1 g d'instantanée = 3 g de fraîche = 1,25 g de sèche active.",
  "ingredients": [
   {
    "name": "Huile d'olive",
-   "tip": "Une huile vierge extra fruitée en finition, à cru. Pour la cuisson, une huile plus neutre suffit."
+   "tip": "Une huile vierge extra fruitée en finition, à cru. Pour la cuisson, une huile plus neutre suffit.",
+   "icon": "huile"
   },
   {
    "name": "Basilic",
-   "tip": "Ajouté avant cuisson, il noircit mais parfume la pizza. Ajouté après, il reste vert et frais. Les pizzaioli napolitains font souvent les deux."
+   "tip": "Ajouté avant cuisson, il noircit mais parfume la pizza. Ajouté après, il reste vert et frais. Les pizzaioli napolitains font souvent les deux.",
+   "icon": "basilic"
   },
   {
    "name": "Charcuteries",
-   "tip": "Le pepperoni à petit diamètre frise en cuisant et forme des coupelles croustillantes. Le prosciutto se pose toujours après la cuisson, sinon il durcit et devient salé."
+   "tip": "Le pepperoni à petit diamètre frise en cuisant et forme des coupelles croustillantes. Le prosciutto se pose toujours après la cuisson, sinon il durcit et devient salé.",
+   "icon": "charcuterie"
   },
   {
    "name": "Sel",
-   "tip": "Du sel fin de mer dans la pâte, pour qu'il se dissolve vite. Gardez la fleur de sel pour la finition des pizzas blanches."
+   "tip": "Du sel fin de mer dans la pâte, pour qu'il se dissolve vite. Gardez la fleur de sel pour la finition des pizzas blanches.",
+   "icon": "sel"
   }
  ],
  "tomatoes": {
@@ -397,27 +411,33 @@
   "items": [
    {
     "name": "San Marzano dell'Agro Sarnese-Nocerino DOP",
-    "tip": "Tomate allongée, à chair épaisse et peu acide, cultivée près de Naples. Vérifiez le logo DOP et le numéro de lot sur la boîte : la mention « type San Marzano » ne garantit ni l'origine ni la variété."
+    "tip": "Tomate allongée, à chair épaisse et peu acide, cultivée près de Naples. Vérifiez le logo DOP et le numéro de lot sur la boîte : la mention « type San Marzano » ne garantit ni l'origine ni la variété.",
+    "icon": "san-marzano"
    },
    {
     "name": "Tomates pelées entières (pelati)",
-    "tip": "La base de la plupart des pizzerias. Achetez-les entières plutôt que concassées, elles sont généralement de meilleure qualité, et écrasez-les à la main ou au moulin à légumes."
+    "tip": "La base de la plupart des pizzerias. Achetez-les entières plutôt que concassées, elles sont généralement de meilleure qualité, et écrasez-les à la main ou au moulin à légumes.",
+    "icon": "pelati"
    },
    {
     "name": "Pomodorino del Piennolo del Vesuvio DOP",
-    "tip": "Petites tomates des pentes du Vésuve, conservées en grappes. Leur goût très concentré convient aux pizzas où la tomate est l'ingrédient vedette."
+    "tip": "Petites tomates des pentes du Vésuve, conservées en grappes. Leur goût très concentré convient aux pizzas où la tomate est l'ingrédient vedette.",
+    "icon": "piennolo"
    },
    {
     "name": "Datterini rouges ou jaunes",
-    "tip": "Petites tomates sucrées, en bocal ou fraîches. Elles apportent couleur et douceur aux pizzas contemporaines, souvent en touches plutôt qu'en sauce."
+    "tip": "Petites tomates sucrées, en bocal ou fraîches. Elles apportent couleur et douceur aux pizzas contemporaines, souvent en touches plutôt qu'en sauce.",
+    "icon": "datterini"
    },
    {
     "name": "Passata",
-    "tip": "Purée lisse et pratique, mais sans texture. Elle convient mieux à une sauce cuite pour la New York ou la Detroit qu'à une napolitaine."
+    "tip": "Purée lisse et pratique, mais sans texture. Elle convient mieux à une sauce cuite pour la New York ou la Detroit qu'à une napolitaine.",
+    "icon": "passata"
    },
    {
     "name": "Tomates fraîches",
-    "tip": "Trop aqueuses pour une sauce. En saison, utilisez-les en tranches fines bien égouttées, ou crues après la cuisson."
+    "tip": "Trop aqueuses pour une sauce. En saison, utilisez-les en tranches fines bien égouttées, ou crues après la cuisson.",
+    "icon": "tomate-fraiche"
    }
   ],
   "points": [
@@ -432,43 +452,53 @@
   "items": [
    {
     "name": "Fior di latte",
-    "tip": "La mozzarella de vache fraîche, fromage de la napolitaine classique. Coupez-la la veille et laissez-la égoutter au réfrigérateur. Comptez 80 à 100 g par pizza."
+    "tip": "La mozzarella de vache fraîche, fromage de la napolitaine classique. Coupez-la la veille et laissez-la égoutter au réfrigérateur. Comptez 80 à 100 g par pizza.",
+    "icon": "fior-di-latte"
    },
    {
     "name": "Mozzarella di bufala Campana DOP",
-    "tip": "Plus riche et plus acidulée, mais très humide. Ajoutez-la à mi-cuisson ou à la sortie du four, déchirée en morceaux."
+    "tip": "Plus riche et plus acidulée, mais très humide. Ajoutez-la à mi-cuisson ou à la sortie du four, déchirée en morceaux.",
+    "icon": "bufala"
    },
    {
     "name": "Mozzarella pleine faible humidité",
-    "tip": "Le fromage des pizzerias new-yorkaises et de la Detroit. Achetez-la en bloc et râpez-la vous-même : la version déjà râpée contient de l'amidon qui gêne la fonte."
+    "tip": "Le fromage des pizzerias new-yorkaises et de la Detroit. Achetez-la en bloc et râpez-la vous-même : la version déjà râpée contient de l'amidon qui gêne la fonte.",
+    "icon": "mozza-bloc"
    },
    {
     "name": "Provola affumicata",
-    "tip": "Mozzarella fumée, plus sèche. Son parfum fumé convient aux pizzas blanches, aux légumes grillés et à la saucisse."
+    "tip": "Mozzarella fumée, plus sèche. Son parfum fumé convient aux pizzas blanches, aux légumes grillés et à la saucisse.",
+    "icon": "provola"
    },
    {
     "name": "Parmigiano Reggiano et Grana Padano",
-    "tip": "En finition, râpés finement, ou en petite quantité avant la cuisson. Ils salent la pizza : réduisez le sel ailleurs."
+    "tip": "En finition, râpés finement, ou en petite quantité avant la cuisson. Ils salent la pizza : réduisez le sel ailleurs.",
+    "icon": "parmigiano"
    },
    {
     "name": "Pecorino Romano",
-    "tip": "Plus salé et plus piquant que le parmesan. Parfait sur une pizza cacio e pepe ou avec du guanciale."
+    "tip": "Plus salé et plus piquant que le parmesan. Parfait sur une pizza cacio e pepe ou avec du guanciale.",
+    "icon": "pecorino"
    },
    {
     "name": "Ricotta",
-    "tip": "En cuillerées après la cuisson, ou dans un calzone. Égouttez-la une heure si elle est très humide."
+    "tip": "En cuillerées après la cuisson, ou dans un calzone. Égouttez-la une heure si elle est très humide.",
+    "icon": "ricotta"
    },
    {
     "name": "Gorgonzola",
-    "tip": "Fond très vite : ajoutez-le en fin de cuisson ou à la sortie du four, en petits morceaux."
+    "tip": "Fond très vite : ajoutez-le en fin de cuisson ou à la sortie du four, en petits morceaux.",
+    "icon": "gorgonzola"
    },
    {
     "name": "Stracciatella et burrata",
-    "tip": "Toujours après la cuisson, à froid. La chaleur les ferait fondre et rendre leur crème."
+    "tip": "Toujours après la cuisson, à froid. La chaleur les ferait fondre et rendre leur crème.",
+    "icon": "burrata"
    },
    {
     "name": "Cheddar fort vieilli",
-    "tip": "Une excellente option québécoise pour la Detroit : mélangé à la mozzarella, il forme une croûte caramélisée sur les bords du moule."
+    "tip": "Une excellente option québécoise pour la Detroit : mélangé à la mozzarella, il forme une croûte caramélisée sur les bords du moule.",
+    "icon": "cheddar"
    }
   ],
   "points": [

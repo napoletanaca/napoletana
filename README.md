@@ -12,6 +12,7 @@ Site bilingue (FR/EN) sur l'actualité mondiale de la pizza : https://napoletana
   ```
 
 - Fichiers générés (ne pas modifier à la main) : `index.html` (choix de langue), `fr/` (accueil, `ingredients/`, `cuisson/`, `recettes/`), `en/` (accueil, `ingredients/`, `baking/`, `recipes/`), `404.html`, `sitemap.xml`, `robots.txt`, `search.fr.json`, `search.en.json` (index du moteur de recherche).
+- `illus.py` : illustrations SVG des ingrédients et des fours. Chaque élément de contenu peut avoir une clé `icon` (voir la liste `ICONS` dans `illus.py`).
 - `assets/site.css`, `assets/site.js` : apparence, dessin de la pizza, filtre des actualités et calculatrice de pâte.
 - `CNAME` : domaine personnalisé.
 
