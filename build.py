@@ -15,7 +15,7 @@ import sys
 SITE = "https://napoletana.ca"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LANGS = ("fr", "en")
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:opsz,wght@6..96,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bodoni+Moda:opsz,wght@6..96,700&family=EB+Garamond:ital,wght@1,400;1,500&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">'
 
 T = {
     "fr": {
