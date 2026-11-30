@@ -99,20 +99,22 @@ if(scene){
   let g=`<defs>
 <radialGradient id="fadeg" cx="64%" cy="80%" r="78%"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
 <mask id="fade"><rect width="600" height="560" fill="url(#fadeg)"/></mask>
-<linearGradient id="fadelg"><stop offset="0" stop-color="#000"/><stop offset=".16" stop-color="#fff"/></linearGradient>
+<linearGradient id="fadelg"><stop offset="0" stop-color="#000"/><stop offset=".22" stop-color="#fff"/></linearGradient>
 <mask id="fadel"><rect x="0" y="0" width="600" height="600" fill="url(#fadelg)"/></mask>
 <radialGradient id="glowg"><stop offset="0" stop-color="#ffb347" stop-opacity=".75"/><stop offset=".45" stop-color="#ff7a2a" stop-opacity=".35"/><stop offset="1" stop-color="#c8281e" stop-opacity="0"/></radialGradient>
 <linearGradient id="shirt" x1="0" x2="1"><stop offset=".55" stop-color="#fff8f2"/><stop offset="1" stop-color="#ffd2a8"/></linearGradient>
 <linearGradient id="slab" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6ede2"/><stop offset="1" stop-color="#dccbbb"/></linearGradient>
 </defs>`;
   /* wall: faint tiles, a darker dado, a shelf of bottles, all fading into the red */
-  g+='<g mask="url(#fade)">';
+  g+='<g mask="url(#fadel)"><g mask="url(#fade)">';
   for(let x=0;x<=600;x+=38)g+=`<path d="M${x} 0V318" stroke="#b5231a" stroke-width="1.5"/>`;
   for(let y=0;y<=318;y+=38)g+=`<path d="M0 ${y}H600" stroke="#b5231a" stroke-width="1.5"/>`;
-  g+='<rect x="0" y="318" width="600" height="130" fill="#b3241b"/><rect x="0" y="314" width="600" height="8" fill="#9e1c14"/>';
+  g+='<rect x="0" y="318" width="600" height="134" fill="#1f6b3a"/>';
+  for(let x=0;x<=600;x+=34)for(let y=322;y<452;y+=34){g+=`<rect x="${x+2}" y="${y}" width="30" height="30" rx="2" fill="#24794a"/><path d="M${x+17} ${y+5}l10 10-10 10-10-10Z" fill="#2f8a57"/>`}
+  g+='<rect x="0" y="312" width="600" height="8" fill="#e9e0cf"/><rect x="0" y="320" width="600" height="3" fill="#174f2b"/>';
   g+='<rect x="40" y="150" width="190" height="9" rx="2" fill="#8c1a12"/>';
-  [[52,92,14,'#8c1a12'],[72,104,16,'#7d1712'],[94,84,13,'#8c1a12'],[116,110,12,'#9a1e15'],[136,96,15,'#7d1712'],[160,118,12,'#8c1a12'],[180,100,14,'#9a1e15'],[202,112,13,'#7d1712']].forEach(([x,y,w,c])=>{g+=`<path d="M${x} 150V${y+20}q0-8 ${w*.3}-12V${y}h${w*.4}v${8}q${w*.3} 4 ${w*.3}12V150Z" fill="${c}"/><path d="M${x+3} 146V${y+24}" stroke="#d9473a" stroke-width="1.5" opacity=".5"/>`});
-  g+='</g>';
+  [[52,92,14,'#2f6b3a'],[72,104,16,'#7d1712'],[94,84,13,'#1f5a30'],[116,110,12,'#9a1e15'],[136,96,15,'#3b7d45'],[160,118,12,'#8c1a12'],[180,100,14,'#2f6b3a'],[202,112,13,'#7d1712']].forEach(([x,y,w,c])=>{g+=`<path d="M${x} 150V${y+20}q0-8 ${w*.3}-12V${y}h${w*.4}v${8}q${w*.3} 4 ${w*.3}12V150Z" fill="${c}"/><path d="M${x+3} 146V${y+24}" stroke="#d9473a" stroke-width="1.5" opacity=".5"/>`});
+  g+='</g></g>';
   /* floor */
   g+='<rect x="0" y="452" width="620" height="160" fill="#ad2219" mask="url(#fadel)"/>';
   /* oven */
@@ -135,6 +137,7 @@ if(scene){
   g+='<path d="M178 452C176 372 206 350 245 350C284 350 314 372 312 452Z" fill="url(#shirt)"/>';
   g+='<path d="M206 392H284L280 452H210Z" fill="#fff" opacity=".92"/><path d="M206 392H284" stroke="#e8dccd" stroke-width="2"/>';
   g+='<rect x="233" y="322" width="24" height="32" rx="6" fill="#d9956c"/>';
+  g+='<path d="M226 346Q245 358 264 346L258 368Q245 362 232 368Z" fill="#1f7a3f"/><path d="M240 352l5 22 5-22Z" fill="#18632f"/>';
   g+='<circle cx="245" cy="300" r="29" fill="#e3a37c"/><path d="M262 278A29 29 0 0 1 262 322" stroke="#ff9a4a" stroke-width="4" fill="none" opacity=".8"/>';
   g+='<path d="M229 311C236 318 254 318 261 311" stroke="#4a2a1c" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="253" cy="296" r="2.6" fill="#3a2016"/>';
   g+='<rect x="216" y="252" width="58" height="32" rx="6" fill="#fff8f2"/><ellipse cx="245" cy="252" rx="34" ry="14" fill="#fff"/><path d="M216 280H274" stroke="#e8dccd" stroke-width="2"/>';
@@ -150,6 +153,9 @@ if(scene){
   g+='<rect x="-10" y="446" width="440" height="20" fill="url(#slab)"/><path d="M40 452q40 6 90-2M220 458q50-6 110 2" stroke="#c9b6a3" stroke-width="1.5" fill="none"/>';
   g+='<rect x="-10" y="466" width="440" height="160" fill="#9e1c14"/><path d="M-10 466H430" stroke="#7d1712" stroke-width="3"/>';
   [[60,436],[104,438],[148,436]].forEach(([x,y])=>{g+=`<ellipse cx="${x}" cy="${y+4}" rx="21" ry="5" fill="#000" opacity=".15"/><ellipse cx="${x}" cy="${y}" rx="19" ry="12" fill="#f3dcb4"/><ellipse cx="${x-5}" cy="${y-4}" rx="7" ry="3" fill="#fff8ea" opacity=".8"/>`});
+  /* basil pot */
+  g+='<path d="M378 446l-6-34h52l-6 34Z" fill="#b5552f"/><rect x="368" y="406" width="60" height="9" rx="3" fill="#c9673c"/>';
+  [[398,398,0],[384,392,-35],[412,390,35],[392,378,-15],[406,376,20],[398,366,0],[380,374,-55],[418,372,55]].forEach(([x,y,r])=>{g+=`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0-14C9-8 9 7 0 14C-9 7-9-8 0-14Z" fill="#2e8b3a"/><path d="M0-14C9-8 9 7 0 14Z" fill="#3fa34a"/><path d="M0-10V12" stroke="#7cc47f" stroke-width="1.2"/></g>`});
   g+='</g>';
   scene.innerHTML=g;
 }
