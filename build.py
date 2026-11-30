@@ -56,7 +56,7 @@ T = {
         "flH": ["Farine", "Protéines", "Force", "Usage", "Hydratation"], "yeH": ["Levure", "Équivalence", "À savoir"],
         "inT": "Les ingrédients", "inL": "Bien choisir et bien préparer ce qui va sur la pâte.",
         "abT": "À propos", "abP": "Napoletana est mis à jour automatiquement par Claude. Les actualités sont résumées dans nos propres mots, avec un lien vers l'article d'origine : consultez toujours la source pour les détails. Les recettes et les conseils sont originaux.",
-        "back": "Retour en haut", "count": lambda n, r: f"{n} actualités, {r} recettes.",
+        "back": "Retour en haut", "rights": "Tous droits réservés.", "thirdParty": "Les articles cités appartiennent à leurs auteurs et éditeurs respectifs.", "count": lambda n, r: f"{n} actualités, {r} recettes.",
         "ing": "Ingrédients", "steps": "Étapes", "tip": "Astuce", "home": "Accueil", "others": "Autres recettes", "suffix": "recette | Napoletana",
         "switch": "English", "nf": "Page introuvable",
     },
@@ -91,7 +91,7 @@ T = {
         "flH": ["Flour", "Protein", "Strength", "Best for", "Hydration"], "yeH": ["Yeast", "Equivalent", "Good to know"],
         "inT": "Ingredients", "inL": "Choosing and preparing what goes on the dough.",
         "abT": "About", "abP": "Napoletana is updated automatically by Claude. News items are summarized in our own words and link to the original article: always check the source for details. Recipes and tips are original.",
-        "back": "Back to top", "count": lambda n, r: f"{n} news items, {r} recipes.",
+        "back": "Back to top", "rights": "All rights reserved.", "thirdParty": "Articles cited belong to their respective authors and publishers.", "count": lambda n, r: f"{n} news items, {r} recipes.",
         "ing": "Ingredients", "steps": "Method", "tip": "Tip", "home": "Home", "others": "More recipes", "suffix": "recipe | Napoletana",
         "switch": "Français", "nf": "Page not found",
     },
@@ -182,7 +182,7 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo brand" href="{home_path(lang)}">Napoletana</a>
+  <a class="logo brand" href="{home_path(lang)}">Napoletana<span class="tld">.ca</span></a>
   <div class="links">{nav_links}</div>
   <button type="button" class="sbtn" id="sbtn" aria-label="{e(t['sOpen'])}" aria-expanded="false" aria-controls="spanel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
   {switch}
@@ -195,7 +195,9 @@ def page(lang, title, desc, path, alt_path, body, ld=None):
 <footer class="band"><div class="wrap">
   <div><h2>{e(t['abT'])}</h2><p>{e(t['abP'])}</p></div>
   <div><p>{FOOT[lang]}</p><p><a href="#top">{e(t['back'])}</a></p></div>
-</div></footer>
+</div>
+<div class="wrap legal"><p>© {YEAR} Napoletana.ca. {e(t['rights'])} {e(t['thirdParty'])}</p></div>
+</footer>
 <script src="/assets/site.js?v={asset_v('site.js')}" defer></script>
 </body>
 </html>
@@ -331,6 +333,7 @@ def recipe(lang, r, d, alt_r):
 
 
 SEARCH_V = {}
+YEAR = datetime.date.today().year
 
 
 def search_index(lang, d):

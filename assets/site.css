@@ -210,3 +210,6 @@ a.chip:hover,a.chip:focus-visible{border-color:var(--red);outline:none}
 .hero.home .pie.scene svg{overflow:visible}
 .hero.home .htext{position:relative;z-index:1}
 @media(max-width:600px){.hero.home .pie.scene,.hero.home .pie.scene svg{overflow:hidden}}
+.logo .tld{color:#ffcfbf}
+footer .legal{display:block;margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25)}
+footer .legal p{font-size:14px;margin:0;color:#ffd9cc}
