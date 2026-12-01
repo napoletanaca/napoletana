@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-01",
+   "title": "The Great Pizza Guide 2027 names its 100 picks",
+   "summary": "Unveiled at Naples' Città della Scienza, the second edition of this independent guide selects 100 Italian pizzerias, presented side by side with no ranking, and recommends roughly 550 more. It also hands out 54 awards across six categories, including a new gluten-free category that, for now, covers only Campania. The guide is free to browse online and in The Great Pizza Advisor app.",
+   "source": "CalNews",
+   "url": "https://www.calnews.it/the-great-pizza-guide-2027-le-100-migliori-pizzerie-ditalia-e-tutti-i-premi-speciali-video/",
+   "tag": "Italy"
+  },
   {
    "date": "2026-11-27",
    "title": "Naples unveils The Great Pizza Guide Italy 2027",
@@ -12,6 +20,14 @@
    "source": "Napoli Magazine",
    "url": "https://www.napolimagazine.com/cultura-gossip/articolo/evento-the-great-pizza-guide-2027-il-30-novembre-a-citt-della-scienza-a-napoli-le-100-migliori-pizz-27-11-2026",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Grosso Napoletano tops world's artisan pizza chains",
+   "summary": "Spain's Grosso Napoletano is back at number one in the 50 Top World Artisan Pizza Chains 2026 list, two years after its last win, with Da Michele and Big Mamma Group sharing second place. Brazil's Bráz rounds out the podium, and Diego Vitagliano was named Pizza Maker of the Year. Montreal's No.900 group lands in 40th place, the Canadian showing on the list.",
+   "source": "50 Top Pizza",
+   "url": "https://www.50toppizza.it/50-top-world-artisan-pizza-chains-2026-grosso-napoletano-reclaims-first-place-da-michele-and-big-mamma-group-tie-for-second-braz-takes-third/",
+   "tag": "Rankings"
   },
   {
    "date": "2026-11-18",
