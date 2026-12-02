@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-02",
+   "title": "Ciro Oliva devient ambassadeur de Molino Casillo",
+   "summary": "Le pizzaiolo de Concettina ai Tre Santi, dans le quartier napolitain de la Sanità, s'associe au meunier Molino Casillo. Dès décembre, sa carte propose deux pizzas faites avec Altograno, une farine de blé riche en fibres et en protéines : la Costiera (fior di latte, basilic, poivre et zeste de citron) et la Filetto (tomate en filets, fior di latte et basilic). Selon le chef, cette pâte peut absorber jusqu'à 90 % d'eau.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Les Pizza DOC Awards 2026 remis le 9 décembre à Naples",
+   "summary": "La cérémonie aura lieu au Teatro Mediterraneo de la Mostra d'Oltremare et sera diffusée en direct sur les réseaux sociaux de l'Accademia Nazionale Pizza DOC. Un comité anonyme de journalistes et d'experts a retenu les candidats de dix catégories, départagés par un vote du public en ligne qui se termine le 5 décembre.",
+   "source": "Eroi del gusto",
+   "url": "https://www.eroidelgusto.it/pizza-doc-awards-2026-a-napoli-premi-il-9-dicembre/",
+   "tag": "Italie"
+  },
   {
    "date": "2026-12-01",
    "title": "The Great Pizza Guide 2027 : les 100 adresses dévoilées",

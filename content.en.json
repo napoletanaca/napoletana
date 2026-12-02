@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-02",
+   "title": "Ciro Oliva named Molino Casillo ambassador",
+   "summary": "The pizzaiolo behind Concettina ai Tre Santi, in Naples' Sanità district, has partnered with flour miller Molino Casillo. Starting in December, his menu features two pizzas made with Altograno, a high-fibre, high-protein wheat flour: the Costiera (fior di latte, basil, pepper and lemon zest) and the Filetto (tomato fillets, fior di latte and basil). The chef says the dough can take up to 90% hydration.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Pizza DOC Awards 2026 set for December 9 in Naples",
+   "summary": "The ceremony takes place at the Teatro Mediterraneo in the Mostra d'Oltremare and will be streamed live on the Accademia Nazionale Pizza DOC's social channels. An anonymous panel of journalists and experts picked nominees in ten categories, with winners decided by an online public vote that closes December 5.",
+   "source": "Eroi del gusto",
+   "url": "https://www.eroidelgusto.it/pizza-doc-awards-2026-a-napoli-premi-il-9-dicembre/",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-01",
    "title": "The Great Pizza Guide 2027 names its 100 picks",
