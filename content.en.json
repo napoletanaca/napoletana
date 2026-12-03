@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-02",
+   "title": "Vico Equense plans a Christmas edition of Pizza a Vico",
+   "summary": "The Sorrento Coast town will hold a winter version of its pizza festival on December 21 and 22, from 10 a.m. to 10 p.m., in Piazzale Giancarlo Siani. Plans include pizza ovens, a gluten-free station, a small oven where kids can bake their own pizzas, and hands-on workshops. Organizers note that September's edition set a revenue record.",
+   "source": "Metropolis",
+   "url": "https://www.metropolisweb.it/2026/12/02/pizza-a-vico-raddoppia-per-natale-arriva-la-christmas-edition/",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-02",
    "title": "Ciro Oliva named Molino Casillo ambassador",
@@ -28,6 +36,22 @@
    "source": "CalNews",
    "url": "https://www.calnews.it/the-great-pizza-guide-2027-le-100-migliori-pizzerie-ditalia-e-tutti-i-premi-speciali-video/",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Crispiano hosts the World Contemporary Pizza Championship",
+   "summary": "The third edition of the contest opened November 30 at Parco delle Querce in Puglia and runs for three days. Organized by master pizzaiolo Domenico Rossini's Accademia Professionale del Gusto, it brings together a jury of pizzaioli from several countries and offers free evening workshops for the public.",
+   "source": "Noi Notizie",
+   "url": "https://www.noinotizie.it/30-11-2026/crispiano-inizia-il-campionato-mondiale-di-pizza-contemporanea/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Pizzeria NO.900 climbs to 40th among artisan chains",
+   "summary": "50 Top Pizza's 2026 ranking of artisan pizza chains puts the Quebec brand at No. 40, up from 42nd in 2025 and 43rd in 2024. It's the chain's first time in the top 40, and it's the only Canadian name on the list. NO.900 runs 33 pizzerias in Quebec, along with locations in Ontario and France.",
+   "source": "MTL Blog",
+   "url": "https://mtlblog.com/montreal-pizza-best-no900-world",
+   "tag": "Canada"
   },
   {
    "date": "2026-11-27",
@@ -377,6 +401,17 @@
     "About 80 g of sauce per 30 cm pizza",
     "Drain the tomatoes if they're very watery",
     "Basil and oil after baking, or just before"
+   ]
+  },
+  {
+   "title": "Pre-ferments: poolish and biga",
+   "body": "A pre-ferment is a portion of the flour, water and yeast that you ferment ahead of time and then mix into the final dough. It adds deeper flavour, a more extensible dough and a more open crumb, without stretching out the rise of the whole batch. Poolish is runny; biga is stiff.",
+   "points": [
+    "Poolish: equal weights of water and flour (100%), about 0.1% dry yeast, 12 to 16 h at room temperature",
+    "Biga: about 45 to 50% water, 1% fresh yeast, 16 to 24 h somewhere cool (around 16 to 18°C)",
+    "Use the pre-ferment when it's domed and dotted with bubbles, before it starts to collapse",
+    "Start with 20 to 30% of the total flour in the pre-ferment, then adjust",
+    "Cut back the yeast in the final dough, since the pre-ferment already does much of the work"
    ]
   }
  ],
