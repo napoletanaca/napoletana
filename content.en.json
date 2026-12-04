@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-02",
+   "title": "Pizza Pizza reports a payment data breach",
+   "summary": "The Canadian chain is warning customers that information entered at its online checkout may have been captured, including card numbers with expiry dates and security codes, along with names and contact details. The breach affects orders placed on pizzapizza.ca and pizza73.com between October 28 and November 23, 2026, and the company estimates fewer than 1% of customers are involved. It advises watching card statements closely and being wary of messages asking for personal information.",
+   "source": "MoneySense",
+   "url": "https://www.moneysense.ca/news/pizza-pizza-data-breach/",
+   "tag": "Canada"
+  },
   {
    "date": "2026-12-02",
    "title": "Vico Equense plans a Christmas edition of Pizza a Vico",
@@ -19,6 +27,14 @@
    "summary": "The pizzaiolo behind Concettina ai Tre Santi, in Naples' Sanità district, has partnered with flour miller Molino Casillo. Starting in December, his menu features two pizzas made with Altograno, a high-fibre, high-protein wheat flour: the Costiera (fior di latte, basil, pepper and lemon zest) and the Filetto (tomato fillets, fior di latte and basil). The chef says the dough can take up to 90% hydration.",
    "source": "HorecaNews",
    "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Naples puts the faces of 220 pizzaioli on display",
+   "summary": "From December 1 to 10, the Associazione Verace Pizza Napoletana (AVPN) is posting portraits of 220 master pizzaioli from 16 countries, including Canada, Japan and Brazil, across squares and the historic centre of Naples. Called \"La Pizza ci mette la faccia,\" the show by photographer Emanuele Di Cesare honours the people carrying the Neapolitan tradition around the world. It builds on the \"Generazione Verace\" project launched three years ago.",
+   "source": "Metropolis",
+   "url": "https://www.metropolisweb.it/2026/12/01/napoli-mostra-fotografica-pizzaioli-pizza-ci-mette-la-faccia/",
    "tag": "Italy"
   },
   {

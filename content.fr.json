@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-02",
+   "title": "Pizza Pizza signale une fuite de données de paiement",
+   "summary": "La chaîne canadienne avise des clients que des renseignements saisis à la caisse en ligne ont pu être interceptés, notamment des numéros de carte avec date d'expiration et code de sécurité, ainsi que des noms et coordonnées. Sont visées les commandes passées sur pizzapizza.ca et pizza73.com entre le 28 octobre et le 23 novembre 2026; l'entreprise estime que moins de 1 % de sa clientèle est touchée. Elle recommande de surveiller ses relevés bancaires et de se méfier des messages demandant des données personnelles.",
+   "source": "MoneySense",
+   "url": "https://www.moneysense.ca/news/pizza-pizza-data-breach/",
+   "tag": "Canada"
+  },
   {
    "date": "2026-12-02",
    "title": "Vico Equense prépare une édition de Noël de Pizza a Vico",
@@ -19,6 +27,14 @@
    "summary": "Le pizzaiolo de Concettina ai Tre Santi, dans le quartier napolitain de la Sanità, s'associe au meunier Molino Casillo. Dès décembre, sa carte propose deux pizzas faites avec Altograno, une farine de blé riche en fibres et en protéines : la Costiera (fior di latte, basilic, poivre et zeste de citron) et la Filetto (tomate en filets, fior di latte et basilic). Selon le chef, cette pâte peut absorber jusqu'à 90 % d'eau.",
    "source": "HorecaNews",
    "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Naples affiche les visages de 220 pizzaïolos",
+   "summary": "Du 1er au 10 décembre, l'Associazione Verace Pizza Napoletana (AVPN) placarde dans les places et le centre historique de Naples les portraits de 220 maîtres pizzaïolos venus de 16 pays, dont le Canada, le Japon et le Brésil. Intitulée « La Pizza ci mette la faccia », l'exposition du photographe Emanuele Di Cesare rend hommage à ceux qui transmettent la tradition napolitaine à travers le monde. Elle prolonge le projet « Generazione Verace », lancé il y a trois ans.",
+   "source": "Metropolis",
+   "url": "https://www.metropolisweb.it/2026/12/01/napoli-mostra-fotografica-pizzaioli-pizza-ci-mette-la-faccia/",
    "tag": "Italie"
   },
   {
