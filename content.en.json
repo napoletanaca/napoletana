@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-03",
+   "title": "Capodimonte fires up its historic oven for the UNESCO anniversary",
+   "summary": "On December 5 and 6, the Giardino Torre in Naples' Royal Forest of Capodimonte marks nine years since the art of the Neapolitan pizzaiuolo joined UNESCO's intangible heritage list. The restored oven in the Casamento Torre will be lit for the occasion. Tradition holds that a margherita was made on this spot in the summer of 1889 for Queen Margherita of Savoy.",
+   "source": "CRAL Luigi Vanvitelli",
+   "url": "https://www.cral-luigivanvitelli.it/napoli-celebra-l-arte-del-pizzaiolo-due-giornate-speciali-al-giardino-torre-di-capodimonte-2",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-02",
    "title": "Pizza Pizza reports a payment data breach",
@@ -28,6 +36,14 @@
    "source": "HorecaNews",
    "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Domino's brings back half-price pizzas in the U.S.",
+   "summary": "From Cyber Monday through December 9, participating Domino's stores in the U.S. are taking 50% off menu-priced pizzas ordered online or through the app, for delivery or carryout. The deal covers most pizzas, including the new Sweet Heat Smokehouse, but not sides, desserts or drinks. Prices may vary by location.",
+   "source": "Yahoo (Geekspin)",
+   "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
+   "tag": "Chains"
   },
   {
    "date": "2026-12-01",

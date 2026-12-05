@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-03",
+   "title": "Capodimonte rallume son four historique pour l'anniversaire UNESCO",
+   "summary": "Les 5 et 6 décembre, le Giardino Torre, dans le Bois royal de Capodimonte à Naples, souligne le 9e anniversaire de l'inscription de l'art du pizzaiolo napolitain au patrimoine immatériel de l'UNESCO. Le vieux four du Casamento Torre, restauré, sera remis en marche pour l'occasion. Selon la tradition, c'est à cet endroit qu'une margherita aurait été préparée à l'été 1889 en l'honneur de la reine Marguerite de Savoie.",
+   "source": "CRAL Luigi Vanvitelli",
+   "url": "https://www.cral-luigivanvitelli.it/napoli-celebra-l-arte-del-pizzaiolo-due-giornate-speciali-al-giardino-torre-di-capodimonte-2",
+   "tag": "Italie"
+  },
   {
    "date": "2026-12-02",
    "title": "Pizza Pizza signale une fuite de données de paiement",
@@ -28,6 +36,14 @@
    "source": "HorecaNews",
    "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
    "tag": "Italie"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Domino's relance le rabais de 50 % sur ses pizzas aux États-Unis",
+   "summary": "Depuis le Cyber Monday et jusqu'au 9 décembre, les succursales américaines participantes de Domino's offrent la moitié du prix courant sur les pizzas commandées en ligne ou par l'application, en livraison comme pour emporter. La promotion couvre la plupart des pizzas, dont la nouvelle Sweet Heat Smokehouse, mais exclut les accompagnements, desserts et boissons. Les prix peuvent varier d'un établissement à l'autre.",
+   "source": "Yahoo (Geekspin)",
+   "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
+   "tag": "Chaînes"
   },
   {
    "date": "2026-12-01",
