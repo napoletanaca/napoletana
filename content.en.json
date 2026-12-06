@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-04",
+   "title": "Calabrian gluten-free pizza comes to Milan's Artigiano in Fiera",
+   "summary": "Amonoglù, a start-up founded in 2022 by Calabrian pizza maker Luca Tudda, is making its debut at the Artigiano in Fiera show at Fieramilano Rho, running December 5 to 13. Its stand serves gluten-free pizzas and pinse topped to order with Calabrian products such as 'nduja and crunchy cruschi peppers. The company's gluten-free pinsa was named most innovative product at Free From Food 2026 in Vienna.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/amonoglu-porta-la-pizza-senza-glutine-ad-artigiano-in-fiera",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-03",
    "title": "Capodimonte fires up its historic oven for the UNESCO anniversary",
@@ -68,6 +76,14 @@
    "source": "CalNews",
    "url": "https://www.calnews.it/the-great-pizza-guide-2027-le-100-migliori-pizzerie-ditalia-e-tutti-i-premi-speciali-video/",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Almuñécar pizzeria crowned Spain's champion",
+   "summary": "Pizzería Gnomo, in Almuñécar in the province of Granada, took first place at the fourth Spanish Pizza Championship, held December 1 in Barcelona. More than 100 pizzerias entered and 15 made the final. The winning pie, called the Calabria, features smoked scamorza, 'nduja, burrata, shimeji mushrooms and honey, among other toppings.",
+   "source": "Euro Weekly News",
+   "url": "https://euroweeklynews.com/2026/12/01/almunecar-pizzeria-takes-spains-best-pizza-crown/",
+   "tag": "Competition"
   },
   {
    "date": "2026-11-30",
