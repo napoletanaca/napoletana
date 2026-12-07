@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-07",
+   "title": "Vallecrosia's La Bella Napoli closes after 46 years",
+   "summary": "La Bella Napoli, a family-run pizzeria that opened in Vallecrosia, Liguria, in the fall of 1980, will serve its last customers on December 8. It was known for its pizza al tegamino, baked in small pans, and was among the town's first pizzerias. The report gives no reason for the closure.",
+   "source": "Sanremonews",
+   "url": "https://www.sanremonews.it/2026/12/07/leggi-notizia/argomenti/altre-notizie/articolo/vallecrosia-dopo-46-anni-chiude-la-bella-napoli-l8-dicembre-cala-il-sipario-su-una-storica-pizzer.html",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-04",
    "title": "Calabrian gluten-free pizza comes to Milan's Artigiano in Fiera",
@@ -84,6 +92,14 @@
    "source": "Euro Weekly News",
    "url": "https://euroweeklynews.com/2026/12/01/almunecar-pizzeria-takes-spains-best-pizza-crown/",
    "tag": "Competition"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Molino Cosma launches a national contest for pizza makers",
+   "summary": "Venetian miller Molino Cosma is running Accendi la tua Stella, a free competition for professional pizza makers and pastry chefs working in Italy, who must submit an original recipe using its new Prima Stella flour line. Entries close December 31, and four finalists per category will compete at SIGEP in Rimini, with the pizza final set for January 25, 2027. The winner takes home 500 kg of flour and the title of brand ambassador, among other prizes.",
+   "source": "Italia da Gustare",
+   "url": "https://www.italiadagustare.it/concorso-pizzaioli-pasticceri-2027-molino-cosma/",
+   "tag": "Italy"
   },
   {
    "date": "2026-11-30",
@@ -391,6 +407,44 @@
      "oignon-rouge",
      "capres",
      "aneth"
+    ]
+   }
+  },
+  {
+   "id": "new-york-saucisse-champignons",
+   "slug": "new-york-sausage-roasted-mushroom",
+   "title": "New York pie with sausage, roasted mushrooms and red onion",
+   "style": "New York",
+   "time": "24 h (40 min hands-on)",
+   "yield": "1 pizza, 40 cm (8 slices)",
+   "date": "2026-12-07",
+   "intro": "A big, foldable slice built for a home oven and December nights: crumbled Italian sausage, mushrooms roasted ahead to drive off their moisture, and a scattering of chili flakes.",
+   "ingredients": [
+    "300 g bread flour, 195 g cold water (65%), 6 g salt, 2 g instant yeast, 6 g olive oil, 4 g sugar",
+    "200 ml uncooked tomato sauce: crushed tomatoes, salt, dried oregano, a pinch of sugar",
+    "220 g whole-milk block mozzarella, shredded",
+    "2 mild Italian sausages (about 200 g), casings removed",
+    "200 g cremini mushrooms, sliced, and 15 ml olive oil",
+    "1/2 red onion, thinly sliced",
+    "20 g grated parmesan and chili flakes to taste"
+   ],
+   "steps": [
+    "Mix the flour, water, yeast and sugar, add the salt and then the oil, and knead 8 minutes until smooth. Shape into a ball, place in an oiled container and refrigerate 24 hours.",
+    "Take the dough out 2 hours before baking. Set a stone or steel on the top rack and preheat the oven to its highest setting (260 to 290 °C) for 1 hour.",
+    "Roast the mushrooms with the oil and a pinch of salt for 15 minutes at 220 °C, stirring once, until browned and dry.",
+    "Stretch the dough by hand to 40 cm, leaving a thin rim. Spread a thin layer of sauce, then the mozzarella, the raw sausage in small pieces, the mushrooms and the onion.",
+    "Slide onto the steel and bake 7 to 9 minutes, until the underside is spotted and the sausage is cooked through. Finish with the parmesan and chili flakes, then cut into 8 slices."
+   ],
+   "tip": "Pinch the raw sausage into hazelnut-sized pieces: they cook through in 8 minutes and render just enough fat to flavour the cheese. Make sure no pink remains before serving.",
+   "art": {
+    "base": "round",
+    "sauce": "tomato",
+    "toppings": [
+     "mozzarella",
+     "saucisse",
+     "champignons",
+     "oignon-rouge",
+     "piments"
     ]
    }
   }

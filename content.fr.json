@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-07",
+   "title": "Vallecrosia : La Bella Napoli ferme après 46 ans",
+   "summary": "La pizzeria familiale La Bella Napoli, ouverte à l'automne 1980 à Vallecrosia, en Ligurie, servira ses derniers clients le 8 décembre. Elle était réputée pour ses pizzas « al tegamino », cuites en petit moule, et comptait parmi les premières pizzerias de la ville. L'article ne précise pas la raison de la fermeture.",
+   "source": "Sanremonews",
+   "url": "https://www.sanremonews.it/2026/12/07/leggi-notizia/argomenti/altre-notizie/articolo/vallecrosia-dopo-46-anni-chiude-la-bella-napoli-l8-dicembre-cala-il-sipario-su-una-storica-pizzer.html",
+   "tag": "Italie"
+  },
   {
    "date": "2026-12-04",
    "title": "Pizza sans gluten calabraise à l'Artigiano in Fiera de Milan",
@@ -84,6 +92,14 @@
    "source": "Euro Weekly News",
    "url": "https://euroweeklynews.com/2026/12/01/almunecar-pizzeria-takes-spains-best-pizza-crown/",
    "tag": "Compétition"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Molino Cosma lance un concours national pour pizzaïolos",
+   "summary": "Le meunier vénitien Molino Cosma organise « Accendi la tua Stella », un concours gratuit pour pizzaïolos et pâtissiers professionnels travaillant en Italie, qui doivent soumettre une recette originale faite avec sa nouvelle gamme de farines Prima Stella. Les recettes sont acceptées jusqu'au 31 décembre, et quatre finalistes par catégorie s'affronteront au SIGEP de Rimini, le 25 janvier 2027 pour la pizza. Le gagnant recevra notamment 500 kg de farine et le titre d'ambassadeur de la marque.",
+   "source": "Italia da Gustare",
+   "url": "https://www.italiadagustare.it/concorso-pizzaioli-pasticceri-2027-molino-cosma/",
+   "tag": "Italie"
   },
   {
    "date": "2026-11-30",
@@ -391,6 +407,44 @@
      "oignon-rouge",
      "capres",
      "aneth"
+    ]
+   }
+  },
+  {
+   "id": "new-york-saucisse-champignons",
+   "slug": "new-york-saucisse-champignons",
+   "title": "New York à la saucisse, aux champignons rôtis et à l'oignon rouge",
+   "style": "New York",
+   "time": "24 h (40 min de travail)",
+   "yield": "1 pizza de 40 cm (8 pointes)",
+   "date": "2026-12-07",
+   "intro": "Une grande pizza à pointes pliables, pensée pour le four de la maison et les soirs de décembre : saucisse italienne émiettée, champignons rôtis à l'avance pour chasser leur eau et quelques flocons de piment.",
+   "ingredients": [
+    "300 g de farine à pain, 195 g d'eau froide (65 %), 6 g de sel, 2 g de levure instantanée, 6 g d'huile d'olive, 4 g de sucre",
+    "200 ml de sauce tomate crue : tomates broyées, sel, origan séché, une pincée de sucre",
+    "220 g de mozzarella pleine en bloc, râpée",
+    "2 saucisses italiennes douces (environ 200 g), sans boyau",
+    "200 g de champignons café tranchés, 15 ml d'huile d'olive",
+    "1/2 oignon rouge en fines lamelles",
+    "20 g de parmesan râpé et flocons de piment au goût"
+   ],
+   "steps": [
+    "Mélanger la farine, l'eau, la levure et le sucre, ajouter le sel puis l'huile, et pétrir 8 minutes jusqu'à ce que la pâte soit lisse. Mettre en boule dans un contenant huilé et réfrigérer 24 h.",
+    "Sortir la pâte 2 h avant la cuisson. Placer une pierre ou un acier sur la grille du haut et préchauffer le four à sa température maximale (260 à 290 °C) pendant 1 h.",
+    "Rôtir les champignons avec l'huile et une pincée de sel 15 minutes à 220 °C, en remuant une fois, jusqu'à ce qu'ils soient dorés et secs.",
+    "Étirer la pâte à la main jusqu'à 40 cm en laissant une bordure fine. Étaler la sauce en couche mince, puis la mozzarella, la saucisse en petits morceaux crus, les champignons et l'oignon.",
+    "Glisser sur l'acier et cuire 7 à 9 minutes, jusqu'à ce que le dessous soit tacheté et la saucisse bien cuite. Finir avec le parmesan et le piment, puis couper en 8 pointes."
+   ],
+   "tip": "Coupez la saucisse crue en morceaux de la taille d'une noisette : ils cuisent complètement en 8 minutes et rendent juste assez de gras pour parfumer le fromage. Vérifiez qu'il ne reste aucune trace rosée avant de servir.",
+   "art": {
+    "base": "round",
+    "sauce": "tomato",
+    "toppings": [
+     "mozzarella",
+     "saucisse",
+     "champignons",
+     "oignon-rouge",
+     "piments"
     ]
    }
   }
