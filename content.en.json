@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
@@ -14,6 +14,14 @@
    "tag": "Italy"
   },
   {
+   "date": "2026-12-05",
+   "title": "Naples marks nine years of the pizzaiuolo's UNESCO status",
+   "summary": "On December 7, the Campania Region held a \"Praesentia\" day at the San Giovanni a Carbonara monumental complex to mark the ninth anniversary of UNESCO listing the art of the Neapolitan pizzaiuolo as intangible heritage. The program included a museum visit, a panel with speakers from the Associazione Verace Pizza Napoletana and the Associazione Pizzaiuoli Napoletani, and cooking demos with tastings. The eight-stop series wraps up in Pozzuoli on December 14.",
+   "source": "Teleradio News",
+   "url": "https://www.teleradio-news.it/2026/12/05/napoli-praesentia-dalla-pizza-alla-cucina-italiana-il-genio-partenopeo-nei-patrimoni-unesco/",
+   "tag": "Italy"
+  },
+  {
    "date": "2026-12-04",
    "title": "Calabrian gluten-free pizza comes to Milan's Artigiano in Fiera",
    "summary": "Amonoglù, a start-up founded in 2022 by Calabrian pizza maker Luca Tudda, is making its debut at the Artigiano in Fiera show at Fieramilano Rho, running December 5 to 13. Its stand serves gluten-free pizzas and pinse topped to order with Calabrian products such as 'nduja and crunchy cruschi peppers. The company's gluten-free pinsa was named most innovative product at Free From Food 2026 in Vienna.",
@@ -23,11 +31,27 @@
   },
   {
    "date": "2026-12-03",
+   "title": "Crispiano: Giambattista Santoro wins contemporary pizza world title",
+   "summary": "The pizza maker from Ceglie Messapica, in the province of Brindisi, took the Triathlon category, which rewards the most well-rounded competitor, at the third Campionato Mondiale di Pizza Contemporanea on December 2 and 3. Competitors came from more than twenty countries. Pasquale Pio Todaro won the Neapolitan pizza category.",
+   "source": "Antenna Sud",
+   "url": "https://www.antennasud.com/crispiano-giambattista-santoro-vince-il-campionato-mondiale-di-pizza-contemporanea/",
+   "tag": "Competition"
+  },
+  {
+   "date": "2026-12-03",
    "title": "Capodimonte fires up its historic oven for the UNESCO anniversary",
    "summary": "On December 5 and 6, the Giardino Torre in Naples' Royal Forest of Capodimonte marks nine years since the art of the Neapolitan pizzaiuolo joined UNESCO's intangible heritage list. The restored oven in the Casamento Torre will be lit for the occasion. Tradition holds that a margherita was made on this spot in the summer of 1889 for Queen Margherita of Savoy.",
    "source": "CRAL Luigi Vanvitelli",
    "url": "https://www.cral-luigivanvitelli.it/napoli-celebra-l-arte-del-pizzaiolo-due-giornate-speciali-al-giardino-torre-di-capodimonte-2",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Domino's expected to lean on local pricing and tiered menus in 2027",
+   "summary": "After meeting Domino's leadership, Bank of America expects the chain to pair entry-level deals with premium items in 2027, along with store-by-store pricing and personalized offers. U.S. same-store sales grew only about 0.3% in the third quarter as customers ordered fewer items. The bank kept its buy rating on the stock.",
+   "source": "TheStreet",
+   "url": "https://thestreet.com/restaurants/dominos-pizza-bank-of-america-2027-pricing",
+   "tag": "Industry"
   },
   {
    "date": "2026-12-02",
@@ -220,22 +244,6 @@
    "source": "La Sicilia",
    "url": "https://www.lasicilia.it/news/gusto/3060193/le-pizze-piu-buone-d-italia-secondo-50-top-pizza-otto-sono-in-sicilia-di-cui-una-a-catania.html",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-04-13",
-   "title": "Toronto: a world title before opening a pizzeria",
-   "summary": "Paulo Guerra, a Toronto pizza maker who does not yet have his own restaurant, won the Classica division of the International Pizza Challenge in Las Vegas with a black-truffle and mushroom pizza.",
-   "source": "Pizza Today",
-   "url": "https://pizzatoday.com/news/aspiring-restaurateur-paulo-guerra-racks-up-world-pizza-title-before-opening-his-first-pizzeria/617290/",
-   "tag": "Canada"
-  },
-  {
-   "date": "2026-04-06",
-   "title": "Montreal on top: Mirko D'Agata is Pizza Maker of the Year",
-   "summary": "The executive chef of Pizzeria No. 900 won the Pan division and the top title at the International Pizza Challenge in Las Vegas. The Montreal group came home with titles in three divisions.",
-   "source": "Pizza Today",
-   "url": "https://pizzatoday.com/news/2026-pizza-maker-of-the-year-is-mirko-dagata-of-pizzeria-no-900-in-montreal-quebec-canada-international-pizza-challenge/617253/",
-   "tag": "Canada"
   }
  ],
  "recipes": [
