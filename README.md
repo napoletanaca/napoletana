@@ -28,3 +28,11 @@ Une tâche planifiée Claude met le contenu à jour chaque matin, relance `build
 Chaque recette a une clé `art` (identique en FR et EN) : `base` (round, teglia, detroit, dough), `sauce` (tomato, white, none) et `toppings`
 (voir `TOPPINGS` dans `illus.py`). `build.py` écrit `assets/recipes/<id>.svg` et, si le paquet Python `cairosvg` est installé, `assets/recipes/<id>.png`
 (utilisé par Google et les réseaux sociaux). Flux RSS : `/fr/feed.xml` et `/en/feed.xml`.
+
+## Indice du prix de la pizza (prices.json)
+
+`prices.json` alimente les pages `/fr/prix/` et `/en/prices/`. Chaque entrée de `places` :
+`{id, name, area{fr,en}, pizza{fr,en}, format (round|pan|halfmeter), size_in, size_src (menu|info|null), price, url, checked}`.
+Les prix viennent uniquement du menu officiel ou de la page de commande propre au restaurant (jamais des applications de livraison).
+`build.py` calcule la médiane et la moyenne, puis ajoute ou remplace le point de la date `updated` dans `history` (ne pas éditer `history` à la main).
+La tâche planifiée revérifie les prix chaque mercredi ; un prix non revérifié depuis plus de 31 jours est signalé « à revérifier ».
