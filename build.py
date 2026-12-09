@@ -33,8 +33,19 @@ T = {
         "menu": [("Actualités", "/fr/#news", []), ("Recettes", "/fr/#recipes", []),
                  ("Ingrédients", "/fr/ingredients/", [("Tomates", "tomates"), ("Fromages", "fromages"), ("Farines", "farines"), ("Levures", "levures")]),
                  ("Cuisson", "/fr/cuisson/", [("Bois", "bois"), ("Électrique", "electrique"), ("Gaz", "gaz")]),
-                 ("Techniques", "/fr/#techniques", []), ("Calculatrice", "/fr/#calculator", [])],
-        "ingPath": "/fr/ingredients/", "bakePath": "/fr/cuisson/", "otherId": "autres", "otherT": "Huile, basilic et autres",
+                 ("Techniques", "/fr/#techniques", []), ("Calculatrice", "/fr/#calculator", []), ("Prix", "/fr/prix/", [])],
+        "ingPath": "/fr/ingredients/", "bakePath": "/fr/cuisson/", "pricePath": "/fr/prix/",
+        "prT": "Indice Napoletana du prix de la pizza", "prShort": "Prix de la pizza à Ottawa",
+        "prL": "Combien coûte une pizza de base à Ottawa et dans la région ? Le prix affiché de la Margherita ou de la pizza au fromage, relevé chaque semaine sur les menus en ligne des pizzerias.",
+        "prMed": "Prix médian", "prMin": "La moins chère", "prMax": "La plus chère", "prN": "Pizzerias suivies",
+        "prRank": "Classement", "prRankL": "Du prix affiché le plus bas au plus élevé. L'équivalent 12 pouces ramène le prix à une même surface quand le diamètre est connu.",
+        "prH": ["Pizzeria", "Secteur", "Pizza", "Format", "Prix", "Équiv. 12 po", "Vérifié le"],
+        "prFmt": {"round": "Ronde", "pan": "Plaque", "halfmeter": "Demi-mètre"}, "prNoSize": "taille non indiquée",
+        "prOld": "à revérifier", "prHist": "Évolution du prix médian", "prHistOne": "Premier relevé : la courbe se dessinera à partir de la deuxième semaine.",
+        "prMethT": "Méthode",
+        "prMeth": ["On retient la pizza de base de chaque pizzeria (Margherita ou fromage) dans le plus petit format entier proposé.", "Les prix viennent du menu en ligne de la pizzeria ou de sa propre page de commande, jamais des applications de livraison, dont les prix sont souvent plus élevés.", "Les prix sont avant taxes et pourboire. Les promotions et les heures de rabais ne sont pas comptées.", "Le signe ~ indique un diamètre tiré d'une autre source que le menu : l'équivalent 12 pouces est alors approximatif.", "Chaque mercredi, les prix sont revérifiés sur les menus et la date de vérification est mise à jour. Un prix non revérifié depuis plus d'un mois est signalé."],
+        "prWarn": "Prix relevés sur les menus en ligne : vérifiez auprès de la pizzeria avant de commander.", "prSrc": "Voir le menu",
+        "prTeaser": "Le prix médian d'une pizza de base à Ottawa et le classement des pizzerias, mis à jour chaque semaine.", "prOpen": "Voir l'indice", "otherId": "autres", "otherT": "Huile, basilic et autres",
         "ingPageT": "Ingrédients", "ingPageL": "Tomates, fromages, farines et levures : bien les choisir et bien les préparer.",
         "bakePageT": "Cuisson", "bakePageL": "Four à bois, électrique ou au gaz : températures, temps de cuisson et gestes pour chaque type de four.",
         "tomT": "Les tomates", "cheT": "Les fromages", "keep": "À retenir",
@@ -42,7 +53,7 @@ T = {
         "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
         "illus": "Illustration :", "nlT": "L'infolettre Napoletana", "nlL": "Les nouvelles recettes et l'essentiel de l'actualité de la pizza, directement dans votre boîte courriel. Désabonnement en un clic.", "nlPh": "votre@courriel.ca", "nlBtn": "S'abonner", "nlLabel": "Adresse courriel", "rss": "Flux RSS", "feedT": "Napoletana : actualité de la pizza et recettes", "tickT": "Dernières nouvelles", "tickS": "Infos", "tickPause": "Mettre le défilement en pause", "tickPlay": "Reprendre le défilement",
         "sOpen": "Rechercher", "sPh": "Recette, fromage, farine, nouvelle…", "sClose": "Fermer", "sNone": "Aucun résultat pour cette recherche.", "sHint": "Tapez au moins 2 lettres.",
-        "kinds": {"news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
+        "kinds": {"price": "Prix", "news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
         "intro": "L'actualité de la pizza dans le monde, des recettes originales et tout ce qu'il faut savoir sur la pâte, les farines et les levures.",
         "newsL": "Les nouvelles des pizzerias, des chaînes et des compétitions, résumées et reliées à leur source.",
@@ -69,8 +80,19 @@ T = {
         "menu": [("News", "/en/#news", []), ("Recipes", "/en/#recipes", []),
                  ("Ingredients", "/en/ingredients/", [("Tomatoes", "tomatoes"), ("Cheeses", "cheeses"), ("Flours", "flours"), ("Yeasts", "yeasts")]),
                  ("Baking", "/en/baking/", [("Wood-fired", "wood"), ("Electric", "electric"), ("Gas", "gas")]),
-                 ("Technique", "/en/#techniques", []), ("Calculator", "/en/#calculator", [])],
-        "ingPath": "/en/ingredients/", "bakePath": "/en/baking/", "otherId": "other", "otherT": "Oil, basil and more",
+                 ("Technique", "/en/#techniques", []), ("Calculator", "/en/#calculator", []), ("Prices", "/en/prices/", [])],
+        "ingPath": "/en/ingredients/", "bakePath": "/en/baking/", "pricePath": "/en/prices/",
+        "prT": "Napoletana Pizza Price Index", "prShort": "Pizza prices in Ottawa",
+        "prL": "How much does a basic pizza cost in Ottawa and the region? The listed price of the Margherita or cheese pizza, checked every week on pizzerias' online menus.",
+        "prMed": "Median price", "prMin": "Cheapest", "prMax": "Most expensive", "prN": "Pizzerias tracked",
+        "prRank": "Ranking", "prRankL": "From the lowest listed price to the highest. The 12-inch equivalent brings each price to the same surface area when the diameter is known.",
+        "prH": ["Pizzeria", "Area", "Pizza", "Format", "Price", "12-in equiv.", "Checked"],
+        "prFmt": {"round": "Round", "pan": "Pan", "halfmeter": "Half metre"}, "prNoSize": "size not listed",
+        "prOld": "needs rechecking", "prHist": "Median price over time", "prHistOne": "First survey: the chart will take shape from the second week.",
+        "prMethT": "Method",
+        "prMeth": ["We take each pizzeria's basic pizza (Margherita or cheese) in the smallest whole size on offer.", "Prices come from the pizzeria's online menu or its own ordering page, never from delivery apps, which often charge more.", "Prices are before tax and tip. Promotions and happy-hour discounts are not counted.", "The ~ sign means the diameter comes from a source other than the menu, so the 12-inch equivalent is approximate.", "Every Wednesday, prices are rechecked on the menus and the check date is updated. A price not rechecked in over a month is flagged."],
+        "prWarn": "Prices taken from online menus: check with the pizzeria before ordering.", "prSrc": "See the menu",
+        "prTeaser": "The median price of a basic pizza in Ottawa and the pizzeria ranking, updated weekly.", "prOpen": "See the index", "otherId": "other", "otherT": "Oil, basil and more",
         "ingPageT": "Ingredients", "ingPageL": "Tomatoes, cheeses, flours and yeasts: how to choose them and how to prepare them.",
         "bakePageT": "Baking", "bakePageL": "Wood-fired, electric or gas: temperatures, baking times and technique for each kind of oven.",
         "tomT": "Tomatoes", "cheT": "Cheeses", "keep": "Key points",
@@ -78,7 +100,7 @@ T = {
         "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
         "illus": "Illustration:", "nlT": "The Napoletana newsletter", "nlL": "New recipes and the best of pizza news, straight to your inbox. Unsubscribe in one click.", "nlPh": "you@email.ca", "nlBtn": "Subscribe", "nlLabel": "Email address", "rss": "RSS feed", "feedT": "Napoletana: pizza news and recipes", "tickT": "Latest news", "tickS": "News", "tickPause": "Pause the ticker", "tickPlay": "Resume the ticker",
         "sOpen": "Search", "sPh": "Recipe, cheese, flour, news…", "sClose": "Close", "sNone": "No results for this search.", "sHint": "Type at least 2 letters.",
-        "kinds": {"news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
+        "kinds": {"price": "Prices", "news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
         "title": "Napoletana: world pizza news, recipes and technique",
         "intro": "Pizza news from around the world, original recipes, and everything you need to know about dough, flour and yeast.",
         "newsL": "News from pizzerias, chains and competitions, summarized and linked to the original source.",
@@ -373,6 +395,8 @@ def search_index(lang, d):
         add("yeast", y["type"], y.get("note", ""), f'{t["ingPath"]}#{subs[3]}')
     for i in d.get("ingredients", []):
         add("ingr", i["name"], i["tip"], f'{t["ingPath"]}#{t["otherId"]}')
+    if PRICES.get("places"):
+        add("price", t["prT"], t["prL"] + " " + " ".join(p["name"] for p in PRICES["places"]), t["pricePath"])
     for b in d.get("baking", []):
         add("bake", b["title"], f'{b.get("intro", "")} {b.get("temp", "")} {" ".join(b.get("points", []))} {b.get("tip", "")}', f'{t["bakePath"]}#{b["id"]}')
     return out
@@ -540,6 +564,87 @@ def baking_page(lang, d):
     return page(lang, f"{t['bakePageT']} | Napoletana", t["bakePageL"], t["bakePath"], T[other]["bakePath"], body)
 
 
+PRICES = {}
+
+
+def money(v, lang):
+    s = f"{v:,.2f}"
+    return (s.replace(",", " ").replace(".", ",") + " $") if lang == "fr" else "$" + s
+
+
+def price_stats(places):
+    ps = sorted(p["price"] for p in places)
+    n = len(ps)
+    if not n:
+        return None
+    med = ps[n // 2] if n % 2 else (ps[n // 2 - 1] + ps[n // 2]) / 2
+    return {"median": round(med, 2), "mean": round(sum(ps) / n, 2), "n": n}
+
+
+def history_chart(lang, hist):
+    pts = [h for h in hist if h.get("median")]
+    if len(pts) < 2:
+        return f'<p class="note">{e(T[lang]["prHistOne"])}</p>'
+    W, H, P = 640, 220, 36
+    vs = [h["median"] for h in pts]
+    lo, hi = min(vs) - 1, max(vs) + 1
+    x = lambda i: P + i * (W - 2 * P) / (len(pts) - 1)
+    y = lambda v: H - P - (v - lo) * (H - 2 * P) / (hi - lo)
+    line = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vs))
+    dots = "".join(f'<circle cx="{x(i):.1f}" cy="{y(v):.1f}" r="4"><title>{e(fdate(h["date"], lang))} : {e(money(v, lang))}</title></circle>' for i, (h, v) in enumerate(zip(pts, vs)))
+    labels = f'<text x="{P}" y="{H - 8}">{e(fdate(pts[0]["date"], lang))}</text><text x="{W - P}" y="{H - 8}" text-anchor="end">{e(fdate(pts[-1]["date"], lang))}</text>'
+    return f'<figure class="pchart"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(T[lang]["prHist"])}"><polyline points="{line}"/>{dots}{labels}</svg></figure>'
+
+
+def prices_page(lang, pr):
+    t = T[lang]
+    places = sorted(pr.get("places", []), key=lambda p: (p["price"], p["name"]))
+    st = price_stats(places) or {"median": 0, "mean": 0, "n": 0}
+    today = datetime.date.fromisoformat(pr.get("updated", str(datetime.date.today())))
+    rows = ""
+    for i, p in enumerate(places, 1):
+        size = p.get("size_in")
+        approx = "~" if p.get("size_src") != "menu" else ""
+        fmt = t["prFmt"].get(p.get("format"), p.get("format", ""))
+        fmt += f" {approx}{size} po" if size and lang == "fr" else (f" {approx}{size} in" if size else "")
+        eq = e(approx + money(p["price"] * 144 / size ** 2, lang)) if size and p.get("format") == "round" else f'<span class="soft">{e(t["prNoSize"])}</span>'
+        old = (today - datetime.date.fromisoformat(p["checked"])).days > 31
+        chk = e(fdate(p["checked"], lang)) + (f' <span class="flag">{e(t["prOld"])}</span>' if old else "")
+        cells = [f'<span class="rk">{i}</span> <a href="{url_ok(p["url"])}" rel="noopener" target="_blank">{e(p["name"])}</a>', e(p["area"][lang]), e(p["pizza"][lang]), e(fmt), f'<b>{e(money(p["price"], lang))}</b>', eq, chk]
+        rows += "<tr>" + "".join(f'<td data-l="{e(t["prH"][k])}">{c}</td>' for k, c in enumerate(cells)) + "</tr>"
+    th = "".join(f"<th>{e(h)}</th>" for h in t["prH"])
+    tiles = ""
+    if places:
+        tiles = "".join(f'<div class="spec"><span>{e(k)}</span><b>{v}</b></div>' for k, v in (
+            (t["prMed"], e(money(st["median"], lang))),
+            (t["prMin"], f'{e(money(places[0]["price"], lang))}<small>{e(places[0]["name"])}</small>'),
+            (t["prMax"], f'{e(money(places[-1]["price"], lang))}<small>{e(places[-1]["name"])}</small>'),
+            (t["prN"], str(st["n"]))))
+    chips = "".join(f'<a class="chip" href="#{a}">{e(l)}</a>' for a, l in (("classement" if lang == "fr" else "ranking", t["prRank"]), ("evolution" if lang == "fr" else "trend", t["prHist"]), ("methode" if lang == "fr" else "method", t["prMethT"])))
+    a1, a2, a3 = ("classement", "evolution", "methode") if lang == "fr" else ("ranking", "trend", "method")
+    body = subpage_header(lang, t["prT"], t["prL"], chips) + f"""
+<main>
+<section class="band" id="{a1}"><div class="wrap">
+  <p class="upd">{e(t['upd'])} {e(fdate(pr.get('updated', ''), lang))}</p>
+  <div class="specs ptiles">{tiles}</div>
+  <h2>{e(t['prRank'])}</h2><p class="lede">{e(t['prRankL'])}</p>
+  <div class="scroll"><table class="stack ptable"><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table></div>
+  <p class="note">{e(t['prWarn'])}</p>
+</div></section>
+<section class="band calc" id="{a2}"><div class="wrap">
+  <h2>{e(t['prHist'])}</h2>
+  {history_chart(lang, pr.get('history', []))}
+</div></section>
+<section class="band" id="{a3}"><div class="wrap">
+  <h2>{e(t['prMethT'])}</h2>
+  <ul class="steps">{"".join(f"<li>{e(m)}</li>" for m in t['prMeth'])}</ul>
+</div></section>
+</main>"""
+    other = "en" if lang == "fr" else "fr"
+    ld = jsonld({"@context": "https://schema.org", "@type": "Dataset", "name": t["prT"], "description": t["prL"], "url": SITE + t["pricePath"], "dateModified": pr.get("updated"), "spatialCoverage": "Ottawa, Ontario, Canada", "creator": {"@type": "Organization", "name": "Napoletana"}})
+    return page(lang, f"{t['prShort']} | Napoletana", t["prL"], t["pricePath"], T[other]["pricePath"], body, ld=ld)
+
+
 def check(data):
     fr, en = data["fr"], data["en"]
     problems = []
@@ -583,6 +688,21 @@ def main():
     if os.path.exists(cfg_path):
         CONFIG.update(json.load(open(cfg_path, encoding="utf-8")))
     RIMG.update(recipe_images(data))
+    pr_path = os.path.join(ROOT, "prices.json")
+    if os.path.exists(pr_path):
+        PRICES.update(json.load(open(pr_path, encoding="utf-8")))
+        st = price_stats(PRICES.get("places", []))
+        hist = PRICES.setdefault("history", [])
+        if st:
+            point = {"date": PRICES["updated"], **st}
+            if hist and hist[-1]["date"] == PRICES["updated"]:
+                hist[-1] = point
+            else:
+                hist.append(point)
+            hist.sort(key=lambda h: h["date"])
+            with open(pr_path, "w", encoding="utf-8") as f:
+                json.dump(PRICES, f, ensure_ascii=False, indent=2)
+                f.write("\n")
 
     for l in LANGS:
         txt = json.dumps(search_index(l, data[l]), ensure_ascii=False, separators=(",", ":"))
@@ -595,6 +715,7 @@ def main():
         write(T[l]["ingPath"], ingredients_page(l, data[l]))
         write(f"/{l}/feed.xml", rss(l, data[l]))
         write(T[l]["bakePath"], baking_page(l, data[l]))
+        write(T[l]["pricePath"], prices_page(l, PRICES))
         alt = {r["id"]: r for r in data[other]["recipes"]}
         for r in data[l]["recipes"]:
             write(recipe_path(l, r), recipe(l, r, data[l], alt[r["id"]]))
@@ -648,7 +769,7 @@ def main():
     # Sitemap avec les versions linguistiques
     urls = []
     lastmod = max(data["fr"]["meta"]["updated"], data["en"]["meta"]["updated"])
-    pairs = [(home_path("fr"), home_path("en"), lastmod), (T["fr"]["ingPath"], T["en"]["ingPath"], lastmod), (T["fr"]["bakePath"], T["en"]["bakePath"], lastmod)]
+    pairs = [(home_path("fr"), home_path("en"), lastmod), (T["fr"]["ingPath"], T["en"]["ingPath"], lastmod), (T["fr"]["bakePath"], T["en"]["bakePath"], lastmod), (T["fr"]["pricePath"], T["en"]["pricePath"], PRICES.get("updated", lastmod))]
     en_by_id = {r["id"]: r for r in data["en"]["recipes"]}
     for r in data["fr"]["recipes"]:
         pairs.append((recipe_path("fr", r), recipe_path("en", en_by_id[r["id"]]), r.get("date", lastmod)))
@@ -659,7 +780,7 @@ def main():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
-    n = 6 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
+    n = 8 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
     print(f"OK : {n} pages générées, plus index.html, 404.html, sitemap.xml et robots.txt.")
 
 

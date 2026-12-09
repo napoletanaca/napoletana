@@ -1,0 +1,175 @@
+{
+  "updated": "2026-12-09",
+  "places": [
+    {
+      "id": "pi-co-rideau",
+      "name": "Pi Co. (Rideau)",
+      "area": {
+        "fr": "Ottawa, marché By",
+        "en": "Ottawa, ByWard Market"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "round",
+      "size_in": 11,
+      "size_src": "info",
+      "price": 16.0,
+      "url": "https://ritual.co/order/pi-co-rideau-king-edward-ottawa/f278",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "heartbreakers",
+      "name": "Heartbreakers",
+      "area": {
+        "fr": "Ottawa, Hintonburg",
+        "en": "Ottawa, Hintonburg"
+      },
+      "pizza": {
+        "fr": "Lovely Cheese (petite)",
+        "en": "Lovely Cheese (small)"
+      },
+      "format": "round",
+      "size_in": 13,
+      "size_src": "info",
+      "price": 17.5,
+      "url": "https://heartbreakerspizza.com/take-away-menu/",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "pi-squared",
+      "name": "Pi Squared Pizzeria",
+      "area": {
+        "fr": "Ottawa, Nepean",
+        "en": "Ottawa, Nepean"
+      },
+      "pizza": {
+        "fr": "Fromage (petite)",
+        "en": "Cheese (small)"
+      },
+      "format": "pan",
+      "size_in": null,
+      "size_src": null,
+      "price": 19.0,
+      "url": "https://pisquaredpizzeria.com/ottawa-merivale-south-pi-squared-food-menu",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "farinella-rochester",
+      "name": "Farinella (Rochester)",
+      "area": {
+        "fr": "Ottawa, Petite Italie",
+        "en": "Ottawa, Little Italy"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "halfmeter",
+      "size_in": null,
+      "size_src": null,
+      "price": 22.5,
+      "url": "https://www.farinellaeats.com/menu-pizza-gelato-rochester",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "the-grand-byward",
+      "name": "The Grand Pizzeria (marché By)",
+      "area": {
+        "fr": "Ottawa, marché By",
+        "en": "Ottawa, ByWard Market"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "round",
+      "size_in": null,
+      "size_src": null,
+      "price": 23.0,
+      "url": "https://www.thegrandpizzeria.com/menubyward",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "anthonys",
+      "name": "Anthony's",
+      "area": {
+        "fr": "Ottawa, Hintonburg",
+        "en": "Ottawa, Hintonburg"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "round",
+      "size_in": null,
+      "size_src": null,
+      "price": 23.0,
+      "url": "https://anthonyspizza.ca/food/pizza",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "napolis-stittsville",
+      "name": "Napoli's Café",
+      "area": {
+        "fr": "Stittsville",
+        "en": "Stittsville"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "round",
+      "size_in": 9,
+      "size_src": "info",
+      "price": 24.0,
+      "url": "https://napoliscafe.com/our-menu-classic/",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "giulia-elgin",
+      "name": "Giulia (Elgin)",
+      "area": {
+        "fr": "Ottawa, centre-ville",
+        "en": "Ottawa, Centretown"
+      },
+      "pizza": {
+        "fr": "Margherita",
+        "en": "Margherita"
+      },
+      "format": "round",
+      "size_in": null,
+      "size_src": null,
+      "price": 24.0,
+      "url": "https://eatgiuliapizza.com/elginmenu",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "colonnade",
+      "name": "Colonnade Pizza",
+      "area": {
+        "fr": "Ottawa, centre-ville",
+        "en": "Ottawa, Centretown"
+      },
+      "pizza": {
+        "fr": "Nature, sauce et fromage (moyenne)",
+        "en": "Plain, sauce and cheese (medium)"
+      },
+      "format": "round",
+      "size_in": 13,
+      "size_src": "menu",
+      "price": 25.5,
+      "url": "https://www.colonnadepizza.com/take-out-menu",
+      "checked": "2026-12-09"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-09",
+      "median": 23.0,
+      "mean": 21.61,
+      "n": 9
+    }
+  ]
+}

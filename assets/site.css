@@ -264,3 +264,12 @@ footer .legal p{font-size:14px;margin:0;color:#ffd9cc}
 .nlform button{min-height:50px;padding:0 22px;border:0;border-radius:6px;background:#c8281e;color:#fff8f2;font:700 16px Figtree,sans-serif;cursor:pointer}
 .nlform button:hover,.nlform button:focus-visible{background:#9e1c14;outline:3px solid #fff8f2;outline-offset:2px}
 @media(max-width:720px){.newsletter .wrap{grid-template-columns:minmax(0,1fr)}}
+/* Indice des prix */
+.upd{font-size:14px;color:var(--soft);margin:0 0 12px}
+.ptiles .spec b{font-size:24px}.ptiles .spec small{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-top:2px}
+.ptable td b{font-size:16px}.ptable .rk{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:50%;background:var(--red,#c8281e);color:#fff;font-size:13px;font-weight:700;margin-right:6px}
+.ptable .soft{color:var(--soft);font-size:13px}.ptable .flag{display:inline-block;font-size:12px;font-weight:700;color:#9e1c14;background:#fde8e6;border-radius:4px;padding:1px 6px;margin-left:4px}
+.pchart{margin:8px 0 0;max-width:720px}.pchart svg{width:100%;height:auto;overflow:visible}.pchart polyline{fill:none;stroke:#c8281e;stroke-width:3}.pchart circle{fill:#1f6b3a}.pchart text{font-size:13px;fill:currentColor;opacity:.7}
+@media (min-width:900px){.ptable.stack thead{display:table-header-group}.ptable.stack tr{display:table-row}.ptable.stack td{display:table-cell;text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.ptable.stack td::before{content:none}.ptable th{text-align:left;padding:8px;font-size:13px;color:var(--soft);border-bottom:2px solid var(--line)}}
+.ptable td b,.ptable td:nth-child(6),.ptable td:nth-child(7){white-space:nowrap}
+@media (max-width:600px){.ptiles{grid-template-columns:1fr 1fr}.ptiles .spec b{font-size:20px}}
