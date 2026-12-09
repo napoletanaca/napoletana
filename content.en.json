@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-07",
+   "title": "Pizza Power Report: six of the top ten chains lost ground",
+   "summary": "PMQ Pizza's 2027 Pizza Power Report, based on Datassential data, finds that six of the ten largest U.S. pizza chains saw sales fall in 2025 compared with 2024. Domino's grew 4.3%, while Pizza Hut slipped 3.3% and Papa Johns 1%. The report notes that opening more locations did not reliably lift sales for several brands.",
+   "source": "PMQ Pizza",
+   "url": "https://www.pmq.com/2027-pizza-power-report-part-2/",
+   "tag": "Industry"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Salerno pizzeria in the city centre shuts its doors",
+   "summary": "The owner of a pizzeria on Via Cuomo in central Salerno announced its closure on social media. He cited aggressive behaviour toward staff, hostility toward Neapolitans, vandalism and customers walking out without paying, incidents he says were reported to the authorities. He plans to reopen at a new location.",
+   "source": "Salernonotizie",
+   "url": "https://www.salernonotizie.it/2026/12/07/razzismo-contro-i-napoletani-aggressioni-e-vandalismi-pizzeria-chiude-a-salerno/",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-07",
    "title": "Vallecrosia's La Bella Napoli closes after 46 years",
@@ -228,22 +244,6 @@
    "source": "Time Out Tokyo",
    "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
    "tag": "Rankings"
-  },
-  {
-   "date": "2026-08-25",
-   "title": "French pizzaiolo wins the REAL California Pizza Challenge",
-   "summary": "Boris Berard won the Anaheim competition with a California-inspired lamb pizza. The victory earns him a spot at the 2027 World Pizza Championship in Parma, Italy, with the U.S. Pizza Team.",
-   "source": "PMQ Pizza Magazine",
-   "url": "https://www.pmq.com/boris-berard-claims-championship-trophy-in-real-california-pizza-challenge-nail-biter/",
-   "tag": "Competition"
-  },
-  {
-   "date": "2026-07-22",
-   "title": "50 Top Pizza Italia: a Milan pizzeria takes first place",
-   "summary": "Confine, Francesco Capece and Mario Ventura's pizzeria in Milan, tops the 2026 Italian ranking, which covers 472 venues. Campania remains the best-represented region with 103 pizzerias, and Rome's Francesco Calò was named pizza maker of the year.",
-   "source": "La Sicilia",
-   "url": "https://www.lasicilia.it/news/gusto/3060193/le-pizze-piu-buone-d-italia-secondo-50-top-pizza-otto-sono-in-sicilia-di-cui-una-a-catania.html",
-   "tag": "Italy"
   }
  ],
  "recipes": [

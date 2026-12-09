@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-07",
+   "title": "Pizza Power Report : six grandes chaînes sur dix en recul",
+   "summary": "Selon le Pizza Power Report 2027 de PMQ Pizza, fondé sur des données de Datassential, six des dix plus grandes chaînes de pizza aux États-Unis ont vu leurs ventes baisser en 2025 par rapport à 2024. Domino's a progressé de 4,3 %, tandis que Pizza Hut a reculé de 3,3 % et Papa Johns de 1 %. Le rapport souligne qu'ouvrir de nouveaux restaurants n'a pas suffi à faire croître les ventes de plusieurs enseignes.",
+   "source": "PMQ Pizza",
+   "url": "https://www.pmq.com/2027-pizza-power-report-part-2/",
+   "tag": "Industrie"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Salerne : une pizzeria du centre ferme ses portes",
+   "summary": "Le propriétaire d'une pizzeria de la via Cuomo, au centre de Salerne, a annoncé sa fermeture sur les réseaux sociaux. Il évoque des comportements agressifs envers le personnel, des propos hostiles aux Napolitains, du vandalisme et des clients partis sans payer, des incidents qu'il dit avoir signalés aux autorités. Il prévoit de rouvrir ailleurs.",
+   "source": "Salernonotizie",
+   "url": "https://www.salernonotizie.it/2026/12/07/razzismo-contro-i-napoletani-aggressioni-e-vandalismi-pizzeria-chiude-a-salerno/",
+   "tag": "Italie"
+  },
   {
    "date": "2026-12-07",
    "title": "Vallecrosia : La Bella Napoli ferme après 46 ans",
@@ -228,22 +244,6 @@
    "source": "Time Out Tokyo",
    "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
    "tag": "Palmarès"
-  },
-  {
-   "date": "2026-08-25",
-   "title": "Un Français remporte le REAL California Pizza Challenge",
-   "summary": "Boris Berard gagne la compétition d'Anaheim avec une pizza à l'agneau d'inspiration californienne. Il décroche ainsi un billet pour le Championnat du monde de la pizza 2027 à Parme, avec l'équipe américaine.",
-   "source": "PMQ Pizza Magazine",
-   "url": "https://www.pmq.com/boris-berard-claims-championship-trophy-in-real-california-pizza-challenge-nail-biter/",
-   "tag": "Compétition"
-  },
-  {
-   "date": "2026-07-22",
-   "title": "50 Top Pizza Italia : une pizzeria milanaise en tête",
-   "summary": "Confine, la pizzeria milanaise de Francesco Capece et Mario Ventura, prend la tête du classement italien 2026, qui recense 472 adresses. La Campanie reste la région la plus représentée avec 103 pizzerias, et le titre de pizzaiolo de l'année revient au Romain Francesco Calò.",
-   "source": "La Sicilia",
-   "url": "https://www.lasicilia.it/news/gusto/3060193/le-pizze-piu-buone-d-italia-secondo-50-top-pizza-otto-sono-in-sicilia-di-cui-una-a-catania.html",
-   "tag": "Italie"
   }
  ],
  "recipes": [
