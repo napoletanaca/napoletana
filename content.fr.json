@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-08",
+   "title": "2 Bros. Pizza augmente sa pointe au fromage d'un dollar",
+   "summary": "La chaîne new-yorkaise 2 Bros. Pizza, connue pour ses pointes à petit prix, vend désormais sa pointe au fromage 2,50 $ US au lieu de 1,50 $ à son restaurant de l'East Village. Selon des employés cités par le New York Post, la hausse doit s'étendre aux autres adresses de la chaîne, qui en compte six à New York. L'entreprise voudrait ainsi améliorer la qualité de sa sauce et de son fromage.",
+   "source": "Yahoo",
+   "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
+   "tag": "Chaînes"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Décès d'Ed Imo, fondateur d'Imo's Pizza, à 90 ans",
+   "summary": "Ed Imo, qui a ouvert la première pizzeria Imo's en 1964 avec sa femme Margie dans le quartier Shaw de Saint-Louis, est mort le 6 décembre à 90 ans. L'entreprise familiale compte aujourd'hui près de 100 restaurants au Missouri, en Illinois et au Kansas. Sans avoir inventé la pizza de style Saint-Louis, à croûte très mince et au fromage Provel, Imo's a largement contribué à la définir.",
+   "source": "St. Louis Magazine",
+   "url": "https://www.stlmag.com/dining/ed-imo-imos-pizza-dies/",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-07",
    "title": "Pizza Power Report : six grandes chaînes sur dix en recul",
@@ -227,22 +243,6 @@
    "summary": "Daniel Semrani, fondateur de Gigi's à Balmain (Sydney), reçoit le titre de Pizza Maker of the Year au palmarès mondial 50 Top Pizza, tandis que sa pizzeria se classe 16e au monde.",
    "source": "Time Out Sydney",
    "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
-   "tag": "Palmarès"
-  },
-  {
-   "date": "2026-09-17",
-   "title": "50 Top Pizza 2026 : Londres détrône New York",
-   "summary": "Napoli on the Road, la pizzeria de Michele Pascarella dans le quartier de Chiswick à Londres, prend la tête du classement mondial 50 Top Pizza dévoilé à Naples. Una Pizza Napoletana (New York), double tenante du titre, glisse au 2e rang, devant Confine à Milan.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/culture/2026/09/17/napoli-on-the-road-london-pizzeria-crowned-worlds-best-at-global-awards",
-   "tag": "Palmarès"
-  },
-  {
-   "date": "2026-09-16",
-   "title": "Le Japon place trois pizzerias dans le top 100 mondial",
-   "summary": "Deux adresses de Tokyo et une de Nagoya figurent au classement 50 Top Pizza World 2026, qui évalue de façon anonyme la qualité de la pizza, le service, la carte des vins et l'ambiance. RistoPizza by Napoli sta' ca' se hisse dans le top 10.",
-   "source": "Time Out Tokyo",
-   "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
    "tag": "Palmarès"
   }
  ],
@@ -522,6 +522,17 @@
     "Utiliser le préferment quand il est bombé et parsemé de bulles, avant qu'il ne s'affaisse",
     "Commencer avec 20 à 30 % de la farine totale en préferment, puis ajuster",
     "Réduire la levure de la pâte finale : le préferment fait déjà une bonne partie du travail"
+   ]
+  },
+  {
+   "title": "Maîtriser la température de la pâte",
+   "body": "La température de la pâte à la fin du pétrissage règle la vitesse de fermentation autant que la quantité de levure. Trop chaude, la pâte lève trop vite et devient collante ; trop froide, elle reste dense et peu alvéolée. On vise donc une température finale constante, en jouant surtout sur celle de l'eau, l'ingrédient le plus facile à ajuster.",
+   "points": [
+    "Viser environ 23 à 25 °C à la fin du pétrissage, à mesurer avec un thermomètre-sonde",
+    "Calcul de base : température de l'eau ≈ (température visée × 3) − (température de la farine + température de la pièce + échauffement du pétrissage)",
+    "Le batteur réchauffe la pâte plus que les mains : noter l'écart observé d'une fournée à l'autre pour connaître votre propre échauffement",
+    "En été, utiliser de l'eau froide du réfrigérateur ; en hiver, de l'eau tiède, jamais chaude",
+    "Noter températures et durées pour pouvoir reproduire une fournée réussie"
    ]
   }
  ],

@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-08",
+   "title": "2 Bros. Pizza raises its cheese slice by a dollar",
+   "summary": "New York's 2 Bros. Pizza, known for its cheap slices, now charges US$2.50 for a cheese slice at its East Village shop, up from $1.50. Employees told the New York Post the increase will spread to the chain's other locations, six in all across the city. The company reportedly wants to upgrade the quality of its sauce and cheese.",
+   "source": "Yahoo",
+   "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
+   "tag": "Chains"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Imo's Pizza founder Ed Imo dies at 90",
+   "summary": "Ed Imo, who opened the first Imo's in St. Louis's Shaw neighbourhood with his wife Margie in 1964, died on December 6 at age 90. The family-owned business has grown to nearly 100 locations across Missouri, Illinois and Kansas. Imo's didn't invent St. Louis-style pizza, with its cracker-thin crust and Provel cheese, but it did much to define it.",
+   "source": "St. Louis Magazine",
+   "url": "https://www.stlmag.com/dining/ed-imo-imos-pizza-dies/",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-07",
    "title": "Pizza Power Report: six of the top ten chains lost ground",
@@ -227,22 +243,6 @@
    "summary": "Daniel Semrani, founder of Gigi's in Balmain, Sydney, received the Pizza Maker of the Year title in the 50 Top Pizza world awards, while his pizzeria placed 16th in the global ranking.",
    "source": "Time Out Sydney",
    "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
-   "tag": "Rankings"
-  },
-  {
-   "date": "2026-09-17",
-   "title": "50 Top Pizza 2026: London dethrones New York",
-   "summary": "Napoli on the Road, Michele Pascarella's pizzeria in London's Chiswick neighbourhood, took first place in the 50 Top Pizza world ranking announced in Naples. Two-time winner Una Pizza Napoletana in New York slipped to second, ahead of Confine in Milan.",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/culture/2026/09/17/napoli-on-the-road-london-pizzeria-crowned-worlds-best-at-global-awards",
-   "tag": "Rankings"
-  },
-  {
-   "date": "2026-09-16",
-   "title": "Japan places three pizzerias in the world top 100",
-   "summary": "Two Tokyo spots and one in Nagoya made the 50 Top Pizza World 2026 list, which anonymously rates the pizza, service, wine list and atmosphere. RistoPizza by Napoli sta' ca' broke into the top 10.",
-   "source": "Time Out Tokyo",
-   "url": "https://www.timeout.com/tokyo/news/2-tokyo-pizzerias-have-made-the-50-top-pizza-world-list-for-2026-091626",
    "tag": "Rankings"
   }
  ],
@@ -522,6 +522,17 @@
     "Use the pre-ferment when it's domed and dotted with bubbles, before it starts to collapse",
     "Start with 20 to 30% of the total flour in the pre-ferment, then adjust",
     "Cut back the yeast in the final dough, since the pre-ferment already does much of the work"
+   ]
+  },
+  {
+   "title": "Control your dough temperature",
+   "body": "The temperature of the dough at the end of mixing sets the pace of fermentation as much as the amount of yeast does. Too warm and it rises too fast and turns sticky; too cool and it stays dense with a tight crumb. Aim for the same final temperature every time, and adjust mainly the water, the easiest ingredient to control.",
+   "points": [
+    "Aim for about 23 to 25°C at the end of mixing, checked with a probe thermometer",
+    "Basic formula: water temperature ≈ (target temperature × 3) − (flour temperature + room temperature + mixing friction)",
+    "A stand mixer warms dough more than hand kneading: track the difference batch to batch to learn your own friction factor",
+    "In summer, use cold water from the fridge; in winter, lukewarm water, never hot",
+    "Log temperatures and times so you can repeat a batch that turned out well"
    ]
   }
  ],
