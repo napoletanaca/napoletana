@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-10",
+   "title": "Pizza DOC Awards 2026: I Masanielli named pizzeria of the year",
+   "summary": "At the December 9 ceremony at the Teatro Mediterraneo in Naples' Mostra d'Oltremare, Sasà Martucci's I Masanielli, with locations in Caserta and Milan, took pizzeria of the year. Diego Vitagliano collected three awards: opening of the year for his new Vomero spot, chain of the year and pizza of the year. Roberta Esposito of La Contrada in Aversa was named pizzaiola of the year, and the evening raised €3,000 for families of children in oncology care.",
+   "source": "Italia a Tavola",
+   "url": "https://www.italiaatavola.net/flash/attualita-mercato/pizza-doc-awards-2026-sasa-martucci-e-la-pizzeria-dell-anno-diego-vitagliano-fa-il-pieno-di-premi/122861/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Domino's joins ezCater for workplace catering",
+   "summary": "More than 4,000 Domino's restaurants in the U.S. can now take office catering orders through ezCater, following a 1,300-store pilot earlier this year. In that pilot, the average order fed 25 people. More locations are expected to come on board in 2027.",
+   "source": "GlobeNewswire",
+   "url": "https://globenewswire.com/news-release/2026/12/08/3417264/0/en/domino-s-joins-ezcater-to-capture-a-bigger-slice-of-workplace-catering.html",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-08",
    "title": "2 Bros. Pizza raises its cheese slice by a dollar",
@@ -228,22 +244,6 @@
    "source": "Franchising.com",
    "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
    "tag": "Canada"
-  },
-  {
-   "date": "2026-10-27",
-   "title": "Gambero Rosso crowns a pizzeria in Calabria",
-   "summary": "In its 14th edition, the Pizzerie d'Italia guide names Bob Alchimia a Spicchi in Montepaone pizzeria of the year. The guide lists 824 venues, 112 of them new, awards its top Tre Spicchi rating to 120 pizzerias and drops its 100-point scores.",
-   "source": "QuiFinanza",
-   "url": "https://quifinanza.it/lifestyle/food-economy/migliore-pizzeria-italia-gambero-rosso-2027/1021421/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-09-22",
-   "title": "Sydney pizzaiolo named Pizza Maker of the Year",
-   "summary": "Daniel Semrani, founder of Gigi's in Balmain, Sydney, received the Pizza Maker of the Year title in the 50 Top Pizza world awards, while his pizzeria placed 16th in the global ranking.",
-   "source": "Time Out Sydney",
-   "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
-   "tag": "Rankings"
   }
  ],
  "recipes": [

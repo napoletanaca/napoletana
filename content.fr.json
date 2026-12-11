@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-10",
+   "title": "Pizza DOC Awards 2026 : I Masanielli élue pizzeria de l'année",
+   "summary": "Lors de la cérémonie tenue le 9 décembre au Teatro Mediterraneo de la Mostra d'Oltremare, à Naples, I Masanielli de Sasà Martucci (Caserte et Milan) a reçu le titre de pizzeria de l'année. Diego Vitagliano repart avec trois prix : ouverture de l'année pour sa nouvelle adresse du Vomero, chaîne de l'année et pizza de l'année. Roberta Esposito (La Contrada, Aversa) a été nommée pizzaïola de l'année, et la soirée a permis d'amasser 3 000 euros pour des familles d'enfants hospitalisés en oncologie.",
+   "source": "Italia a Tavola",
+   "url": "https://www.italiaatavola.net/flash/attualita-mercato/pizza-doc-awards-2026-sasa-martucci-e-la-pizzeria-dell-anno-diego-vitagliano-fa-il-pieno-di-premi/122861/",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Domino's arrive sur ezCater pour le traiteur d'entreprise",
+   "summary": "Plus de 4 000 restaurants Domino's aux États-Unis peuvent désormais recevoir des commandes de traiteur pour le bureau par la plateforme ezCater, après un projet pilote mené cette année dans 1 300 succursales. Pendant ce pilote, une commande moyenne nourrissait 25 personnes. D'autres établissements doivent s'ajouter en 2027.",
+   "source": "GlobeNewswire",
+   "url": "https://globenewswire.com/news-release/2026/12/08/3417264/0/en/domino-s-joins-ezcater-to-capture-a-bigger-slice-of-workplace-catering.html",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-08",
    "title": "2 Bros. Pizza augmente sa pointe au fromage d'un dollar",
@@ -228,22 +244,6 @@
    "source": "Franchising.com",
    "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
    "tag": "Canada"
-  },
-  {
-   "date": "2026-10-27",
-   "title": "Gambero Rosso couronne une pizzeria de Calabre",
-   "summary": "Pour sa 14e édition, le guide Pizzerie d'Italia nomme Bob Alchimia a Spicchi, à Montepaone, pizzeria de l'année. Le guide retient 824 adresses, dont 112 nouvelles, accorde ses Tre Spicchi à 120 pizzerias et abandonne la note sur 100.",
-   "source": "QuiFinanza",
-   "url": "https://quifinanza.it/lifestyle/food-economy/migliore-pizzeria-italia-gambero-rosso-2027/1021421/",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-09-22",
-   "title": "Un pizzaiolo de Sydney sacré Pizza Maker of the Year",
-   "summary": "Daniel Semrani, fondateur de Gigi's à Balmain (Sydney), reçoit le titre de Pizza Maker of the Year au palmarès mondial 50 Top Pizza, tandis que sa pizzeria se classe 16e au monde.",
-   "source": "Time Out Sydney",
-   "url": "https://www.timeout.com/sydney/news/this-sydney-pizzeria-was-named-16th-best-in-the-world-by-this-renowned-global-guide-092226",
-   "tag": "Palmarès"
   }
  ],
  "recipes": [
