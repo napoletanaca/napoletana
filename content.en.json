@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-11",
+   "title": "Vittoria Giuffrida named Young Pizzaiola of the Year 2026",
+   "summary": "The 26-year-old, who works at Johnny Take Uè in Padua, won Generazione Pizza, the national contest run by the daily Il Mattino for pizza makers aged 18 to 30. The final of this fourth edition took place on November 30 at the Mostra d'Oltremare in Naples. Her winning pie pairs fior di latte with spicy gorgonzola cream, raw radicchio dressed in lemon oil and small fig meatballs.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/vittoria-giuffrida-e-la-giovane-pizzaiola-dellanno-2026",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Big pizza chains kept struggling through 2026",
+   "summary": "Nation's Restaurant News notes that quick-service pizza was the only restaurant category with falling sales in 2025, according to Technomic, and that 2026 brought little relief. Third-party delivery apps, convenience-store competition, oversaturation, franchisee bankruptcies and Pizza Hut's take-private deal all shaped the year. Domino's push into catering and Papa Johns' delivery tie-up with Walmart stand out among the few bright spots.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/big-pizza-s-struggles-continued-through-2026",
+   "tag": "Industry"
+  },
   {
    "date": "2026-12-10",
    "title": "Pizza DOC Awards 2026: I Masanielli named pizzeria of the year",
@@ -228,22 +244,6 @@
    "source": "NapoliToday",
    "url": "https://www.napolitoday.it/social/avpn-best-pizzeria-2026-voto.html",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "Papa Johns unveils its \"Unbox Better\" plan",
-   "summary": "With sales still sliding, Papa Johns has laid out a turnaround plan meant to strengthen both the brand and its franchise system. Earlier this year the chain had already announced hundreds of store closures.",
-   "source": "Nation's Restaurant News",
-   "url": "https://www.nrn.com/quick-service/papa-johns-unveils-unbox-better-plan-amid-continued-sales-slump",
-   "tag": "Industry"
-  },
-  {
-   "date": "2026-11-02",
-   "title": "Canada: Papa Johns adds a 16-inch XL pizza",
-   "summary": "Papa Johns Canada is offering a 16-inch one-topping XL pizza for $19.99 at participating restaurants from November 2, 2026 to January 3, 2027.",
-   "source": "Franchising.com",
-   "url": "https://www.franchising.com/news/20261102_better_just_got_bigger_papa_johns_canada_introduces_new_16inch_xl_pizza.html",
-   "tag": "Canada"
   }
  ],
  "recipes": [
