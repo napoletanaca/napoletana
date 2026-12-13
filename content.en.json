@@ -1,16 +1,32 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-11",
+   "title": "Little Caesars renews and globalizes its NFL deal",
+   "summary": "The NFL's official pizza sponsor since 2022, Little Caesars has signed a multi-year renewal with undisclosed financial terms. A partnership that had focused on the U.S. will now extend to international markets still to be named. The chain is also sponsoring the NFL Flag Championships, where its mobile kitchen will serve meals to people in need.",
+   "source": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/little-caesars-expands-its-nfl-partnership-globally",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-11",
    "title": "Vittoria Giuffrida named Young Pizzaiola of the Year 2026",
    "summary": "The 26-year-old, who works at Johnny Take Uè in Padua, won Generazione Pizza, the national contest run by the daily Il Mattino for pizza makers aged 18 to 30. The final of this fourth edition took place on November 30 at the Mostra d'Oltremare in Naples. Her winning pie pairs fior di latte with spicy gorgonzola cream, raw radicchio dressed in lemon oil and small fig meatballs.",
    "source": "HorecaNews",
    "url": "https://horecanews.it/vittoria-giuffrida-e-la-giovane-pizzaiola-dellanno-2026",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Da Michele reshuffles leadership of its global arm",
+   "summary": "The company that runs Antica Pizzeria Da Michele's expansion beyond Naples has a new board, chaired by Alessandro Condurro with Francesco De Luca as vice-chair. The stated aim is a leaner structure to support upcoming openings in Italy and abroad. Founded in 1870 on Via Cesare Sersale, the brand now counts more than 80 pizzerias worldwide.",
+   "source": "Napoli Magazine",
+   "url": "https://www.napolimagazine.com/cultura-gossip/articolo/news-l-antica-pizzeria-da-michele-in-the-world-srl-rinnova-la-propria-governance-10-12-2026",
    "tag": "Italy"
   },
   {
@@ -228,22 +244,6 @@
    "source": "Franchising.com",
    "url": "https://www.franchising.com/news/20261118_pizza_factory_partners_with_mikes_hot_honey_to_introduce_limitedtime_sicili.html",
    "tag": "Trends"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Domino's launches the Sweet Heat Smokehouse",
-   "summary": "Domino's has added a new specialty pizza, the Sweet Heat Smokehouse, to its Mix & Match deal. It's one more sign that sweet, smoky and spicy flavours are driving this season's new menu items.",
-   "source": "Nation's Restaurant News",
-   "url": "https://www.nrn.com/quick-service/domino-s-adds-a-new-specialty-pizza-to-the-menu",
-   "tag": "Chains"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "AVPN searches for the best pizzeria in its network",
-   "summary": "The Associazione Verace Pizza Napoletana has launched its Best Pizzeria 2026 contest, open to its member pizzerias worldwide. Public voting ran until November 27, and a jury of professionals will pick the winner among the ten most popular from December 2 to 14.",
-   "source": "NapoliToday",
-   "url": "https://www.napolitoday.it/social/avpn-best-pizzeria-2026-voto.html",
-   "tag": "Italy"
   }
  ],
  "recipes": [
