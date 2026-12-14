@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-12",
+   "title": "Famous Famiglia ferme sa pizzeria de Broadway à New York",
+   "summary": "La chaîne Famous Famiglia, fondée il y a 40 ans, a fermé pour de bon son restaurant du 2869, Broadway ; celui de l'avenue Amsterdam reste ouvert. Selon TheStreet, le réseau, qui dépassait 130 pizzerias en 2011, en compterait environ 30 aujourd'hui, après une centaine de fermetures en une décennie. Loyers, coût des aliments et concurrence des applications de livraison sont cités parmi les causes.",
+   "source": "TheStreet (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/small-business/articles/40-old-nationwide-pizza-chain-012729970.html",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-11",
    "title": "Little Caesars prolonge et mondialise son partenariat avec la NFL",
@@ -46,6 +54,14 @@
    "tag": "Italie"
   },
   {
+   "date": "2026-12-09",
+   "title": "Papa Murphy's ajoute une pizza poulet et pesto à durée limitée",
+   "summary": "La chaîne de pizzas à cuire à la maison propose jusqu'au 10 janvier 2027 une pizza au poulet sur sauce crémeuse à l'ail, avec tomates séchées, parmesan et filet de pesto au basilic. Intégrée à sa gamme économique Papa's Picks, elle se vend 12,99 $ US dans la plupart des États.",
+   "source": "1851 Franchise",
+   "url": "https://1851franchise.com/chicken-pesto-pizza-limited-time-2733571",
+   "tag": "Chaînes"
+  },
+  {
    "date": "2026-12-08",
    "title": "Domino's arrive sur ezCater pour le traiteur d'entreprise",
    "summary": "Plus de 4 000 restaurants Domino's aux États-Unis peuvent désormais recevoir des commandes de traiteur pour le bureau par la plateforme ezCater, après un projet pilote mené cette année dans 1 300 succursales. Pendant ce pilote, une commande moyenne nourrissait 25 personnes. D'autres établissements doivent s'ajouter en 2027.",
@@ -60,6 +76,22 @@
    "source": "Yahoo",
    "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
    "tag": "Chaînes"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Les ingrédients italiens de la pizza pèsent 2,2 milliards d'euros",
+   "summary": "Des chiffres présentés au World Pizza Summit de 50 Top Pizza, à Milan, évaluent à environ 2,23 milliards d'euros par année la valeur des matières premières italiennes destinées à la pizza, dont 800 millions pour la mozzarella et 600 millions pour les conserves de tomates. L'Italie mène l'Europe avec 7,8 kg de pizza par habitant par an et produit quelque 3 milliards de pizzas annuellement.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/la-pizza-traina-lagroalimentare-italiano-una-filiera-da-22-miliardi",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Championnat mondial de la pizza 2027 : plus de 100 inscrits dès le premier jour",
+   "summary": "La 34e édition du Campionato Mondiale della Pizza aura lieu du 6 au 8 avril 2027 au Palaverdi des Fiere de Parme. Plus d'une centaine de pizzaïolos se sont inscrits le 1er décembre, jour d'ouverture des inscriptions. Onze catégories sont prévues, de la pizza classique à la napolitaine STG en passant par le sans gluten et le freestyle.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/campionato-mondiale-della-pizza-2027-oltre-100-iscrizioni-nel-primo-giorno",
+   "tag": "Compétition"
   },
   {
    "date": "2026-12-07",
@@ -212,38 +244,6 @@
    "source": "Noi Notizie",
    "url": "https://www.noinotizie.it/30-11-2026/crispiano-inizia-il-campionato-mondiale-di-pizza-contemporanea/",
    "tag": "Italie"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Pizzeria NO.900 grimpe au 40e rang des chaînes artisanales",
-   "summary": "Le classement 2026 des chaînes de pizzerias artisanales de 50 Top Pizza place l'enseigne québécoise au 40e rang, après la 42e place en 2025 et la 43e en 2024. C'est la première fois qu'elle entre dans le top 40 et la seule chaîne canadienne de la liste. NO.900 compte 33 pizzerias au Québec, en plus d'adresses en Ontario et en France.",
-   "source": "MTL Blog",
-   "url": "https://mtlblog.com/montreal-pizza-best-no900-world",
-   "tag": "Canada"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Naples dévoile The Great Pizza Guide Italy 2027",
-   "summary": "La nouvelle édition de ce guide des meilleures pizzerias italiennes, soutenue par le site Dissapore, est présentée le 30 novembre à la Città della Scienza de Naples, avec des débats entre pizzaioli et chefs. Le guide est consultable gratuitement en ligne et dans une application dès le soir de la présentation.",
-   "source": "Napoli Magazine",
-   "url": "https://www.napolimagazine.com/cultura-gossip/articolo/evento-the-great-pizza-guide-2027-il-30-novembre-a-citt-della-scienza-a-napoli-le-100-migliori-pizz-27-11-2026",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Grosso Napoletano, meilleure chaîne artisanale au monde",
-   "summary": "Le palmarès 50 Top World Artisan Pizza Chains 2026 replace en tête l'espagnole Grosso Napoletano, deux ans après sa dernière victoire, devant Da Michele et Big Mamma Group, à égalité au deuxième rang. Le Brésilien Bráz complète le podium, et Diego Vitagliano est nommé pizzaiolo de l'année. Côté canadien, le groupe montréalais No.900 se classe 40e.",
-   "source": "50 Top Pizza",
-   "url": "https://www.50toppizza.it/50-top-world-artisan-pizza-chains-2026-grosso-napoletano-reclaims-first-place-da-michele-and-big-mamma-group-tie-for-second-braz-takes-third/",
-   "tag": "Palmarès"
-  },
-  {
-   "date": "2026-11-18",
-   "title": "Le miel piquant s'invite sur une sicilienne en série limitée",
-   "summary": "La chaîne californienne Pizza Factory s'associe à Mike's Hot Honey pour une pizza de style sicilien offerte pour une durée limitée à partir du 23 novembre. Le duo sucré-piquant, popularisé dans les pizzerias new-yorkaises, poursuit sa percée dans les grandes chaînes.",
-   "source": "Franchising.com",
-   "url": "https://www.franchising.com/news/20261118_pizza_factory_partners_with_mikes_hot_honey_to_introduce_limitedtime_sicili.html",
-   "tag": "Tendance"
   }
  ],
  "recipes": [
@@ -453,6 +453,42 @@
      "champignons",
      "oignon-rouge",
      "piments"
+    ]
+   }
+  },
+  {
+   "id": "dessert-poires-ricotta-miel",
+   "slug": "pizza-dessert-poires-ricotta-miel",
+   "title": "Pizza dessert aux poires rôties, ricotta, noisettes et miel",
+   "style": "Dessert",
+   "time": "24 h (35 min de travail)",
+   "yield": "2 pizzas de 25 cm (à partager pour 6)",
+   "date": "2026-12-14",
+   "intro": "Une fin de repas pour les Fêtes, cuite sur la pierre juste après les pizzas salées : une pâte fine et croustillante, une crème de ricotta à peine sucrée, des poires d'hiver rôties au beurre, des noisettes grillées et un filet de miel.",
+   "ingredients": [
+    "250 g de farine 00, 160 g d'eau froide (64 %), 5 g de sel, 1 g de levure instantanée, 10 g d'huile d'olive, 10 g de sucre",
+    "250 g de ricotta égouttée, 15 g de sucre à glacer, le zeste d'une demi-orange et 1 pincée de sel",
+    "2 poires Bosc fermes, en tranches de 5 mm, 20 g de beurre, 15 g de cassonade",
+    "40 g de noisettes grillées, concassées",
+    "30 ml de miel liquide",
+    "1 pincée de cannelle (facultatif)"
+   ],
+   "steps": [
+    "Mélanger la farine, l'eau, la levure et le sucre, ajouter le sel puis l'huile, et pétrir 8 minutes. Diviser en 2 boules de 210 g, déposer dans un contenant huilé et réfrigérer 24 h.",
+    "Sortir les boules 2 h avant la cuisson. Placer une pierre ou un acier sur la grille du haut et préchauffer le four à 260 °C pendant 1 h.",
+    "Faire fondre le beurre à feu moyen, ajouter les poires et la cassonade et cuire 5 à 6 minutes en les retournant, jusqu'à ce qu'elles soient dorées mais encore fermes. Laisser tiédir. Mélanger la ricotta, le sucre à glacer, le zeste et le sel.",
+    "Abaisser chaque boule à 25 cm, piquer le centre à la fourchette et badigeonner d'un peu de beurre de cuisson des poires. Cuire à blanc 4 à 5 minutes, jusqu'à ce que la croûte soit dorée et ferme.",
+    "Étaler la crème de ricotta sur la pizza chaude en laissant une bordure, disposer les poires, remettre 1 minute au four, puis parsemer de noisettes, arroser de miel et saupoudrer de cannelle. Couper en pointes et servir aussitôt."
+   ],
+   "tip": "Cuisez la pâte à blanc avant d'ajouter la ricotta : celle-ci ne doit que tiédir, pas bouillir, sinon elle rend son petit-lait et détrempe la croûte. Une ricotta égouttée 1 h dans une passoire tapissée d'un linge donne la crème la plus onctueuse.",
+   "art": {
+    "base": "round",
+    "sauce": "white",
+    "toppings": [
+     "poire",
+     "creme",
+     "noisettes",
+     "miel"
     ]
    }
   }
