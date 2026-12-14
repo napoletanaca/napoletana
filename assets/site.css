@@ -273,3 +273,13 @@ footer .legal p{font-size:14px;margin:0;color:#ffd9cc}
 @media (min-width:900px){.ptable.stack thead{display:table-header-group}.ptable.stack tr{display:table-row}.ptable.stack td{display:table-cell;text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}.ptable.stack td::before{content:none}.ptable th{text-align:left;padding:8px;font-size:13px;color:var(--soft);border-bottom:2px solid var(--line)}}
 .ptable td b,.ptable td:nth-child(6),.ptable td:nth-child(7){white-space:nowrap}
 @media (max-width:600px){.ptiles{grid-template-columns:1fr 1fr}.ptiles .spec b{font-size:20px}}
+/* Ottawa */
+.otw{background:#fdf1ec}
+.otgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.otcard{display:flex;flex-direction:column;gap:6px;background:#fff;border:2px solid var(--line);border-left:6px solid #c8281e;border-radius:10px;padding:20px 22px;color:inherit;text-decoration:none;transition:transform .15s}
+.otcard:hover{transform:translateY(-2px)}.otcard:nth-child(2){border-left-color:#1f6b3a}
+.otcard .k{font-size:14px;font-weight:600;color:var(--soft)}.otcard .big{font-size:40px;line-height:1.1}.otcard .more{margin-top:6px;font-weight:700;color:#c8281e}
+.otlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.otplace{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:18px 20px}.calc .otplace{background:var(--bg)}
+.otplace h3{margin:0 0 8px}.otplace p{margin:10px 0 0}.otplace .addr{font-size:14px;color:var(--soft)}.otplace .otp{font-size:15px}.otplace .src{display:inline-block;margin-top:10px}
+@media (prefers-reduced-motion:reduce){.otcard{transition:none}}

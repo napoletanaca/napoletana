@@ -1,0 +1,350 @@
+{
+  "updated": "2026-12-14",
+  "intro": {
+    "fr": "Une sélection éditoriale de pizzerias d'Ottawa et de la région, classées par style. Pour chacune : ce qu'on y trouve, où, et le prix de sa pizza de base quand il figure dans notre indice hebdomadaire. Aucune pizzeria ne paie pour y figurer.",
+    "en": "An editorial selection of pizzerias in Ottawa and the region, grouped by style. For each one: what you'll find, where, and the price of its basic pizza when it appears in our weekly index. No pizzeria pays to be listed."
+  },
+  "styles": [
+    {
+      "id": "napolitaine",
+      "en_id": "neapolitan",
+      "name": {
+        "fr": "Napolitaine et four à bois",
+        "en": "Neapolitan and wood-fired"
+      },
+      "lead": {
+        "fr": "Pâte souple, bordure gonflée et tachetée, cuisson très courte à haute température.",
+        "en": "Soft dough, a puffy, leopard-spotted rim and a very short bake at high heat."
+      }
+    },
+    {
+      "id": "romaine",
+      "en_id": "roman",
+      "name": {
+        "fr": "Romaine",
+        "en": "Roman"
+      },
+      "lead": {
+        "fr": "Pâte très hydratée, croustillante et aérée, souvent vendue au mètre ou à la plaque.",
+        "en": "High-hydration dough, crisp and airy, often sold by the metre or by the tray."
+      }
+    },
+    {
+      "id": "new-york",
+      "en_id": "new-york",
+      "name": {
+        "fr": "New York et pointes",
+        "en": "New York and slices"
+      },
+      "lead": {
+        "fr": "Grandes pizzas minces qu'on plie, souvent vendues à la pointe.",
+        "en": "Large, thin, foldable pies, often sold by the slice."
+      }
+    },
+    {
+      "id": "plaque",
+      "en_id": "pan",
+      "name": {
+        "fr": "Detroit et à la plaque",
+        "en": "Detroit and pan"
+      },
+      "lead": {
+        "fr": "Pizzas épaisses cuites dans un moule, avec une bordure de fromage caramélisé.",
+        "en": "Thick pies baked in a pan, with a caramelized cheese edge."
+      }
+    },
+    {
+      "id": "classiques",
+      "en_id": "classics",
+      "name": {
+        "fr": "Classiques et créatives",
+        "en": "Classics and creative"
+      },
+      "lead": {
+        "fr": "Les adresses de quartier de toujours et celles qui inventent leurs propres garnitures.",
+        "en": "Long-standing neighbourhood spots and places that invent their own toppings."
+      }
+    }
+  ],
+  "places": [
+    {
+      "id": "giulia",
+      "style": "napolitaine",
+      "name": "Giulia",
+      "area": {
+        "fr": "Centre-ville et marché By",
+        "en": "Centretown and ByWard Market"
+      },
+      "address": {
+        "fr": "350, rue Elgin · 61, rue York",
+        "en": "350 Elgin St · 61 York St"
+      },
+      "url": "https://eatgiuliapizza.com/",
+      "price_id": "giulia-elgin",
+      "blurb": {
+        "fr": "Ouverte sur Elgin en 2021, avec une deuxième adresse au marché By. Pizzas d'inspiration napolitaine cuites au four à bois, en version rouge ou blanche, avec un menu court centré sur la pizza.",
+        "en": "Opened on Elgin in 2021, with a second location in the ByWard Market. Neapolitan-inspired pies from a wood-fired oven, red or white, on a short menu built around the pizza."
+      }
+    },
+    {
+      "id": "anthonys",
+      "style": "napolitaine",
+      "name": "Anthony's",
+      "area": {
+        "fr": "Hintonburg",
+        "en": "Hintonburg"
+      },
+      "address": {
+        "fr": "1218, rue Wellington Ouest",
+        "en": "1218 Wellington St W"
+      },
+      "url": "https://anthonyspizza.ca/",
+      "price_id": "anthonys",
+      "blurb": {
+        "fr": "Pizza napolitaine au four à bois, avec une Margherita au fior di latte et une version à la bufala.",
+        "en": "Wood-fired Neapolitan pizza, including a fior di latte Margherita and a buffalo mozzarella version."
+      }
+    },
+    {
+      "id": "the-grand",
+      "style": "napolitaine",
+      "name": "The Grand Pizzeria",
+      "area": {
+        "fr": "Marché By et plage Westboro",
+        "en": "ByWard Market and Westboro Beach"
+      },
+      "address": {
+        "fr": "74, rue George · plage Westboro",
+        "en": "74 George St · Westboro Beach"
+      },
+      "url": "https://www.thegrandpizzeria.com/",
+      "price_id": "the-grand-byward",
+      "blurb": {
+        "fr": "Pizzas de style napolitain au four à bois, en sauce rouge ou blanche. Au marché By, certaines pizzas sont à moitié prix pendant le « Market Hour », avec l'achat d'une boisson.",
+        "en": "Wood-fired Napoletana-style pies with red or white sauce. In the ByWard Market, some pizzas are half price during Market Hour with a drink purchase."
+      }
+    },
+    {
+      "id": "da-romolo",
+      "style": "napolitaine",
+      "name": "Pizzeria da Romolo",
+      "area": {
+        "fr": "Centre-ville",
+        "en": "Centretown"
+      },
+      "address": {
+        "fr": "410, rue Bank",
+        "en": "410 Bank St"
+      },
+      "url": "",
+      "blurb": {
+        "fr": "Pizza napolitaine au four à bois, à l'angle de Bank et Florence, avec des options végétariennes, végétaliennes, sans gluten et halal.",
+        "en": "Neapolitan pizza from a wood-burning oven at Bank and Florence, with vegetarian, vegan, gluten-free and halal options."
+      }
+    },
+    {
+      "id": "pi-co",
+      "style": "napolitaine",
+      "name": "Pi Co.",
+      "area": {
+        "fr": "Rue Rideau et chemin Richmond",
+        "en": "Rideau Street and Richmond Road"
+      },
+      "address": {
+        "fr": "107, rue Rideau · 236, chemin Richmond",
+        "en": "107 Rideau St · 236 Richmond Rd"
+      },
+      "url": "https://pi-co.ca/",
+      "price_id": "pi-co-rideau",
+      "blurb": {
+        "fr": "Chaîne née à Toronto : pizzas d'environ 11 pouces de style napolitain, garnies au choix au comptoir et cuites en 90 secondes environ.",
+        "en": "A Toronto-born chain: Neapolitan-style pies of about 11 inches, topped your way at the counter and baked in roughly 90 seconds."
+      }
+    },
+    {
+      "id": "farinella",
+      "style": "romaine",
+      "name": "Farinella",
+      "area": {
+        "fr": "Petite Italie et Kanata",
+        "en": "Little Italy and Kanata"
+      },
+      "address": {
+        "fr": "492, rue Rochester · chemin March",
+        "en": "492 Rochester St · March Rd"
+      },
+      "url": "https://www.farinellaeats.com/",
+      "price_id": "farinella-rochester",
+      "blurb": {
+        "fr": "Fondée par Nina et Cesare Agostini, elle a popularisé la pizza romaine au mètre à Ottawa. Pizzas au mètre ou au demi-mètre, et gelato maison.",
+        "en": "Founded by Nina and Cesare Agostini, it brought Roman pizza by the metre to Ottawa. Pizzas by the metre or half metre, plus house-made gelato."
+      }
+    },
+    {
+      "id": "retro-gusto",
+      "style": "romaine",
+      "name": "Retro Gusto",
+      "area": {
+        "fr": "Petite Italie",
+        "en": "Little Italy"
+      },
+      "address": {
+        "fr": "122, rue Preston",
+        "en": "122 Preston St"
+      },
+      "url": "https://www.retrogustoeats.com/",
+      "blurb": {
+        "fr": "Trattoria ouverte en 2022 par les fondateurs de Farinella : pizza de style romain, petites bouchées italiennes et carte de boissons entièrement italienne.",
+        "en": "A trattoria opened in 2022 by the Farinella founders: Roman-style pizza, Italian small bites and an all-Italian drinks list."
+      }
+    },
+    {
+      "id": "roberto",
+      "style": "romaine",
+      "name": "Roberto Pizza Romana",
+      "area": {
+        "fr": "Chelsea (Québec)",
+        "en": "Chelsea, Quebec"
+      },
+      "address": {
+        "fr": "241, chemin Old Chelsea",
+        "en": "241 Old Chelsea Rd"
+      },
+      "url": "https://robertopizzaromana.com/",
+      "blurb": {
+        "fr": "Pizza romaine sur une pâte au levain fermentée 48 heures, garnie de produits de fermes de la région. Les saveurs changent au fil des récoltes.",
+        "en": "Roman pizza on a sourdough base fermented for 48 hours, topped with produce from local farms. Flavours change with the harvest."
+      }
+    },
+    {
+      "id": "heartbreakers",
+      "style": "new-york",
+      "name": "Heartbreakers",
+      "area": {
+        "fr": "Hintonburg et Westboro",
+        "en": "Hintonburg and Westboro"
+      },
+      "address": {
+        "fr": "465, av. Parkdale · 383, av. Winona",
+        "en": "465 Parkdale Ave · 383 Winona Ave"
+      },
+      "url": "https://heartbreakerspizza.com/",
+      "price_id": "heartbreakers",
+      "blurb": {
+        "fr": "Pizzas minces de style new-yorkais faites avec de la farine biologique moulue sur pierre, et boutique de vins nature. Pointes servies le midi sur Winona.",
+        "en": "Thin New York-style pies made with organic stone-milled flour, plus a natural wine shop. Slices at lunch on Winona."
+      }
+    },
+    {
+      "id": "lil-zs",
+      "style": "new-york",
+      "name": "Lil Z's Pizza",
+      "area": {
+        "fr": "Marché By",
+        "en": "ByWard Market"
+      },
+      "address": {
+        "fr": "45, rue Clarence",
+        "en": "45 Clarence St"
+      },
+      "url": "https://www.lilzpizza.com/",
+      "blurb": {
+        "fr": "Entre le style new-yorkais et le napolitain, avec des pizzas entières, des pointes et des garnitures originales.",
+        "en": "Somewhere between New York and Neapolitan style, with whole pies, slices and original toppings."
+      }
+    },
+    {
+      "id": "stay-gold",
+      "style": "plaque",
+      "name": "Stay Gold Pizza",
+      "area": {
+        "fr": "Centre-ville",
+        "en": "Centretown"
+      },
+      "address": {
+        "fr": "360, rue Elgin",
+        "en": "360 Elgin St"
+      },
+      "url": "https://www.pizzastaygold.com/",
+      "blurb": {
+        "fr": "Pizzas carrées de style Detroit, avec des options sans gluten.",
+        "en": "Square Detroit-style pies, with gluten-free options."
+      }
+    },
+    {
+      "id": "pi-squared",
+      "style": "plaque",
+      "name": "Pi Squared Pizzeria",
+      "area": {
+        "fr": "Nepean",
+        "en": "Nepean"
+      },
+      "address": {
+        "fr": "1884, chemin Merivale",
+        "en": "1884 Merivale Rd"
+      },
+      "url": "https://pisquaredpizzeria.com/",
+      "price_id": "pi-squared",
+      "blurb": {
+        "fr": "Pizza à la plaque en petit ou grand format, avec des pâtes et des plats italiens.",
+        "en": "Pan pizza in small or large, alongside pasta and Italian dishes."
+      }
+    },
+    {
+      "id": "colonnade",
+      "style": "classiques",
+      "name": "Colonnade Pizza",
+      "area": {
+        "fr": "Centre-ville et ouest",
+        "en": "Downtown and west end"
+      },
+      "address": {
+        "fr": "Centre-ville · 2140, av. Carling",
+        "en": "Downtown · 2140 Carling Ave"
+      },
+      "url": "https://www.colonnadepizza.com/",
+      "price_id": "colonnade",
+      "blurb": {
+        "fr": "Une institution d'Ottawa depuis 1967 : pizza classique de 7 à 15 pouces, à emporter ou sur place.",
+        "en": "An Ottawa institution since 1967: classic pizza from 7 to 15 inches, for takeout or dine-in."
+      }
+    },
+    {
+      "id": "napolis",
+      "style": "classiques",
+      "name": "Napoli's Café",
+      "area": {
+        "fr": "Stittsville",
+        "en": "Stittsville"
+      },
+      "address": {
+        "fr": "1300, rue Stittsville Main",
+        "en": "1300 Stittsville Main St"
+      },
+      "url": "https://napoliscafe.com/",
+      "price_id": "napolis-stittsville",
+      "blurb": {
+        "fr": "Restaurant italien de Stittsville depuis 1993, avec pizzas à la sauce San Marzano, pâtes et grande carte des vins.",
+        "en": "A Stittsville Italian restaurant since 1993, with San Marzano pizzas, pasta and a broad wine list."
+      }
+    },
+    {
+      "id": "pizza-nerds",
+      "style": "classiques",
+      "name": "Pizza Nerds",
+      "area": {
+        "fr": "Centre-ville et Vieil Ottawa-Sud",
+        "en": "Centretown and Old Ottawa South"
+      },
+      "address": {
+        "fr": "478, rue Bank · 44, rue Seneca",
+        "en": "478 Bank St · 44 Seneca St"
+      },
+      "url": "https://www.pizzanerds.ca/",
+      "blurb": {
+        "fr": "Pizzas créatives qui changent souvent, comme une version kimchi et bacon ou une pizza donair. Pour emporter et en livraison.",
+        "en": "Creative, frequently changing pies, like a kimchi and bacon version or a donair pizza. Takeout and delivery."
+      }
+    }
+  ]
+}

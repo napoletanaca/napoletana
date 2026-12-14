@@ -36,3 +36,14 @@ Chaque recette a une clé `art` (identique en FR et EN) : `base` (round, teglia,
 Les prix viennent uniquement du menu officiel ou de la page de commande propre au restaurant (jamais des applications de livraison).
 `build.py` calcule la médiane et la moyenne, puis ajoute ou remplace le point de la date `updated` dans `history` (ne pas éditer `history` à la main).
 La tâche planifiée revérifie les prix chaque mercredi ; un prix non revérifié depuis plus de 31 jours est signalé « à revérifier ».
+
+## La pizza à Ottawa (ottawa.json)
+
+`ottawa.json` alimente `/fr/ottawa/` et `/en/ottawa/` (sélection éditoriale par style) et l'encadré « Ottawa » de l'accueil.
+Chaque pizzeria : `{id, style, name, area{fr,en}, address{fr,en}, url, price_id?, blurb{fr,en}}`. `price_id` relie la fiche à une entrée de `prices.json`.
+Aucune note Google ni avis recopié ; les descriptions sont rédigées dans nos mots.
+
+## IndexNow
+
+`indexnow.py` signale à IndexNow (Bing et autres) les pages du sitemap modifiées le jour même (`--all` : toutes les pages).
+La clé publique est dans `c0b04e655c08bc0bf62a30cdb0940268.txt`. Le script n'échoue jamais : sans accès réseau à api.indexnow.org, il l'indique et s'arrête.

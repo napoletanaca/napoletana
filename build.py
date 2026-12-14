@@ -33,8 +33,13 @@ T = {
         "menu": [("Actualités", "/fr/#news", []), ("Recettes", "/fr/#recipes", []),
                  ("Ingrédients", "/fr/ingredients/", [("Tomates", "tomates"), ("Fromages", "fromages"), ("Farines", "farines"), ("Levures", "levures")]),
                  ("Cuisson", "/fr/cuisson/", [("Bois", "bois"), ("Électrique", "electrique"), ("Gaz", "gaz")]),
-                 ("Techniques", "/fr/#techniques", []), ("Calculatrice", "/fr/#calculator", []), ("Prix", "/fr/prix/", [])],
-        "ingPath": "/fr/ingredients/", "bakePath": "/fr/cuisson/", "pricePath": "/fr/prix/",
+                 ("Techniques", "/fr/#techniques", []), ("Calculatrice", "/fr/#calculator", []), ("Ottawa", "/fr/ottawa/", [("Pizzerias", "pizzerias"), ("Indice des prix", "/fr/prix/")])],
+        "ingPath": "/fr/ingredients/", "bakePath": "/fr/cuisson/", "pricePath": "/fr/prix/", "ottPath": "/fr/ottawa/",
+        "otT": "La pizza à Ottawa", "otShort": "Les pizzerias d'Ottawa", "otL": "Où manger une bonne pizza à Ottawa et dans la région : notre sélection, style par style.",
+        "otSite": "Site officiel", "otPrice": "Pizza de base :", "otIdx": "voir l'indice", "otUpd": "Sélection revue le",
+        "homeOtT": "Ottawa", "homeOtL": "La pizza près de chez nous : les prix de la semaine et nos adresses.",
+        "homeIdx": "Prix médian d'une pizza de base cette semaine", "homeIdxN": lambda n: f"Relevé sur {n} pizzerias d'Ottawa et de la région.",
+        "homeGuide": "Notre sélection de pizzerias, de la napolitaine au four à bois à la Detroit.", "homeGuideBtn": "Voir les pizzerias",
         "prT": "Indice Napoletana du prix de la pizza", "prShort": "Prix de la pizza à Ottawa",
         "prL": "Combien coûte une pizza de base à Ottawa et dans la région ? Le prix affiché de la Margherita ou de la pizza au fromage, relevé chaque semaine sur les menus en ligne des pizzerias.",
         "prMed": "Prix médian", "prMin": "La moins chère", "prMax": "La plus chère", "prN": "Pizzerias suivies",
@@ -53,7 +58,7 @@ T = {
         "guidesT": "Guides", "guidesL": "Tout ce qui se passe avant et pendant la cuisson.", "explore": "Ouvrir le guide",
         "illus": "Illustration :", "nlT": "L'infolettre Napoletana", "nlL": "Les nouvelles recettes et l'essentiel de l'actualité de la pizza, directement dans votre boîte courriel. Désabonnement en un clic.", "nlPh": "votre@courriel.ca", "nlBtn": "S'abonner", "nlLabel": "Adresse courriel", "rss": "Flux RSS", "feedT": "Napoletana : actualité de la pizza et recettes", "tickT": "Dernières nouvelles", "tickS": "Infos", "tickPause": "Mettre le défilement en pause", "tickPlay": "Reprendre le défilement",
         "sOpen": "Rechercher", "sPh": "Recette, fromage, farine, nouvelle…", "sClose": "Fermer", "sNone": "Aucun résultat pour cette recherche.", "sHint": "Tapez au moins 2 lettres.",
-        "kinds": {"price": "Prix", "news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
+        "kinds": {"place": "Pizzeria", "price": "Prix", "news": "Actualité", "recipe": "Recette", "tech": "Technique", "tomato": "Tomates", "cheese": "Fromages", "flour": "Farines", "yeast": "Levures", "ingr": "Ingrédients", "bake": "Cuisson"},
         "title": "Napoletana : actualité mondiale de la pizza, recettes et techniques",
         "intro": "L'actualité de la pizza dans le monde, des recettes originales et tout ce qu'il faut savoir sur la pâte, les farines et les levures.",
         "newsL": "Les nouvelles des pizzerias, des chaînes et des compétitions, résumées et reliées à leur source.",
@@ -80,8 +85,13 @@ T = {
         "menu": [("News", "/en/#news", []), ("Recipes", "/en/#recipes", []),
                  ("Ingredients", "/en/ingredients/", [("Tomatoes", "tomatoes"), ("Cheeses", "cheeses"), ("Flours", "flours"), ("Yeasts", "yeasts")]),
                  ("Baking", "/en/baking/", [("Wood-fired", "wood"), ("Electric", "electric"), ("Gas", "gas")]),
-                 ("Technique", "/en/#techniques", []), ("Calculator", "/en/#calculator", []), ("Prices", "/en/prices/", [])],
-        "ingPath": "/en/ingredients/", "bakePath": "/en/baking/", "pricePath": "/en/prices/",
+                 ("Technique", "/en/#techniques", []), ("Calculator", "/en/#calculator", []), ("Ottawa", "/en/ottawa/", [("Pizzerias", "pizzerias"), ("Price index", "/en/prices/")])],
+        "ingPath": "/en/ingredients/", "bakePath": "/en/baking/", "pricePath": "/en/prices/", "ottPath": "/en/ottawa/",
+        "otT": "Pizza in Ottawa", "otShort": "Ottawa pizzerias", "otL": "Where to find great pizza in Ottawa and the region: our picks, style by style.",
+        "otSite": "Official site", "otPrice": "Basic pizza:", "otIdx": "see the index", "otUpd": "Selection reviewed",
+        "homeOtT": "Ottawa", "homeOtL": "Pizza close to home: this week's prices and our favourite spots.",
+        "homeIdx": "Median price of a basic pizza this week", "homeIdxN": lambda n: f"Based on {n} pizzerias in Ottawa and the region.",
+        "homeGuide": "Our pick of pizzerias, from wood-fired Neapolitan to Detroit-style.", "homeGuideBtn": "See the pizzerias",
         "prT": "Napoletana Pizza Price Index", "prShort": "Pizza prices in Ottawa",
         "prL": "How much does a basic pizza cost in Ottawa and the region? The listed price of the Margherita or cheese pizza, checked every week on pizzerias' online menus.",
         "prMed": "Median price", "prMin": "Cheapest", "prMax": "Most expensive", "prN": "Pizzerias tracked",
@@ -100,7 +110,7 @@ T = {
         "guidesT": "Guides", "guidesL": "Everything that happens before and during the bake.", "explore": "Open the guide",
         "illus": "Illustration:", "nlT": "The Napoletana newsletter", "nlL": "New recipes and the best of pizza news, straight to your inbox. Unsubscribe in one click.", "nlPh": "you@email.ca", "nlBtn": "Subscribe", "nlLabel": "Email address", "rss": "RSS feed", "feedT": "Napoletana: pizza news and recipes", "tickT": "Latest news", "tickS": "News", "tickPause": "Pause the ticker", "tickPlay": "Resume the ticker",
         "sOpen": "Search", "sPh": "Recipe, cheese, flour, news…", "sClose": "Close", "sNone": "No results for this search.", "sHint": "Type at least 2 letters.",
-        "kinds": {"price": "Prices", "news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
+        "kinds": {"place": "Pizzeria", "price": "Prices", "news": "News", "recipe": "Recipe", "tech": "Technique", "tomato": "Tomatoes", "cheese": "Cheeses", "flour": "Flours", "yeast": "Yeasts", "ingr": "Ingredients", "bake": "Baking"},
         "title": "Napoletana: world pizza news, recipes and technique",
         "intro": "Pizza news from around the world, original recipes, and everything you need to know about dough, flour and yeast.",
         "newsL": "News from pizzerias, chains and competitions, summarized and linked to the original source.",
@@ -177,7 +187,7 @@ def page(lang, title, desc, path, alt_path, body, ld=None, image=None):
     nav_links = ""
     for label, href, subs in t["menu"]:
         if subs:
-            items = "".join(f'<a href="{href}#{a}">{e(l)}</a>' for l, a in subs)
+            items = "".join(f'<a href="{a if a.startswith("/") else href + "#" + a}">{e(l)}</a>' for l, a in subs)
             nav_links += f'<div class="dd"><a href="{href}" aria-haspopup="true">{e(label)}</a><div class="sub">{items}</div></div>'
         else:
             nav_links += f'<a href="{href}">{e(label)}</a>'
@@ -266,7 +276,7 @@ def home(lang, d, alt_d):
     yeasts = "".join("<tr>" + "".join(f'<td data-l="{e(t["yeH"][i])}">{e(v)}</td>' for i, v in enumerate([y["type"], y["ratio"], y["note"]])) + "</tr>" for y in d.get("yeasts", []))
     guides = ""
     for label, href, subs in t["menu"]:
-        if subs:
+        if subs and href in (t["ingPath"], t["bakePath"]):
             lead_txt = t["ingPageL"] if href == t["ingPath"] else t["bakePageL"]
             guides += (f'<article class="guide"><h3><a href="{href}">{e(label)}</a></h3><p>{e(lead_txt)}</p>'
                        f'<div class="chips">' + "".join(f'<a class="chip" href="{href}#{a}">{e(l)}</a>' for l, a in subs) + '</div></article>')
@@ -294,6 +304,7 @@ def home(lang, d, alt_d):
   <div class="chips" id="chips" role="group" aria-label="{e(t['filter'])}">{chips}</div>
   <div class="news" id="newsList">{items}</div>
 </div></section>
+{home_ottawa(lang)}
 <section class="band calc" id="recipes"><div class="wrap">
   <h2>{e(t['recT'])}</h2>
   <p class="lede">{e(t['recL'])}</p>
@@ -395,6 +406,8 @@ def search_index(lang, d):
         add("yeast", y["type"], y.get("note", ""), f'{t["ingPath"]}#{subs[3]}')
     for i in d.get("ingredients", []):
         add("ingr", i["name"], i["tip"], f'{t["ingPath"]}#{t["otherId"]}')
+    for p in OTTAWA.get("places", []):
+        add("place", p["name"], f'{p["area"][lang]} {p["blurb"][lang]} {p.get("address", {}).get(lang, "")}', f'{t["ottPath"]}#{p["id"]}')
     if PRICES.get("places"):
         add("price", t["prT"], t["prL"] + " " + " ".join(p["name"] for p in PRICES["places"]), t["pricePath"])
     for b in d.get("baking", []):
@@ -645,6 +658,59 @@ def prices_page(lang, pr):
     return page(lang, f"{t['prShort']} | Napoletana", t["prL"], t["pricePath"], T[other]["pricePath"], body, ld=ld)
 
 
+OTTAWA = {}
+
+
+def home_ottawa(lang):
+    t = T[lang]
+    places = PRICES.get("places", [])
+    st = price_stats(places)
+    if not st and not OTTAWA.get("places"):
+        return ""
+    idx = ""
+    if st:
+        idx = (f'<a class="otcard" href="{t["pricePath"]}"><span class="k">{e(t["homeIdx"])}</span><b class="big">{e(money(st["median"], lang))}</b>'
+               f'<span>{e(t["homeIdxN"](st["n"]))}</span><span class="more">{e(t["prOpen"])}</span></a>')
+    gd = ""
+    if OTTAWA.get("places"):
+        gd = (f'<a class="otcard" href="{t["ottPath"]}"><span class="k">{e(t["otT"])}</span><b class="big">{len(OTTAWA["places"])}</b>'
+              f'<span>{e(t["homeGuide"])}</span><span class="more">{e(t["homeGuideBtn"])}</span></a>')
+    return f"""<section class="band otw" id="ottawa"><div class="wrap">
+  <h2>{e(t['homeOtT'])}</h2>
+  <p class="lede">{e(t['homeOtL'])}</p>
+  <div class="otgrid">{idx}{gd}</div>
+</div></section>"""
+
+
+def ottawa_page(lang, ot):
+    t = T[lang]
+    byprice = {p["id"]: p for p in PRICES.get("places", [])}
+    styles = ot.get("styles", [])
+    sid = lambda s: s["id"] if lang == "fr" else s["en_id"]
+    chips = "".join(f'<a class="chip" href="#{e(sid(s))}">{e(s["name"][lang])}</a>' for s in styles) + f'<a class="chip" href="{t["pricePath"]}">{e(t["prT"])}</a>'
+    secs = ""
+    items_ld = []
+    for i, s in enumerate(styles):
+        cards = ""
+        for p in [p for p in ot.get("places", []) if p["style"] == s["id"]]:
+            pr = byprice.get(p.get("price_id"))
+            price = (f'<p class="otp">{e(t["otPrice"])} <b>{e(money(pr["price"], lang))}</b> · <a href="{t["pricePath"]}">{e(t["otIdx"])}</a></p>' if pr else "")
+            link = f'<a class="src" href="{url_ok(p["url"])}" rel="noopener" target="_blank">{e(t["otSite"])}</a>' if str(p.get("url", "")).startswith("https://") else ""
+            cards += (f'<article class="otplace" id="{e(p["id"])}"><h3>{e(p["name"])}</h3><div class="top"><span class="tag">{e(p["area"][lang])}</span></div>'
+                      f'<p>{e(p["blurb"][lang])}</p><p class="addr">{e(p.get("address", {}).get(lang, ""))}</p>{price}{link}</article>')
+            items_ld.append({"@type": "ListItem", "position": len(items_ld) + 1, "item": {"@type": "Restaurant", "name": p["name"], "servesCuisine": "Pizza", "address": {"@type": "PostalAddress", "streetAddress": p.get("address", {}).get("en", ""), "addressLocality": "Chelsea" if "Chelsea" in p["area"]["en"] else ("Stittsville" if "Stittsville" in p["area"]["en"] else "Ottawa"), "addressRegion": "QC" if "Chelsea" in p["area"]["en"] else "ON", "addressCountry": "CA"}, **({"url": p["url"]} if str(p.get("url", "")).startswith("https://") else {})}})
+        secs += f"""<section class="band{' calc' if i % 2 else ''}" id="{e(sid(s))}"><div class="wrap">
+  {f'<p class="upd">{e(t["otUpd"])} {e(fdate(ot.get("updated", ""), lang))}</p>' if i == 0 else ''}<h2>{e(s['name'][lang])}</h2><p class="lede">{e(s['lead'][lang])}</p>
+  <div class="otlist">{cards}</div>
+</div></section>
+"""
+    head = subpage_header(lang, t["otT"], ot.get("intro", {}).get(lang, t["otL"]), chips)
+    body = head + f'\n<main id="pizzerias">\n{secs}</main>'
+    other = "en" if lang == "fr" else "fr"
+    ld = jsonld({"@context": "https://schema.org", "@type": "ItemList", "name": t["otT"], "itemListElement": items_ld})
+    return page(lang, f"{t['otT']} | Napoletana", t["otL"], t["ottPath"], T[other]["ottPath"], body, ld=ld)
+
+
 def check(data):
     fr, en = data["fr"], data["en"]
     problems = []
@@ -688,6 +754,9 @@ def main():
     if os.path.exists(cfg_path):
         CONFIG.update(json.load(open(cfg_path, encoding="utf-8")))
     RIMG.update(recipe_images(data))
+    ot_path = os.path.join(ROOT, "ottawa.json")
+    if os.path.exists(ot_path):
+        OTTAWA.update(json.load(open(ot_path, encoding="utf-8")))
     pr_path = os.path.join(ROOT, "prices.json")
     if os.path.exists(pr_path):
         PRICES.update(json.load(open(pr_path, encoding="utf-8")))
@@ -716,6 +785,8 @@ def main():
         write(f"/{l}/feed.xml", rss(l, data[l]))
         write(T[l]["bakePath"], baking_page(l, data[l]))
         write(T[l]["pricePath"], prices_page(l, PRICES))
+        if OTTAWA.get("places"):
+            write(T[l]["ottPath"], ottawa_page(l, OTTAWA))
         alt = {r["id"]: r for r in data[other]["recipes"]}
         for r in data[l]["recipes"]:
             write(recipe_path(l, r), recipe(l, r, data[l], alt[r["id"]]))
@@ -770,6 +841,8 @@ def main():
     urls = []
     lastmod = max(data["fr"]["meta"]["updated"], data["en"]["meta"]["updated"])
     pairs = [(home_path("fr"), home_path("en"), lastmod), (T["fr"]["ingPath"], T["en"]["ingPath"], lastmod), (T["fr"]["bakePath"], T["en"]["bakePath"], lastmod), (T["fr"]["pricePath"], T["en"]["pricePath"], PRICES.get("updated", lastmod))]
+    if OTTAWA.get("places"):
+        pairs.append((T["fr"]["ottPath"], T["en"]["ottPath"], OTTAWA.get("updated", lastmod)))
     en_by_id = {r["id"]: r for r in data["en"]["recipes"]}
     for r in data["fr"]["recipes"]:
         pairs.append((recipe_path("fr", r), recipe_path("en", en_by_id[r["id"]]), r.get("date", lastmod)))
@@ -780,7 +853,7 @@ def main():
     write("/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
-    n = 8 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
+    n = 10 + len(data["fr"]["recipes"]) + len(data["en"]["recipes"])
     print(f"OK : {n} pages générées, plus index.html, 404.html, sitemap.xml et robots.txt.")
 
 
