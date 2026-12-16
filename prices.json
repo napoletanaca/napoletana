@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "places": [
     {
       "id": "pi-co-rideau",
@@ -15,9 +15,9 @@
       "format": "round",
       "size_in": 11,
       "size_src": "info",
-      "price": 16.0,
+      "price": 12.0,
       "url": "https://ritual.co/order/pi-co-rideau-king-edward-ottawa/f278",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "heartbreakers",
@@ -35,7 +35,7 @@
       "size_src": "info",
       "price": 17.5,
       "url": "https://heartbreakerspizza.com/take-away-menu/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "pi-squared",
@@ -53,7 +53,7 @@
       "size_src": null,
       "price": 19.0,
       "url": "https://pisquaredpizzeria.com/ottawa-merivale-south-pi-squared-food-menu",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "farinella-rochester",
@@ -71,7 +71,7 @@
       "size_src": null,
       "price": 22.5,
       "url": "https://www.farinellaeats.com/menu-pizza-gelato-rochester",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "the-grand-byward",
@@ -89,7 +89,7 @@
       "size_src": null,
       "price": 23.0,
       "url": "https://www.thegrandpizzeria.com/menubyward",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "anthonys",
@@ -107,7 +107,7 @@
       "size_src": null,
       "price": 23.0,
       "url": "https://anthonyspizza.ca/food/pizza",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "napolis-stittsville",
@@ -125,7 +125,7 @@
       "size_src": "info",
       "price": 24.0,
       "url": "https://napoliscafe.com/our-menu-classic/",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     },
     {
       "id": "giulia-elgin",
@@ -161,7 +161,7 @@
       "size_src": "menu",
       "price": 25.5,
       "url": "https://www.colonnadepizza.com/take-out-menu",
-      "checked": "2026-12-09"
+      "checked": "2026-12-16"
     }
   ],
   "history": [
@@ -169,6 +169,12 @@
       "date": "2026-12-09",
       "median": 23.0,
       "mean": 21.61,
+      "n": 9
+    },
+    {
+      "date": "2026-12-16",
+      "median": 23.0,
+      "mean": 21.17,
       "n": 9
     }
   ]

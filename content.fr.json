@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-14",
+   "title": "Imperia : Oltre by Kilo, des menus pizza à l'aveugle",
+   "summary": "Le chef et pizzaïolo ligure Jacopo Chieppa, passé par le Mirazur, a ouvert Oltre by Kilo dans une ancienne maison de pêcheurs du bord de mer d'Imperia, à deux pas de sa pizzeria Kilo. Ce laboratoire de 22 places consacré aux pâtes levées propose trois menus surprises, de 35 € (végétarien, cinq services) à 50 € (sept services), le client ne sachant pas d'avance ce qui lui sera servi.",
+   "source": "Gambero Rosso",
+   "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/oltre-by-kilo-imperia-pizzeria-jacopo-chieppa-menu-degustazione/",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Loyers en hausse : les pizzerias repensent la taille de leurs restaurants",
+   "summary": "Lors d'un panel de l'ICSC à New York, des spécialistes de l'immobilier commercial ont expliqué que les propriétaires privilégient les restaurants à service complet et que la livraison change le calcul des pizzerias, qui doivent maintenant prévoir du stationnement pour les livreurs. Un consultant a même déconseillé d'inclure la pizza dans les aires de restauration, puisqu'elle se livre bien à domicile.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/articles/pizza-operators-rethink-restaurant-footprints-as-real-estate-competition-intensifies/",
+   "tag": "Industrie"
+  },
   {
    "date": "2026-12-14",
    "title": "Pourquoi tant de pizzerias de chaîne ont fermé en 2026",
@@ -19,6 +35,14 @@
    "summary": "Le pizzaïolo Pietro Fontana propose « Vigilia contemporanea », inspirée du repas du 24 décembre : crème d'escarole, provola fumée, morue cuite à basse température, olives d'Itri, tarallo napolitain, mandarine des Champs Phlégréens et gouttes de piment aigre-doux. La pizzeria a aussi remis un chèque de 1 000 € à la coopérative Irene 95, somme amassée en un an grâce à des pizzas et fritures solidaires.",
    "source": "ANSA",
    "url": "https://www.ansa.it/canale_terraegusto/notizie/regioni/campania/2026/12/14/natale-a-somma-vesuviana-pietro-fontana-firma-la-pizza-vigilia-contemporanea_3d082b2c-7a85-4d83-8a6d-e4af8813a244.html",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "À Milan, Confine mise sur la pizza à la pointe",
+   "summary": "Pour Mario Ventura, associé et sommelier de la pizzeria Confine, à Milan, la prochaine grande tendance ne sera pas un nouveau style, mais la vente à la pointe. Selon lui, la pointe permet de goûter plusieurs pizzas au cours d'un même repas, du calzone à la pizza contemporaine en passant par le style new-yorkais. Confine a d'ailleurs adopté un menu fondé sur cette formule.",
+   "source": "Gambero Rosso",
+   "url": "https://www.gamberorosso.it/notizie/attualita/pizza-fetta-tendenze-futuro-pizzeria-confine-milano",
    "tag": "Italie"
   },
   {
@@ -220,30 +244,6 @@
    "source": "Yahoo (Geekspin)",
    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
    "tag": "Chaînes"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Naples affiche les visages de 220 pizzaïolos",
-   "summary": "Du 1er au 10 décembre, l'Associazione Verace Pizza Napoletana (AVPN) placarde dans les places et le centre historique de Naples les portraits de 220 maîtres pizzaïolos venus de 16 pays, dont le Canada, le Japon et le Brésil. Intitulée « La Pizza ci mette la faccia », l'exposition du photographe Emanuele Di Cesare rend hommage à ceux qui transmettent la tradition napolitaine à travers le monde. Elle prolonge le projet « Generazione Verace », lancé il y a trois ans.",
-   "source": "Metropolis",
-   "url": "https://www.metropolisweb.it/2026/12/01/napoli-mostra-fotografica-pizzaioli-pizza-ci-mette-la-faccia/",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Les Pizza DOC Awards 2026 remis le 9 décembre à Naples",
-   "summary": "La cérémonie aura lieu au Teatro Mediterraneo de la Mostra d'Oltremare et sera diffusée en direct sur les réseaux sociaux de l'Accademia Nazionale Pizza DOC. Un comité anonyme de journalistes et d'experts a retenu les candidats de dix catégories, départagés par un vote du public en ligne qui se termine le 5 décembre.",
-   "source": "Eroi del gusto",
-   "url": "https://www.eroidelgusto.it/pizza-doc-awards-2026-a-napoli-premi-il-9-dicembre/",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "The Great Pizza Guide 2027 : les 100 adresses dévoilées",
-   "summary": "Présentée à la Città della Scienza de Naples, la deuxième édition de ce guide indépendant retient 100 pizzerias italiennes, placées sur un pied d'égalité plutôt que classées, et en recommande quelque 550 autres. Elle décerne aussi 54 distinctions réparties en six catégories, dont une nouvelle consacrée à la pizza sans gluten, limitée pour l'instant à la Campanie. Le guide est consultable gratuitement en ligne et dans l'application The Great Pizza Advisor.",
-   "source": "CalNews",
-   "url": "https://www.calnews.it/the-great-pizza-guide-2027-le-100-migliori-pizzerie-ditalia-e-tutti-i-premi-speciali-video/",
-   "tag": "Italie"
   }
  ],
  "recipes": [

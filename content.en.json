@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-14",
+   "title": "Imperia: Oltre by Kilo serves surprise pizza tasting menus",
+   "summary": "Ligurian chef and pizzaiolo Jacopo Chieppa, who trained at Mirazur, has opened Oltre by Kilo in an old fishermen's house on the Imperia waterfront, steps from his pizzeria Kilo. The 22-seat dough lab offers three surprise tasting menus, from €35 (vegetarian, five courses) to €50 (seven courses), and guests don't know in advance what will arrive.",
+   "source": "Gambero Rosso",
+   "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/oltre-by-kilo-imperia-pizzeria-jacopo-chieppa-menu-degustazione/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Rising rents push pizza brands to rethink restaurant size",
+   "summary": "At an ICSC panel in New York, commercial real estate experts said landlords now favour full-service tenants and that delivery is changing the maths for pizza operators, who must plan parking for drivers. One consultant went as far as advising food halls to leave pizza out, since it travels so well to people's homes.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/articles/pizza-operators-rethink-restaurant-footprints-as-real-estate-competition-intensifies/",
+   "tag": "Industry"
+  },
   {
    "date": "2026-12-14",
    "title": "Why so many chain pizzerias closed in 2026",
@@ -19,6 +35,14 @@
    "summary": "Pizzaiolo Pietro Fontana's \"Vigilia contemporanea\" draws on the traditional December 24 meal: escarole cream, smoked provola, slow-cooked salt cod, Itrana olives, crumbled Neapolitan tarallo, Campi Flegrei mandarin and drops of sweet-and-sour chili. The pizzeria also handed a €1,000 cheque to the Irene 95 co-operative, money raised over a year of charity pizzas and fried snacks.",
    "source": "ANSA",
    "url": "https://www.ansa.it/canale_terraegusto/notizie/regioni/campania/2026/12/14/natale-a-somma-vesuviana-pietro-fontana-firma-la-pizza-vigilia-contemporanea_3d082b2c-7a85-4d83-8a6d-e4af8813a244.html",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Milan's Confine bets on pizza by the slice",
+   "summary": "Mario Ventura, partner and sommelier at Confine in Milan, argues the next big pizza trend won't be a new style but selling by the slice. Slices, he says, let diners sample several pizzas in one meal, from calzone to contemporary to New York style. Confine has built a menu around the idea.",
+   "source": "Gambero Rosso",
+   "url": "https://www.gamberorosso.it/notizie/attualita/pizza-fetta-tendenze-futuro-pizzeria-confine-milano",
    "tag": "Italy"
   },
   {
@@ -220,30 +244,6 @@
    "source": "Yahoo (Geekspin)",
    "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
    "tag": "Chains"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Naples puts the faces of 220 pizzaioli on display",
-   "summary": "From December 1 to 10, the Associazione Verace Pizza Napoletana (AVPN) is posting portraits of 220 master pizzaioli from 16 countries, including Canada, Japan and Brazil, across squares and the historic centre of Naples. Called \"La Pizza ci mette la faccia,\" the show by photographer Emanuele Di Cesare honours the people carrying the Neapolitan tradition around the world. It builds on the \"Generazione Verace\" project launched three years ago.",
-   "source": "Metropolis",
-   "url": "https://www.metropolisweb.it/2026/12/01/napoli-mostra-fotografica-pizzaioli-pizza-ci-mette-la-faccia/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Pizza DOC Awards 2026 set for December 9 in Naples",
-   "summary": "The ceremony takes place at the Teatro Mediterraneo in the Mostra d'Oltremare and will be streamed live on the Accademia Nazionale Pizza DOC's social channels. An anonymous panel of journalists and experts picked nominees in ten categories, with winners decided by an online public vote that closes December 5.",
-   "source": "Eroi del gusto",
-   "url": "https://www.eroidelgusto.it/pizza-doc-awards-2026-a-napoli-premi-il-9-dicembre/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "The Great Pizza Guide 2027 names its 100 picks",
-   "summary": "Unveiled at Naples' Città della Scienza, the second edition of this independent guide selects 100 Italian pizzerias, presented side by side with no ranking, and recommends roughly 550 more. It also hands out 54 awards across six categories, including a new gluten-free category that, for now, covers only Campania. The guide is free to browse online and in The Great Pizza Advisor app.",
-   "source": "CalNews",
-   "url": "https://www.calnews.it/the-great-pizza-guide-2027-le-100-migliori-pizzerie-ditalia-e-tutti-i-premi-speciali-video/",
-   "tag": "Italy"
   }
  ],
  "recipes": [
