@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "Naples honours its twelve 'Centenarie' pizzerias",
+   "summary": "To mark ten years of the Unione Pizzerie Storiche Napoletane 'Le Centenarie', the City of Naples is giving official recognition to the association and its twelve member pizzerias on December 17 at Palazzo San Giacomo. Members include Port'Alba 1738, Da Michele, Starita, Lombardi, Mattozzi and Gorizia. Anthropologist Marino Niola is among the speakers.",
+   "source": "Cronache della Campania",
+   "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Global Dairy Trade index slips, but mozzarella edges up",
+   "summary": "The Global Dairy Trade price index fell 3% at its latest auction, a second straight decline. Mozzarella bucked the trend with a slight 0.1% gain to US$4,083 a tonne, while cheddar dropped 1.1%. The next auction is set for January 5.",
+   "source": "Cheese Reporter",
+   "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/",
+   "tag": "Ingredients"
+  },
   {
    "date": "2026-12-14",
    "title": "Imperia: Oltre by Kilo serves surprise pizza tasting menus",
@@ -228,22 +244,6 @@
    "source": "Metropolis",
    "url": "https://www.metropolisweb.it/2026/12/02/pizza-a-vico-raddoppia-per-natale-arriva-la-christmas-edition/",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Ciro Oliva named Molino Casillo ambassador",
-   "summary": "The pizzaiolo behind Concettina ai Tre Santi, in Naples' Sanità district, has partnered with flour miller Molino Casillo. Starting in December, his menu features two pizzas made with Altograno, a high-fibre, high-protein wheat flour: the Costiera (fior di latte, basil, pepper and lemon zest) and the Filetto (tomato fillets, fior di latte and basil). The chef says the dough can take up to 90% hydration.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/ciro-oliva-e-il-nuovo-ambassador-di-molino-casillo",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Domino's brings back half-price pizzas in the U.S.",
-   "summary": "From Cyber Monday through December 9, participating Domino's stores in the U.S. are taking 50% off menu-priced pizzas ordered online or through the app, for delivery or carryout. The deal covers most pizzas, including the new Sweet Heat Smokehouse, but not sides, desserts or drinks. Prices may vary by location.",
-   "source": "Yahoo (Geekspin)",
-   "url": "https://www.yahoo.com/lifestyle/food-drink/articles/domino-brings-back-50-off-151000830.html",
-   "tag": "Chains"
   }
  ],
  "recipes": [
@@ -765,6 +765,11 @@
     "name": "Aged sharp cheddar",
     "tip": "A great Quebec option for Detroit: mixed with mozzarella, it forms a caramelized crust around the edges of the pan.",
     "icon": "cheddar"
+   },
+   {
+    "name": "Caciocavallo",
+    "tip": "A gourd-shaped stretched-curd cheese from southern Italy, sold young or aged (Caciocavallo Silano is DOP). Drier and more savoury than mozzarella, it still melts well: grate it or slice it thin and pair it with fior di latte on a white pizza.",
+    "icon": "provola"
    }
   ],
   "points": [
