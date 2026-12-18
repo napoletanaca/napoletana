@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "Timber Pizza Co. to open 10th restaurant in Richmond",
+   "summary": "The wood-fired pizza chain, which started as a single food truck in 2014, will open its first Richmond, Virginia, location in January, bringing it to ten restaurants. It is aiming for 15 locations by the end of 2027 and is eyeing markets such as Charlotte, Savannah and the Atlanta area.",
+   "source": "Pizza Marketplace",
+   "url": "https://pizzamarketplace.com/news/timber-pizza-co-reaches-10-store-milestone-with-richmond-opening",
+   "tag": "Chains"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Borgo San Dalmazzo's Pizzeria Posillipo to close at year's end",
+   "summary": "Founded in 1972 by Antonio Fariello and Maddalena Amatruda, Pizzeria Posillipo in Borgo San Dalmazzo, near Cuneo, will shut its doors at the end of 2026. The Fariello family says the time is right to turn the page and is inviting regulars to come by before then.",
+   "source": "Targatocn",
+   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/attualita/articolo/a-fine-anno-chiude-la-storica-pizzeria-posillipo-a-borgo-san-dalmazzo.html",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-16",
    "title": "Naples honours its twelve 'Centenarie' pizzerias",
@@ -228,22 +244,6 @@
    "source": "TheStreet",
    "url": "https://thestreet.com/restaurants/dominos-pizza-bank-of-america-2027-pricing",
    "tag": "Industry"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Pizza Pizza reports a payment data breach",
-   "summary": "The Canadian chain is warning customers that information entered at its online checkout may have been captured, including card numbers with expiry dates and security codes, along with names and contact details. The breach affects orders placed on pizzapizza.ca and pizza73.com between October 28 and November 23, 2026, and the company estimates fewer than 1% of customers are involved. It advises watching card statements closely and being wary of messages asking for personal information.",
-   "source": "MoneySense",
-   "url": "https://www.moneysense.ca/news/pizza-pizza-data-breach/",
-   "tag": "Canada"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Vico Equense plans a Christmas edition of Pizza a Vico",
-   "summary": "The Sorrento Coast town will hold a winter version of its pizza festival on December 21 and 22, from 10 a.m. to 10 p.m., in Piazzale Giancarlo Siani. Plans include pizza ovens, a gluten-free station, a small oven where kids can bake their own pizzas, and hands-on workshops. Organizers note that September's edition set a revenue record.",
-   "source": "Metropolis",
-   "url": "https://www.metropolisweb.it/2026/12/02/pizza-a-vico-raddoppia-per-natale-arriva-la-christmas-edition/",
-   "tag": "Italy"
   }
  ],
  "recipes": [
