@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-18",
+   "title": "Your Pie opens first freestanding restaurant in Savannah",
+   "summary": "A father-and-son franchise team with more than 15 years in the system has opened Your Pie's first freestanding location in Savannah, Georgia. The restaurant features an automated Wood Stone OneRev oven, self-order kiosks and an open layout built to handle higher volumes.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/your-pie-franchisees-open-first-freestanding-location-in-savannah-georgia/",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-17",
    "title": "Timber Pizza Co. to open 10th restaurant in Richmond",
@@ -36,6 +44,14 @@
    "source": "Cheese Reporter",
    "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/",
    "tag": "Ingredients"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Rome's VICO Pizza&Wine unveils a holiday 'Pizza Maritata'",
+   "summary": "Pizzaiolo Niccolò Bandiera drew on Naples' minestra maritata for a Christmas pie topped with smoked provola from Agerola, borage cream, yellow datterino tomato pesto and fried cod bites. The Piazza Rondanini pizzeria, rated Tre Spicchi by Gambero Rosso, has also refreshed its wine list and added a house-made mini panettone.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/vico-pizzawine-a-roma-nasce-la-pizza-maritata-tra-tradizione-e-ricerca",
+   "tag": "Italy"
   },
   {
    "date": "2026-12-14",
@@ -228,22 +244,6 @@
    "source": "Antenna Sud",
    "url": "https://www.antennasud.com/crispiano-giambattista-santoro-vince-il-campionato-mondiale-di-pizza-contemporanea/",
    "tag": "Competition"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Capodimonte fires up its historic oven for the UNESCO anniversary",
-   "summary": "On December 5 and 6, the Giardino Torre in Naples' Royal Forest of Capodimonte marks nine years since the art of the Neapolitan pizzaiuolo joined UNESCO's intangible heritage list. The restored oven in the Casamento Torre will be lit for the occasion. Tradition holds that a margherita was made on this spot in the summer of 1889 for Queen Margherita of Savoy.",
-   "source": "CRAL Luigi Vanvitelli",
-   "url": "https://www.cral-luigivanvitelli.it/napoli-celebra-l-arte-del-pizzaiolo-due-giornate-speciali-al-giardino-torre-di-capodimonte-2",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Domino's expected to lean on local pricing and tiered menus in 2027",
-   "summary": "After meeting Domino's leadership, Bank of America expects the chain to pair entry-level deals with premium items in 2027, along with store-by-store pricing and personalized offers. U.S. same-store sales grew only about 0.3% in the third quarter as customers ordered fewer items. The bank kept its buy rating on the stock.",
-   "source": "TheStreet",
-   "url": "https://thestreet.com/restaurants/dominos-pizza-bank-of-america-2027-pricing",
-   "tag": "Industry"
   }
  ],
  "recipes": [
