@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-19",
+   "title": "Papa John's sells its Louisville headquarters for US$40 million",
+   "summary": "On December 18, Papa John's closed the sale of its Louisville offices, quality control centre and other Kentucky property for US$40 million. The chain is staying put under a 17-year leaseback with two optional 10-year renewals. Net proceeds of roughly US$39 million will mainly go toward paying down debt.",
+   "source": "TipRanks",
+   "url": "https://tipranks.com/news/company-announcements/papa-johns-completes-40-million-sale-leaseback-transaction",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-18",
    "title": "Your Pie opens first freestanding restaurant in Savannah",
@@ -12,6 +20,14 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/news/your-pie-franchisees-open-first-freestanding-location-in-savannah-georgia/",
    "tag": "Chains"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Naples pizzeria Bro hosts a holiday pineapple pizza aperitivo",
+   "summary": "Bro, the Piazza Mercato pizzeria run by brothers Ciro and Antonio Tutino, hosted a festive aperitivo built around pineapple pizza, with Vincenzo Capuano as a guest. Scatti di Gusto notes that pineapple was a luxury in 18th-century Naples, grown in greenhouses at Capodimonte starting in 1738.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/pizza-e-ananas-due-tradizioni-napoletane-insieme-per-natale",
+   "tag": "Italy"
   },
   {
    "date": "2026-12-17",
@@ -228,22 +244,6 @@
    "source": "Teleradio News",
    "url": "https://www.teleradio-news.it/2026/12/05/napoli-praesentia-dalla-pizza-alla-cucina-italiana-il-genio-partenopeo-nei-patrimoni-unesco/",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Calabrian gluten-free pizza comes to Milan's Artigiano in Fiera",
-   "summary": "Amonoglù, a start-up founded in 2022 by Calabrian pizza maker Luca Tudda, is making its debut at the Artigiano in Fiera show at Fieramilano Rho, running December 5 to 13. Its stand serves gluten-free pizzas and pinse topped to order with Calabrian products such as 'nduja and crunchy cruschi peppers. The company's gluten-free pinsa was named most innovative product at Free From Food 2026 in Vienna.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/amonoglu-porta-la-pizza-senza-glutine-ad-artigiano-in-fiera",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Crispiano: Giambattista Santoro wins contemporary pizza world title",
-   "summary": "The pizza maker from Ceglie Messapica, in the province of Brindisi, took the Triathlon category, which rewards the most well-rounded competitor, at the third Campionato Mondiale di Pizza Contemporanea on December 2 and 3. Competitors came from more than twenty countries. Pasquale Pio Todaro won the Neapolitan pizza category.",
-   "source": "Antenna Sud",
-   "url": "https://www.antennasud.com/crispiano-giambattista-santoro-vince-il-campionato-mondiale-di-pizza-contemporanea/",
-   "tag": "Competition"
   }
  ],
  "recipes": [

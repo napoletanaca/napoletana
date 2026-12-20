@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-19",
+   "title": "Papa John's vend son siège de Louisville pour 40 millions $ US",
+   "summary": "Papa John's a conclu le 18 décembre la vente de ses bureaux de Louisville, de son centre de contrôle de la qualité et d'autres terrains au Kentucky, pour 40 millions de dollars américains. La chaîne reste sur place grâce à un bail de 17 ans, assorti de deux options de renouvellement de 10 ans. Le produit net, d'environ 39 millions, servira surtout à réduire sa dette.",
+   "source": "TipRanks",
+   "url": "https://tipranks.com/news/company-announcements/papa-johns-completes-40-million-sale-leaseback-transaction",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-18",
    "title": "Your Pie ouvre son premier restaurant autonome à Savannah",
@@ -12,6 +20,14 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/news/your-pie-franchisees-open-first-freestanding-location-in-savannah-georgia/",
    "tag": "Chaînes"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Naples : un apéro pizza à l'ananas chez Bro pour les Fêtes",
+   "summary": "La pizzeria Bro, des frères Ciro et Antonio Tutino, place du Marché à Naples, a accueilli un apéritif des Fêtes centré sur la pizza à l'ananas, avec Vincenzo Capuano comme invité. Scatti di Gusto y rappelle que l'ananas était un fruit de luxe dans la Naples du XVIIIe siècle, cultivé en serre à Capodimonte dès 1738.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/pizza-e-ananas-due-tradizioni-napoletane-insieme-per-natale",
+   "tag": "Italie"
   },
   {
    "date": "2026-12-17",
@@ -228,22 +244,6 @@
    "source": "Teleradio News",
    "url": "https://www.teleradio-news.it/2026/12/05/napoli-praesentia-dalla-pizza-alla-cucina-italiana-il-genio-partenopeo-nei-patrimoni-unesco/",
    "tag": "Italie"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Pizza sans gluten calabraise à l'Artigiano in Fiera de Milan",
-   "summary": "La jeune entreprise Amonoglù, lancée en 2022 par le pizzaïolo calabrais Luca Tudda, fait ses débuts au salon Artigiano in Fiera, à Fieramilano Rho, du 5 au 13 décembre. Son comptoir propose des pizzas et des pinse sans gluten garnies à la commande avec des produits de Calabre comme la 'nduja et les piments cruschi. Ses pinse sans gluten ont été primées comme produit le plus innovant au salon Free From Food 2026 de Vienne.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/amonoglu-porta-la-pizza-senza-glutine-ad-artigiano-in-fiera",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Crispiano : Giambattista Santoro remporte le mondial de pizza contemporaine",
-   "summary": "Le pizzaïolo de Ceglie Messapica, dans la province de Brindisi, a gagné l'épreuve Triathlon, qui récompense le concurrent le plus complet, à la troisième édition du Campionato Mondiale di Pizza Contemporanea, les 2 et 3 décembre. Des pizzaïolos de plus de vingt pays y participaient. En pizza napolitaine, la victoire est allée à Pasquale Pio Todaro.",
-   "source": "Antenna Sud",
-   "url": "https://www.antennasud.com/crispiano-giambattista-santoro-vince-il-campionato-mondiale-di-pizza-contemporanea/",
-   "tag": "Compétition"
   }
  ],
  "recipes": [
