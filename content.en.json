@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
@@ -12,6 +12,14 @@
    "source": "TipRanks",
    "url": "https://tipranks.com/news/company-announcements/papa-johns-completes-40-million-sale-leaseback-transaction",
    "tag": "Chains"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Vico Equense adds a Christmas edition of Pizza a Vico",
+   "summary": "The Pizza a Vico festival is holding its first holiday edition on December 21 and 22, from 10 a.m. to 10 p.m., on Piazzale Giancarlo Siani in Vico Equense. Several ovens set up downtown serve Vico-style pizza, which carries the town's De.Co. designation, and one stand offers gluten-free pizza. A small oven also lets kids shape and bake their own pizzas alongside professionals.",
+   "source": "Napoli da Vivere",
+   "url": "https://www.napolidavivere.it/2026/12/19/pizza-a-vico-christmas-edition/",
+   "tag": "Italy"
   },
   {
    "date": "2026-12-18",
@@ -38,6 +46,14 @@
    "tag": "Chains"
   },
   {
+   "date": "2026-12-17",
+   "title": "Riko's Pizza buys back its North Carolina restaurant",
+   "summary": "Riko's Pizza has bought its Carolina Beach restaurant, the brand's first in North Carolina, from its franchisee after about a year in business. The chain plans more corporate-owned locations around Wilmington, with Raleigh and Charlotte as longer-term targets. The move is part of an East Coast push that also covers New York, Connecticut and Florida.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/rikos-pizza-acquires-north-carolina-franchise-plans-further-statewide-expansion/",
+   "tag": "Chains"
+  },
+  {
    "date": "2026-12-16",
    "title": "Borgo San Dalmazzo's Pizzeria Posillipo to close at year's end",
    "summary": "Founded in 1972 by Antonio Fariello and Maddalena Amatruda, Pizzeria Posillipo in Borgo San Dalmazzo, near Cuneo, will shut its doors at the end of 2026. The Fariello family says the time is right to turn the page and is inviting regulars to come by before then.",
@@ -52,6 +68,14 @@
    "source": "Cronache della Campania",
    "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
    "tag": "Italy"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Nissin rolls out Domino's pizza-flavoured instant noodles in Japan",
+   "summary": "To mark 55 years of its Cup Noodle brand, Nissin has teamed up with Domino's Japan on a limited edition meant to taste like the chain's Deluxe pizza. The chili-tomato broth includes roasted cheese powder to mimic the flavour of a freshly baked pie. The product is sold only in Japan.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
+   "tag": "Chains"
   },
   {
    "date": "2026-12-15",
@@ -220,30 +244,6 @@
    "source": "PMQ Pizza",
    "url": "https://www.pmq.com/2027-pizza-power-report-part-2/",
    "tag": "Industry"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Salerno pizzeria in the city centre shuts its doors",
-   "summary": "The owner of a pizzeria on Via Cuomo in central Salerno announced its closure on social media. He cited aggressive behaviour toward staff, hostility toward Neapolitans, vandalism and customers walking out without paying, incidents he says were reported to the authorities. He plans to reopen at a new location.",
-   "source": "Salernonotizie",
-   "url": "https://www.salernonotizie.it/2026/12/07/razzismo-contro-i-napoletani-aggressioni-e-vandalismi-pizzeria-chiude-a-salerno/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Vallecrosia's La Bella Napoli closes after 46 years",
-   "summary": "La Bella Napoli, a family-run pizzeria that opened in Vallecrosia, Liguria, in the fall of 1980, will serve its last customers on December 8. It was known for its pizza al tegamino, baked in small pans, and was among the town's first pizzerias. The report gives no reason for the closure.",
-   "source": "Sanremonews",
-   "url": "https://www.sanremonews.it/2026/12/07/leggi-notizia/argomenti/altre-notizie/articolo/vallecrosia-dopo-46-anni-chiude-la-bella-napoli-l8-dicembre-cala-il-sipario-su-una-storica-pizzer.html",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Naples marks nine years of the pizzaiuolo's UNESCO status",
-   "summary": "On December 7, the Campania Region held a \"Praesentia\" day at the San Giovanni a Carbonara monumental complex to mark the ninth anniversary of UNESCO listing the art of the Neapolitan pizzaiuolo as intangible heritage. The program included a museum visit, a panel with speakers from the Associazione Verace Pizza Napoletana and the Associazione Pizzaiuoli Napoletani, and cooking demos with tastings. The eight-stop series wraps up in Pozzuoli on December 14.",
-   "source": "Teleradio News",
-   "url": "https://www.teleradio-news.it/2026/12/05/napoli-praesentia-dalla-pizza-alla-cucina-italiana-il-genio-partenopeo-nei-patrimoni-unesco/",
-   "tag": "Italy"
   }
  ],
  "recipes": [
@@ -489,6 +489,43 @@
      "creme",
      "noisettes",
      "miel"
+    ]
+   }
+  },
+  {
+   "id": "sfincione-oignons-olives",
+   "slug": "sicilian-sfincione-onion-olive",
+   "title": "Sicilian sfincione with onions, olives and capers",
+   "style": "Sicilian",
+   "time": "5 h (45 min hands-on)",
+   "yield": "1 tray, 30 × 40 cm",
+   "date": "2026-12-21",
+   "intro": "Sfincione, the thick, soft street pizza of Palermo, is a holiday-season staple. A sauce of slow-cooked onions and an oregano breadcrumb crust make it a comforting winter pie that's just as good warm as it is cold. Our version swaps the traditional anchovies for olives and capers.",
+   "ingredients": [
+    "250 g fine durum semolina (semola rimacinata)",
+    "250 g bread flour (12.5 to 13.5% protein)",
+    "350 g lukewarm water (70%)",
+    "12 g salt, 2 g instant dry yeast, 20 g olive oil",
+    "2 red onions, thinly sliced, and 400 g canned whole tomatoes, crushed by hand",
+    "100 g caciocavallo or provolone, diced, 60 g pitted black olives, 15 g rinsed capers",
+    "40 g breadcrumbs, 1 tsp dried oregano, 2 tbsp olive oil"
+   ],
+   "steps": [
+    "Combine the semolina, flour and yeast, add the water, then the salt and oil. Knead for 10 minutes until smooth and slightly tacky.",
+    "Cover and let rise for 2 hours at room temperature, until doubled.",
+    "Meanwhile, soften the onions over low heat for 15 minutes in 2 tbsp of oil with a pinch of salt. Add the tomatoes and simmer for 20 minutes until thick. Let cool.",
+    "Oil the tray generously, add the dough and push it out to the corners with your fingertips. If it springs back, wait 10 minutes and try again. Let rise for 1½ to 2 hours.",
+    "Press the cheese cubes into the dough, spread the sauce over top, scatter the olives and capers, then cover with the breadcrumbs mixed with the oregano and oil.",
+    "Bake for 25 to 30 minutes at 220 °C on the lowest rack, until the bottom is deep golden. Let it rest 10 minutes before cutting into squares."
+   ],
+   "tip": "Cook the sauce until it's truly thick: if it's too runny, it soaks the crumb instead of flavouring it. The toasted breadcrumbs should be crunchy, like a gratin topping.",
+   "art": {
+    "base": "teglia",
+    "sauce": "tomato",
+    "toppings": [
+     "oignon-rouge",
+     "olives",
+     "capres"
     ]
    }
   }

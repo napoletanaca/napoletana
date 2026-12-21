@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
@@ -12,6 +12,14 @@
    "source": "TipRanks",
    "url": "https://tipranks.com/news/company-announcements/papa-johns-completes-40-million-sale-leaseback-transaction",
    "tag": "Chaînes"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Vico Equense lance une édition de Noël de Pizza a Vico",
+   "summary": "Le festival Pizza a Vico tient sa première édition des Fêtes les 21 et 22 décembre, de 10 h à 22 h, sur le piazzale Giancarlo Siani de Vico Equense. Plusieurs fours installés au centre-ville servent la pizza de Vico, qui porte l'appellation municipale De.Co., et un comptoir propose une pizza sans gluten. Un petit four permet aussi aux enfants de façonner et de cuire leur propre pizza avec des professionnels.",
+   "source": "Napoli da Vivere",
+   "url": "https://www.napolidavivere.it/2026/12/19/pizza-a-vico-christmas-edition/",
+   "tag": "Italie"
   },
   {
    "date": "2026-12-18",
@@ -38,6 +46,14 @@
    "tag": "Chaînes"
   },
   {
+   "date": "2026-12-17",
+   "title": "Riko's Pizza rachète son restaurant de Caroline du Nord",
+   "summary": "Riko's Pizza a racheté à son franchisé le restaurant de Carolina Beach, son premier en Caroline du Nord, ouvert en octobre 2025. La chaîne compte y ouvrir d'autres restaurants corporatifs, dans la région de Wilmington puis à plus long terme à Raleigh et à Charlotte. L'opération s'inscrit dans une expansion sur la côte Est qui touche aussi New York, le Connecticut et la Floride.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/rikos-pizza-acquires-north-carolina-franchise-plans-further-statewide-expansion/",
+   "tag": "Chaînes"
+  },
+  {
    "date": "2026-12-16",
    "title": "Borgo San Dalmazzo : la pizzeria Posillipo fermera à la fin de l'année",
    "summary": "Ouverte en 1972 par Antonio Fariello et Maddalena Amatruda, la pizzeria Posillipo de Borgo San Dalmazzo, près de Coni, baissera le rideau à la fin de 2026. La famille Fariello estime que c'est le bon moment pour tourner la page et invite la clientèle à passer d'ici là.",
@@ -52,6 +68,14 @@
    "source": "Cronache della Campania",
    "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
    "tag": "Italie"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Au Japon, Nissin lance des nouilles instantanées au goût de pizza Domino's",
+   "summary": "Pour les 55 ans de sa marque Cup Noodle, Nissin s'associe à Domino's au Japon pour une édition limitée qui imite la pizza Deluxe de la chaîne. Le bouillon tomate et piment contient une poudre de fromage grillé censée rappeler le goût d'une pizza sortie du four. Le produit n'est offert qu'au Japon.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
+   "tag": "Chaînes"
   },
   {
    "date": "2026-12-15",
@@ -220,30 +244,6 @@
    "source": "PMQ Pizza",
    "url": "https://www.pmq.com/2027-pizza-power-report-part-2/",
    "tag": "Industrie"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Salerne : une pizzeria du centre ferme ses portes",
-   "summary": "Le propriétaire d'une pizzeria de la via Cuomo, au centre de Salerne, a annoncé sa fermeture sur les réseaux sociaux. Il évoque des comportements agressifs envers le personnel, des propos hostiles aux Napolitains, du vandalisme et des clients partis sans payer, des incidents qu'il dit avoir signalés aux autorités. Il prévoit de rouvrir ailleurs.",
-   "source": "Salernonotizie",
-   "url": "https://www.salernonotizie.it/2026/12/07/razzismo-contro-i-napoletani-aggressioni-e-vandalismi-pizzeria-chiude-a-salerno/",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Vallecrosia : La Bella Napoli ferme après 46 ans",
-   "summary": "La pizzeria familiale La Bella Napoli, ouverte à l'automne 1980 à Vallecrosia, en Ligurie, servira ses derniers clients le 8 décembre. Elle était réputée pour ses pizzas « al tegamino », cuites en petit moule, et comptait parmi les premières pizzerias de la ville. L'article ne précise pas la raison de la fermeture.",
-   "source": "Sanremonews",
-   "url": "https://www.sanremonews.it/2026/12/07/leggi-notizia/argomenti/altre-notizie/articolo/vallecrosia-dopo-46-anni-chiude-la-bella-napoli-l8-dicembre-cala-il-sipario-su-una-storica-pizzer.html",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Naples souligne les neuf ans du pizzaiuolo à l'UNESCO",
-   "summary": "La Région de Campanie a tenu le 7 décembre, au complexe monumental de San Giovanni a Carbonara, une journée de « Praesentia » consacrée au neuvième anniversaire de l'inscription de l'art du pizzaiuolo napolitain au patrimoine immatériel de l'UNESCO. Au programme : visite, table ronde avec notamment l'Associazione Verace Pizza Napoletana et l'Associazione Pizzaiuoli Napoletani, puis démonstrations culinaires et dégustations. Le circuit de huit étapes se termine à Pouzzoles le 14 décembre.",
-   "source": "Teleradio News",
-   "url": "https://www.teleradio-news.it/2026/12/05/napoli-praesentia-dalla-pizza-alla-cucina-italiana-il-genio-partenopeo-nei-patrimoni-unesco/",
-   "tag": "Italie"
   }
  ],
  "recipes": [
@@ -489,6 +489,43 @@
      "creme",
      "noisettes",
      "miel"
+    ]
+   }
+  },
+  {
+   "id": "sfincione-oignons-olives",
+   "slug": "sfincione-sicilien-oignons-olives",
+   "title": "Sfincione sicilien aux oignons, olives et câpres",
+   "style": "Sicilienne",
+   "time": "5 h (45 min de travail)",
+   "yield": "1 plaque de 30 × 40 cm",
+   "date": "2026-12-21",
+   "intro": "Le sfincione, pizza épaisse et moelleuse des rues de Palerme, se mange surtout pendant les Fêtes. Sa sauce aux oignons fondus et sa croûte de chapelure à l'origan en font une pizza d'hiver réconfortante, aussi bonne tiède que froide. Notre version remplace les anchois par des olives et des câpres.",
+   "ingredients": [
+    "250 g de semoule de blé dur fine (semola rimacinata)",
+    "250 g de farine à pain (12,5 à 13,5 % de protéines)",
+    "350 g d'eau tiède (70 %)",
+    "12 g de sel, 2 g de levure sèche instantanée, 20 g d'huile d'olive",
+    "2 oignons rouges émincés finement, 400 g de tomates pelées écrasées à la main",
+    "100 g de caciocavallo ou de provolone en dés, 60 g d'olives noires dénoyautées, 15 g de câpres rincées",
+    "40 g de chapelure, 1 c. à thé d'origan séché, 2 c. à soupe d'huile d'olive"
+   ],
+   "steps": [
+    "Mélanger semoule, farine et levure, ajouter l'eau, puis le sel et l'huile. Pétrir 10 minutes jusqu'à ce que la pâte soit lisse et légèrement collante.",
+    "Couvrir et laisser lever 2 h à température ambiante, jusqu'à ce que la pâte double de volume.",
+    "Pendant ce temps, faire fondre les oignons 15 minutes à feu doux dans 2 c. à soupe d'huile avec une pincée de sel. Ajouter les tomates et mijoter 20 minutes jusqu'à épaississement. Laisser refroidir.",
+    "Huiler généreusement la plaque, y déposer la pâte et l'étaler du bout des doigts jusqu'aux coins. Si elle se rétracte, attendre 10 minutes et recommencer. Laisser lever 1 h 30 à 2 h.",
+    "Enfoncer les dés de fromage dans la pâte, napper de sauce, répartir olives et câpres, puis couvrir de chapelure mélangée à l'origan et à l'huile.",
+    "Cuire 25 à 30 minutes à 220 °C sur la grille du bas, jusqu'à ce que le dessous soit bien doré. Laisser tiédir 10 minutes avant de couper en carrés."
+   ],
+   "tip": "Cuire la sauce jusqu'à ce qu'elle soit vraiment épaisse : trop liquide, elle détrempe la mie au lieu de la parfumer. La chapelure grillée doit croustiller, comme un gratin.",
+   "art": {
+    "base": "teglia",
+    "sauce": "tomato",
+    "toppings": [
+     "oignon-rouge",
+     "olives",
+     "capres"
     ]
    }
   }
