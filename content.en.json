@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-21",
+   "title": "Manfredonia's Fermento earns \"2 Morsi\" from The Great Pizza",
+   "summary": "Just a few months after opening in the Darsena area of Manfredonia, in Puglia, Fermento has been awarded \"2 Morsi\" by The Great Pizza guide. The recognition was handed out in Naples at the La Città della Pizza event. The team, led by pizzaiolo Matteo Scuro, calls it a fresh starting point.",
+   "source": "IlSipontino.net",
+   "url": "https://www.ilsipontino.net/manfredonia-fermento-conquista-i-2-morsi-di-the-great-pizza-un-traguardo-deccellenza",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-19",
    "title": "Papa John's sells its Louisville headquarters for US$40 million",
@@ -84,6 +92,14 @@
    "source": "Cheese Reporter",
    "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/",
    "tag": "Ingredients"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Palermo Villa hands the top job to its third generation",
+   "summary": "Milwaukee frozen pizza maker Palermo Villa, a family-owned company, has named brothers Nick and Jasper Fallucca presidents effective January 1. They will report to their father, Giacomo Fallucca, who stays on as CEO and board chair. The move is the next step in a succession plan already under way.",
+   "source": "BizTimes Milwaukee",
+   "url": "https://biztimes.com/palermos-announces-third-generation-leadership-transition/",
+   "tag": "Industry"
   },
   {
    "date": "2026-12-14",
@@ -228,22 +244,6 @@
    "source": "HorecaNews",
    "url": "https://horecanews.it/campionato-mondiale-della-pizza-2027-oltre-100-iscrizioni-nel-primo-giorno",
    "tag": "Competition"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Imo's Pizza founder Ed Imo dies at 90",
-   "summary": "Ed Imo, who opened the first Imo's in St. Louis's Shaw neighbourhood with his wife Margie in 1964, died on December 6 at age 90. The family-owned business has grown to nearly 100 locations across Missouri, Illinois and Kansas. Imo's didn't invent St. Louis-style pizza, with its cracker-thin crust and Provel cheese, but it did much to define it.",
-   "source": "St. Louis Magazine",
-   "url": "https://www.stlmag.com/dining/ed-imo-imos-pizza-dies/",
-   "tag": "Chains"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Pizza Power Report: six of the top ten chains lost ground",
-   "summary": "PMQ Pizza's 2027 Pizza Power Report, based on Datassential data, finds that six of the ten largest U.S. pizza chains saw sales fall in 2025 compared with 2024. Domino's grew 4.3%, while Pizza Hut slipped 3.3% and Papa Johns 1%. The report notes that opening more locations did not reliably lift sales for several brands.",
-   "source": "PMQ Pizza",
-   "url": "https://www.pmq.com/2027-pizza-power-report-part-2/",
-   "tag": "Industry"
   }
  ],
  "recipes": [
