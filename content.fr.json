@@ -1,16 +1,32 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "Domino's UK taquine Sony avec une « pizza numérique » pour Noël",
+   "summary": "Sur X, Domino's au Royaume-Uni a lancé qu'il pourrait offrir une pizza numérique à PlayStation pour Noël. La blague vise le projet de Sony d'abandonner les disques physiques au profit du tout-numérique d'ici 2028. La chaîne avait déjà fait un clin d'œil semblable en juillet, quand ces plans avaient été confirmés.",
+   "source": "Tom's Hardware",
+   "url": "https://tomshardware.com/video-games/playstation/dominos-teases-playstation-with-digital-pizza-treat-for-christmas-sonys-2028-disc-free-plans-continue-to-invite-ridicule",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-21",
    "title": "Manfredonia : la pizzeria Fermento décroche « 2 Morsi » de The Great Pizza",
    "summary": "Ouverte depuis quelques mois seulement dans le secteur de la Darsena, à Manfredonia dans les Pouilles, la pizzeria Fermento a reçu la distinction « 2 Morsi » du guide The Great Pizza. Le prix lui a été remis à Naples lors de l'événement La Città della Pizza. L'équipe, menée par le pizzaïolo Matteo Scuro, y voit un nouveau point de départ.",
    "source": "IlSipontino.net",
    "url": "https://www.ilsipontino.net/manfredonia-fermento-conquista-i-2-morsi-di-the-great-pizza-un-traguardo-deccellenza",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rome : Santini ouvre une deuxième pizzeria à Camilluccia",
+   "summary": "Gabriele Santini, 26 ans, vient d'ouvrir à Camilluccia une deuxième adresse de sa pizzeria romaine, après celle d'Appio Latino ; une troisième est prévue à Garbatella en 2027. Sa pizza ronde, abaissée au rouleau à partir d'une biga enrichie d'huile d'olive, cuit d'abord au four à bois puis dans un four électrique fait sur mesure. Les pizzas coûtent de 8 à 19 euros.",
+   "source": "Luciano Pignataro Wine Blog",
+   "url": "https://www.lucianopignataro.it/a/roma-santini-la-pizza-tonda-a-mattarello-che-viene-da-velletri/307018/",
    "tag": "Italie"
   },
   {
@@ -228,22 +244,6 @@
    "source": "Yahoo",
    "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
    "tag": "Chaînes"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Les ingrédients italiens de la pizza pèsent 2,2 milliards d'euros",
-   "summary": "Des chiffres présentés au World Pizza Summit de 50 Top Pizza, à Milan, évaluent à environ 2,23 milliards d'euros par année la valeur des matières premières italiennes destinées à la pizza, dont 800 millions pour la mozzarella et 600 millions pour les conserves de tomates. L'Italie mène l'Europe avec 7,8 kg de pizza par habitant par an et produit quelque 3 milliards de pizzas annuellement.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/la-pizza-traina-lagroalimentare-italiano-una-filiera-da-22-miliardi",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Championnat mondial de la pizza 2027 : plus de 100 inscrits dès le premier jour",
-   "summary": "La 34e édition du Campionato Mondiale della Pizza aura lieu du 6 au 8 avril 2027 au Palaverdi des Fiere de Parme. Plus d'une centaine de pizzaïolos se sont inscrits le 1er décembre, jour d'ouverture des inscriptions. Onze catégories sont prévues, de la pizza classique à la napolitaine STG en passant par le sans gluten et le freestyle.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/campionato-mondiale-della-pizza-2027-oltre-100-iscrizioni-nel-primo-giorno",
-   "tag": "Compétition"
   }
  ],
  "recipes": [

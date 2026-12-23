@@ -1,16 +1,32 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-22",
+   "title": "Domino's UK teases Sony with a 'digital pizza' for Christmas",
+   "summary": "Domino's in the UK joked on X that it might send PlayStation a digital pizza for Christmas. The quip pokes fun at Sony's plan to drop physical discs and go fully digital by 2028. The chain made a similar crack in July, when those plans were confirmed.",
+   "source": "Tom's Hardware",
+   "url": "https://tomshardware.com/video-games/playstation/dominos-teases-playstation-with-digital-pizza-treat-for-christmas-sonys-2028-disc-free-plans-continue-to-invite-ridicule",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-21",
    "title": "Manfredonia's Fermento earns \"2 Morsi\" from The Great Pizza",
    "summary": "Just a few months after opening in the Darsena area of Manfredonia, in Puglia, Fermento has been awarded \"2 Morsi\" by The Great Pizza guide. The recognition was handed out in Naples at the La Città della Pizza event. The team, led by pizzaiolo Matteo Scuro, calls it a fresh starting point.",
    "source": "IlSipontino.net",
    "url": "https://www.ilsipontino.net/manfredonia-fermento-conquista-i-2-morsi-di-the-great-pizza-un-traguardo-deccellenza",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rome's Santini opens a second pizzeria in Camilluccia",
+   "summary": "Gabriele Santini, 26, has just opened a second location of his Roman pizzeria in Camilluccia, following the original in Appio Latino, with a third planned for Garbatella in 2027. His thin round pizza is rolled out with a pin from a biga dough enriched with olive oil, then baked first in a wood-fired oven and finished in a custom electric one. Pizzas run from 8 to 19 euros.",
+   "source": "Luciano Pignataro Wine Blog",
+   "url": "https://www.lucianopignataro.it/a/roma-santini-la-pizza-tonda-a-mattarello-che-viene-da-velletri/307018/",
    "tag": "Italy"
   },
   {
@@ -228,22 +244,6 @@
    "source": "Yahoo",
    "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
    "tag": "Chains"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Italy's pizza ingredients are worth €2.2 billion a year",
-   "summary": "Figures presented at 50 Top Pizza's World Pizza Summit in Milan put the value of Italian raw materials used for pizza at about €2.23 billion a year, led by mozzarella at €800 million and canned tomatoes at €600 million. Italy tops Europe at 7.8 kg of pizza per person annually and turns out some 3 billion pizzas a year.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/la-pizza-traina-lagroalimentare-italiano-una-filiera-da-22-miliardi",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "World Pizza Championship 2027 draws over 100 sign-ups on day one",
-   "summary": "The 34th Campionato Mondiale della Pizza runs April 6 to 8, 2027, at the Palaverdi exhibition hall in Parma. More than a hundred pizza makers registered on December 1, the day entries opened. There are eleven categories, ranging from classic pizza to Neapolitan STG, gluten-free and freestyle.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/campionato-mondiale-della-pizza-2027-oltre-100-iscrizioni-nel-primo-giorno",
-   "tag": "Competition"
   }
  ],
  "recipes": [

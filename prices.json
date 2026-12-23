@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "places": [
     {
       "id": "pi-co-rideau",
@@ -17,7 +17,7 @@
       "size_src": "info",
       "price": 12.0,
       "url": "https://ritual.co/order/pi-co-rideau-king-edward-ottawa/f278",
-      "checked": "2026-12-16"
+      "checked": "2026-12-23"
     },
     {
       "id": "heartbreakers",
@@ -173,6 +173,12 @@
     },
     {
       "date": "2026-12-16",
+      "median": 23.0,
+      "mean": 21.17,
+      "n": 9
+    },
+    {
+      "date": "2026-12-23",
       "median": 23.0,
       "mean": 21.17,
       "n": 9
