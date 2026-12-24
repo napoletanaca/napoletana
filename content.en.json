@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
@@ -12,6 +12,14 @@
    "source": "Tom's Hardware",
    "url": "https://tomshardware.com/video-games/playstation/dominos-teases-playstation-with-digital-pizza-treat-for-christmas-sonys-2028-disc-free-plans-continue-to-invite-ridicule",
    "tag": "Chains"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Lanciano prison graduates 17 inmates from pizza-making course",
+   "summary": "At the prison in Lanciano, in Abruzzo, 17 inmates have finished a 60-hour pizza-making course, alongside 24 who completed electrician training. Both programs were taught by Academy ForMe, the training school of the Confartigianato Imprese Chieti business association. Organizers say the aim is to support reintegration by teaching trades where local employers struggle to find qualified staff.",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/abruzzo/notizie/2026/12/22/detenuti-a-scuola-di-impianti-e-di-pizza-conclusi-i-corsi-a-lanciano_a7524cc8-ac35-457e-9e26-537263c1fc9a.html",
+   "tag": "Italy"
   },
   {
    "date": "2026-12-21",
@@ -76,6 +84,14 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/news/rikos-pizza-acquires-north-carolina-franchise-plans-further-statewide-expansion/",
    "tag": "Chains"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "San Francisco's Tommaso's closes after 91 years",
+   "summary": "Opened in 1935 as Lupo's in North Beach, Tommaso's, known for pizza from its wood-fired brick oven, was set to close on December 20. Owner Maureen Donegan points to an oven that needed three repairs, slower foot traffic, steep utility and insurance bills, and unpaid rent. The oven is rumoured to have been the first of its kind on the West Coast.",
+   "source": "The Bay Area Brief",
+   "url": "https://thebayareabrief.com/articles/tommasos-north-beach-closing-december-20-91-years-brick-oven-pizza-maureen-donegan-crotti-rent-kearny-street-dec-17-2026",
+   "tag": "Industry"
   },
   {
    "date": "2026-12-16",
@@ -227,22 +243,6 @@
    "summary": "The take 'n' bake chain is offering a chicken pizza on creamy garlic sauce with sun-dried tomatoes, parmesan and a basil pesto drizzle until January 10, 2027. Part of its Papa's Picks value lineup, it sells for US$12.99 in most states.",
    "source": "1851 Franchise",
    "url": "https://1851franchise.com/chicken-pesto-pizza-limited-time-2733571",
-   "tag": "Chains"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Domino's joins ezCater for workplace catering",
-   "summary": "More than 4,000 Domino's restaurants in the U.S. can now take office catering orders through ezCater, following a 1,300-store pilot earlier this year. In that pilot, the average order fed 25 people. More locations are expected to come on board in 2027.",
-   "source": "GlobeNewswire",
-   "url": "https://globenewswire.com/news-release/2026/12/08/3417264/0/en/domino-s-joins-ezcater-to-capture-a-bigger-slice-of-workplace-catering.html",
-   "tag": "Chains"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "2 Bros. Pizza raises its cheese slice by a dollar",
-   "summary": "New York's 2 Bros. Pizza, known for its cheap slices, now charges US$2.50 for a cheese slice at its East Village shop, up from $1.50. Employees told the New York Post the increase will spread to the chain's other locations, six in all across the city. The company reportedly wants to upgrade the quality of its sauce and cheese.",
-   "source": "Yahoo",
-   "url": "https://yahoo.com/lifestyle/food-drink/articles/iconic-nyc-pizza-chain-2-180309864.html",
    "tag": "Chains"
   }
  ],
@@ -859,7 +859,8 @@
     "Turn the pizza often: the side near the flame cooks much faster",
     "Lower the flame when you launch so the base can cook, then turn it up to colour the rim",
     "Always use it outdoors, away from walls and anything flammable",
-    "On a gas barbecue, bake on a stone or steel with the lid closed and every burner on"
+    "On a gas barbecue, bake on a stone or steel with the lid closed and every burner on",
+    "Before the first bake of the season, check the hose and fittings with soapy water: bubbles mean a leak. When you're done, shut off the tank valve first"
    ],
    "tip": "In a Canadian winter, propane tank pressure drops in the cold and the flame weakens. Keep the tank out of the wind and plan a longer preheat. Never warm the tank with a heat source."
   }
