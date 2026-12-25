@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-24",
+   "title": "Kitchener's The Civil hands out free pizza on Christmas Eve",
+   "summary": "The Civil, a pizzeria in downtown Kitchener, gave away free pizza on December 24. Anyone from the region could drop by and pick one up, no questions asked.",
+   "source": "CTV News",
+   "url": "https://www.ctvnews.ca/kitchener/article/kitchener-restaurant-hands-out-free-pizza-on-christmas-eve/",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Blaze Pizza brings back its Protein-zza on January 6",
+   "summary": "U.S. chain Blaze Pizza will bring back its Protein-zza for an eight-week run starting January 6, 2027, at participating locations. Built on a cauliflower crust, it carries mozzarella, a double helping of grilled chicken, onions, mushrooms, garlic and basil, finished with Buffalo sauce, for 60 g of protein. A 'Protein Your Way' option also lets guests build their own high-protein pie.",
+   "source": "Franchising.com",
+   "url": "https://www.franchising.com/news/20261223_blaze_pizza_brings_back_proteinzza_january_6.html",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-22",
    "title": "Domino's UK teases Sony with a 'digital pizza' for Christmas",
@@ -51,6 +67,14 @@
    "summary": "The Pizza a Vico festival is holding its first holiday edition on December 21 and 22, from 10 a.m. to 10 p.m., on Piazzale Giancarlo Siani in Vico Equense. Several ovens set up downtown serve Vico-style pizza, which carries the town's De.Co. designation, and one stand offers gluten-free pizza. A small oven also lets kids shape and bake their own pizzas alongside professionals.",
    "source": "Napoli da Vivere",
    "url": "https://www.napolidavivere.it/2026/12/19/pizza-a-vico-christmas-edition/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Trento's Tavolo 27 pairs pizza with prisoner reintegration",
+   "summary": "Tavolo 27, a restaurant and pizzeria next to the Spini di Gardolo prison near Trento, opens to everyone on January 4 after a few reservation-only evenings in December. Run by the social enterprise Spinipizza under a project led by the Autonomous Province of Trento, it employs people serving sentences alongside six professionals, including pizzaiolo Matteo Brunelli. The name refers to Article 27 of Italy's constitution, which says punishment should aim at rehabilitation.",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/trentino/notizie/2026/12/18/tavolo-27-apre-il-4-gennaio-a-spini-di-gardolo_9d8adda5-90fe-45e7-8479-ebc5e5f1a999.html",
    "tag": "Italy"
   },
   {
@@ -220,30 +244,6 @@
    "source": "Napoli Magazine",
    "url": "https://www.napolimagazine.com/cultura-gossip/articolo/news-l-antica-pizzeria-da-michele-in-the-world-srl-rinnova-la-propria-governance-10-12-2026",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Big pizza chains kept struggling through 2026",
-   "summary": "Nation's Restaurant News notes that quick-service pizza was the only restaurant category with falling sales in 2025, according to Technomic, and that 2026 brought little relief. Third-party delivery apps, convenience-store competition, oversaturation, franchisee bankruptcies and Pizza Hut's take-private deal all shaped the year. Domino's push into catering and Papa Johns' delivery tie-up with Walmart stand out among the few bright spots.",
-   "source": "Nation's Restaurant News",
-   "url": "https://www.nrn.com/quick-service/big-pizza-s-struggles-continued-through-2026",
-   "tag": "Industry"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Pizza DOC Awards 2026: I Masanielli named pizzeria of the year",
-   "summary": "At the December 9 ceremony at the Teatro Mediterraneo in Naples' Mostra d'Oltremare, Sasà Martucci's I Masanielli, with locations in Caserta and Milan, took pizzeria of the year. Diego Vitagliano collected three awards: opening of the year for his new Vomero spot, chain of the year and pizza of the year. Roberta Esposito of La Contrada in Aversa was named pizzaiola of the year, and the evening raised €3,000 for families of children in oncology care.",
-   "source": "Italia a Tavola",
-   "url": "https://www.italiaatavola.net/flash/attualita-mercato/pizza-doc-awards-2026-sasa-martucci-e-la-pizzeria-dell-anno-diego-vitagliano-fa-il-pieno-di-premi/122861/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Papa Murphy's adds a limited-time chicken pesto pizza",
-   "summary": "The take 'n' bake chain is offering a chicken pizza on creamy garlic sauce with sun-dried tomatoes, parmesan and a basil pesto drizzle until January 10, 2027. Part of its Papa's Picks value lineup, it sells for US$12.99 in most states.",
-   "source": "1851 Franchise",
-   "url": "https://1851franchise.com/chicken-pesto-pizza-limited-time-2733571",
-   "tag": "Chains"
   }
  ],
  "recipes": [
