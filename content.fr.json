@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-25",
+   "title": "Ontario : Little Caesars ferme un restaurant après une photo virale",
+   "summary": "Une photo montrant un homme pieds nus assis sur un plan de travail d'une cuisine Little Caesars, attribuée à un restaurant de London, a beaucoup circulé le soir de Noël. La chaîne a jugé la scène inacceptable et dit avoir fermé temporairement le restaurant pour un nettoyage en profondeur et une formation supplémentaire du personnel. Elle n'a pas confirmé l'emplacement ni la date de réouverture.",
+   "source": "Culture Alberta",
+   "url": "https://culturealberta.com/articles/little-caesars-temporarily-closes-ontario-restaurant-after-photo-shows-barefoot-man-sitting-on-kitch",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Calabre : un pizzaïolo ferme à Noël pour être en famille",
+   "summary": "Paolo Celia, propriétaire de la pizzeria La Lanterna à Santa Maria del Cedro depuis 14 ans, a décidé de fermer le 25 décembre et le soir du 31 décembre. Après près de trente ans de métier, il accepte de renoncer aux recettes de ces journées clés pour passer les Fêtes avec ses proches.",
+   "source": "Cosenza Channel",
+   "url": "https://www.cosenzachannel.it/societa/dopo-40-anni-tra-forni-e-clienti-il-pizzaiolo-sceglie-gli-affetti-questanno-a-natale-resto-con-la-famiglia-xsu6gt9p",
+   "tag": "Italie"
+  },
   {
    "date": "2026-12-24",
    "title": "Kitchener : The Civil offre des pizzas gratuites la veille de Noël",
@@ -227,22 +243,6 @@
    "summary": "La pizzaïola de 26 ans, qui travaille chez Johnny Take Uè à Padoue, a remporté Generazione Pizza, le concours national du quotidien Il Mattino réservé aux 18 à 30 ans. La finale de cette quatrième édition s'est tenue le 30 novembre à la Mostra d'Oltremare de Naples. Sa pizza gagnante associe fior di latte, crème de gorgonzola piquant, radicchio cru à l'huile citronnée et petites boulettes de figue.",
    "source": "HorecaNews",
    "url": "https://horecanews.it/vittoria-giuffrida-e-la-giovane-pizzaiola-dellanno-2026",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Naples : l'Antica Pizzeria Prigiobbo ferme après plus de 125 ans",
-   "summary": "Dans les Quartiers espagnols, la pizzeria tenue par les frères Prigiobbo a baissé son rideau il y a quelques semaines. Les deux propriétaires ont plus de 80 ans et leurs enfants ont choisi d'autres métiers ; faute de relève, la famille met en vente le local et la licence commerciale.",
-   "source": "Foodmakers",
-   "url": "https://www.foodmakers.it/chiude-antica-pizzeria-prigiobbo-napoli-modelli-pizza/",
-   "tag": "Italie"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Da Michele remanie la direction de sa société internationale",
-   "summary": "La société qui pilote l'expansion de l'Antica Pizzeria Da Michele hors de Naples a un nouveau conseil d'administration, présidé par Alessandro Condurro, avec Francesco De Luca à la vice-présidence. L'objectif annoncé est d'alléger la gestion pour accompagner de prochaines ouvertures en Italie et à l'étranger. Fondée en 1870 rue Cesare Sersale, l'enseigne compte plus de 80 pizzerias dans le monde.",
-   "source": "Napoli Magazine",
-   "url": "https://www.napolimagazine.com/cultura-gossip/articolo/news-l-antica-pizzeria-da-michele-in-the-world-srl-rinnova-la-propria-governance-10-12-2026",
    "tag": "Italie"
   }
  ],
