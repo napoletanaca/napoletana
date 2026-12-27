@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
@@ -28,6 +28,14 @@
    "source": "CTV News",
    "url": "https://www.ctvnews.ca/kitchener/article/kitchener-restaurant-hands-out-free-pizza-on-christmas-eve/",
    "tag": "Canada"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Pizza Hut: 275 franchised restaurants closed in 2026",
+   "summary": "A franchise disclosure document filed by Pizza Hut's new owners shows 275 franchised locations stopped operating between December 30, 2025, and August 18, 2026. That tops the 250 closures Yum Brands had projected for the first half of the year. The chain has been owned by private equity firm LongRange Capital since September 1.",
+   "source": "Fast Company",
+   "url": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
+   "tag": "Chains"
   },
   {
    "date": "2026-12-22",
@@ -59,6 +67,14 @@
    "summary": "Just a few months after opening in the Darsena area of Manfredonia, in Puglia, Fermento has been awarded \"2 Morsi\" by The Great Pizza guide. The recognition was handed out in Naples at the La Città della Pizza event. The team, led by pizzaiolo Matteo Scuro, calls it a fresh starting point.",
    "source": "IlSipontino.net",
    "url": "https://www.ilsipontino.net/manfredonia-fermento-conquista-i-2-morsi-di-the-great-pizza-un-traguardo-deccellenza",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Rome: Brucio turns tortellini in broth into a pizza",
+   "summary": "At Brucio – La Contemporanea in the Testaccio district, pizzaiolo Alessandro Avato is serving a holiday pizza called “Santo Stefano.” It draws on tortellini in broth and the December 26 custom of reworking Christmas leftovers. A Parmigiano and meat-broth fondue base is topped with mortadella, cooked ham and prosciutto bound in béchamel, plus fior di latte and 30-month Parmigiano.",
+   "source": "HorecaNews",
+   "url": "https://horecanews.it/alessandro-avato-trasforma-i-tortellini-in-brodo-in-una-pizza",
    "tag": "Italy"
   },
   {
@@ -228,22 +244,6 @@
    "source": "TheStreet (via Yahoo Finance)",
    "url": "https://finance.yahoo.com/small-business/articles/40-old-nationwide-pizza-chain-012729970.html",
    "tag": "Chains"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Little Caesars renews and globalizes its NFL deal",
-   "summary": "The NFL's official pizza sponsor since 2022, Little Caesars has signed a multi-year renewal with undisclosed financial terms. A partnership that had focused on the U.S. will now extend to international markets still to be named. The chain is also sponsoring the NFL Flag Championships, where its mobile kitchen will serve meals to people in need.",
-   "source": "Nation's Restaurant News",
-   "url": "https://www.nrn.com/quick-service/little-caesars-expands-its-nfl-partnership-globally",
-   "tag": "Chains"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Vittoria Giuffrida named Young Pizzaiola of the Year 2026",
-   "summary": "The 26-year-old, who works at Johnny Take Uè in Padua, won Generazione Pizza, the national contest run by the daily Il Mattino for pizza makers aged 18 to 30. The final of this fourth edition took place on November 30 at the Mostra d'Oltremare in Naples. Her winning pie pairs fior di latte with spicy gorgonzola cream, raw radicchio dressed in lemon oil and small fig meatballs.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/vittoria-giuffrida-e-la-giovane-pizzaiola-dellanno-2026",
-   "tag": "Italy"
   }
  ],
  "recipes": [
