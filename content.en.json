@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-27",
+   "title": "Maryland: Frank Pepe closes its Bethesda restaurant",
+   "summary": "Frank Pepe Pizzeria Napoletana, the New Haven chain founded in 1925, permanently closed its only Maryland location, at Westfield Montgomery mall in Bethesda, on December 27. The restaurant opened in 2022 and was first slated to close on January 31; the company decided not to renew its lease. Its Alexandria, Virginia, location remains open.",
+   "source": "The MoCo Show",
+   "url": "https://mocoshow.com/2026/12/27/legendary-pizzeria-closes-only-maryland-location-permanently/",
+   "tag": "Chains"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Verbania pizzaiolo Atta Abouelatta wins the Pizza DOC Social world title",
+   "summary": "Atta Abouelatta, who owns the lakefront pizzeria Fantasia in Suna, took first place at the 2026 Campionato Mondiale della Pizza DOC Social, held November 10 to 12 in Capaccio Paestum. He received the award on December 9 at Naples' Teatro Mediterraneo during the Pizza DOC Awards gala. He also teaches as a master instructor with the Accademia Pizzaioli and judges competitions.",
+   "source": "VCONews",
+   "url": "https://vconews.it/2026/12/27/leggi-notizia/argomenti/enogastronomia-10/articolo/verbania-sul-tetto-del-mondo-della-pizza-atta-abouelatta-conquista-il-titolo-mondiale-doc-social-20.html",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-25",
    "title": "Ontario: Little Caesars shuts a store after viral photo",
@@ -228,22 +244,6 @@
    "source": "ANSA",
    "url": "https://www.ansa.it/canale_terraegusto/notizie/regioni/campania/2026/12/14/natale-a-somma-vesuviana-pietro-fontana-firma-la-pizza-vigilia-contemporanea_3d082b2c-7a85-4d83-8a6d-e4af8813a244.html",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Milan's Confine bets on pizza by the slice",
-   "summary": "Mario Ventura, partner and sommelier at Confine in Milan, argues the next big pizza trend won't be a new style but selling by the slice. Slices, he says, let diners sample several pizzas in one meal, from calzone to contemporary to New York style. Confine has built a menu around the idea.",
-   "source": "Gambero Rosso",
-   "url": "https://www.gamberorosso.it/notizie/attualita/pizza-fetta-tendenze-futuro-pizzeria-confine-milano",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Famous Famiglia closes its Broadway pizzeria in New York",
-   "summary": "Famous Famiglia, a 40-year-old chain, has permanently closed its location at 2869 Broadway, though its Amsterdam Avenue shop is still open. TheStreet reports that the brand, which had more than 130 pizzerias in 2011, is down to roughly 30 after about a hundred closures over a decade. Rising rents, food costs and competition from delivery apps are among the reasons given.",
-   "source": "TheStreet (via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/small-business/articles/40-old-nationwide-pizza-chain-012729970.html",
-   "tag": "Chains"
   }
  ],
  "recipes": [
@@ -526,6 +526,45 @@
      "oignon-rouge",
      "olives",
      "capres"
+    ]
+   }
+  },
+  {
+   "id": "tonda-romaine-champignons",
+   "slug": "roman-tonda-pizza-mushroom-olive",
+   "title": "Roman tonda pizza with mushrooms, olives and chili",
+   "style": "Roman",
+   "time": "24 h (40 min hands-on)",
+   "yield": "3 pizzas, 30 cm",
+   "date": "2026-12-28",
+   "intro": "Roman tonda is Neapolitan pizza's opposite: a paper-thin, rolling-pin crust that crackles right to the edge. The low-hydration dough, enriched with a little olive oil, is well suited to a home oven. Sautéed mushrooms, olives and a touch of chili make it a simple, honest winter pie.",
+   "ingredients": [
+    "500 g Italian type 0 flour or bread flour (12 to 13% protein)",
+    "290 g cold water (58%)",
+    "12 g salt, 2 g instant dry yeast, 20 g olive oil",
+    "300 g canned whole tomatoes, crushed by hand and lightly salted",
+    "250 g fior di latte, well drained and torn into strips",
+    "300 g white or cremini mushrooms, sliced, and 1 garlic clove",
+    "60 g pitted black olives, 1 small fresh hot chili, sliced, or ½ tsp chili flakes",
+    "Fine durum semolina for rolling"
+   ],
+   "steps": [
+    "Combine the flour and yeast, add the water, then the salt and oil. Knead for 10 minutes: the dough should be firm, smooth and not sticky.",
+    "Cover and refrigerate for 18 to 24 hours. Then divide into 3 balls of about 270 g and let them come back to room temperature, covered, for 2 hours.",
+    "Preheat the oven to its highest setting (260 to 290 °C) for at least 45 minutes with a stone or steel on the top rack.",
+    "Sauté the mushrooms over high heat in a little oil with the crushed garlic for 8 minutes, until their liquid has cooked off. Season with salt and remove the garlic.",
+    "On a surface dusted with semolina, roll each ball into a 30 cm disc about 2 mm thick, edge included. Prick the centre lightly with a fork.",
+    "Spread a thin layer of tomato, then add the cheese, mushrooms, olives and chili. Bake for 5 to 7 minutes, until the bottom is browned and the edge is very crisp."
+   ],
+   "tip": "Roll all the way to the edge without leaving a cornicione: a tonda should be flat and even. If the dough springs back under the pin, let it rest 5 minutes and try again.",
+   "art": {
+    "base": "round",
+    "sauce": "tomato",
+    "toppings": [
+     "mozzarella",
+     "champignons",
+     "olives",
+     "piments"
     ]
    }
   }
