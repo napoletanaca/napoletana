@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-28",
+   "title": "Naples : décès d'Antonio Starita, figure de la pizzeria de Materdei",
+   "summary": "Antonio Starita, que tout le monde appelait « don Antonio », est mort le 28 décembre à 85 ans. Troisième génération à la tête de la pizzeria familiale de Materdei, qu'il dirigeait depuis 1961, il en avait fait une marque présente à Milan, à Turin, à Bangkok et à New York. Il avait passé le flambeau à son fils Giuseppe en novembre 2023.",
+   "source": "Fanpage.it",
+   "url": "https://fanpage.it/napoli/e-morto-antonio-starita-lo-storico-pizzaiolo-napoletano-di-materdei-aveva-85-anni",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Alabama : Uncle G's Pizza ferme ses portes le 1er janvier",
+   "summary": "Spécialiste des pizzas Detroit et new-yorkaises, Uncle G's Pizza fermera son restaurant de Hoover, ses camions de cuisine de rue et son comptoir de Hop City. Lancée en camion en 2021, l'entreprise avait ouvert un restaurant en 2024. Les fondateurs aident leur personnel à se trouver un emploi et comptent publier leur recette de pâte.",
+   "source": "Bham Now",
+   "url": "https://bhamnow.com/2026/12/28/uncle-gs-pizza-closing-birmingham-restaurant-food-trucks-january-1",
+   "tag": "Industrie"
+  },
   {
    "date": "2026-12-27",
    "title": "Maryland : Frank Pepe ferme son restaurant de Bethesda",
@@ -228,22 +244,6 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/articles/pizza-operators-rethink-restaurant-footprints-as-real-estate-competition-intensifies/",
    "tag": "Industrie"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Pourquoi tant de pizzerias de chaîne ont fermé en 2026",
-   "summary": "Marketplace fait le bilan d'une année difficile : Pizza Hut a fermé des centaines de restaurants, Papa John's prévoit 300 fermetures sur 2026 et 2027, et Blaze Pizza en a fermé des dizaines. Les experts interrogés évoquent l'attrait des pizzerias artisanales, la concurrence des applications de livraison, les médicaments GLP-1 qui réduisent les sorties au restaurant ainsi que l'inflation. Domino's, grâce à son application et à ses prix, fait figure d'exception.",
-   "source": "Marketplace",
-   "url": "https://www.marketplace.org/story/2026/12/14/why-did-pizza-chains-have-a-rough-2026",
-   "tag": "Industrie"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "I Fontana lance une pizza de la veille de Noël à Somma Vesuviana",
-   "summary": "Le pizzaïolo Pietro Fontana propose « Vigilia contemporanea », inspirée du repas du 24 décembre : crème d'escarole, provola fumée, morue cuite à basse température, olives d'Itri, tarallo napolitain, mandarine des Champs Phlégréens et gouttes de piment aigre-doux. La pizzeria a aussi remis un chèque de 1 000 € à la coopérative Irene 95, somme amassée en un an grâce à des pizzas et fritures solidaires.",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_terraegusto/notizie/regioni/campania/2026/12/14/natale-a-somma-vesuviana-pietro-fontana-firma-la-pizza-vigilia-contemporanea_3d082b2c-7a85-4d83-8a6d-e4af8813a244.html",
-   "tag": "Italie"
   }
  ],
  "recipes": [

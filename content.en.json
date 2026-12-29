@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-28",
+   "title": "Naples: Antonio Starita, patriarch of the Materdei pizzeria, dies at 85",
+   "summary": "Antonio Starita, known as “don Antonio,” died on December 28 at age 85. The third generation of his family to run the Materdei pizzeria, which he took over in 1961, he grew it into a brand with outposts in Milan, Turin, Bangkok and New York. He handed control of the group to his son Giuseppe in November 2023.",
+   "source": "Fanpage.it",
+   "url": "https://fanpage.it/napoli/e-morto-antonio-starita-lo-storico-pizzaiolo-napoletano-di-materdei-aveva-85-anni",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Alabama: Uncle G's Pizza to close on January 1",
+   "summary": "Uncle G's Pizza, known for Detroit- and New York-style pies, is shutting its Hoover restaurant, its food trucks and its Hop City counter. The business started as a food truck in 2021 and opened a restaurant in 2024. The founders are helping staff find new jobs and plan to share their dough recipe.",
+   "source": "Bham Now",
+   "url": "https://bhamnow.com/2026/12/28/uncle-gs-pizza-closing-birmingham-restaurant-food-trucks-january-1",
+   "tag": "Industry"
+  },
   {
    "date": "2026-12-27",
    "title": "Maryland: Frank Pepe closes its Bethesda restaurant",
@@ -228,22 +244,6 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/articles/pizza-operators-rethink-restaurant-footprints-as-real-estate-competition-intensifies/",
    "tag": "Industry"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Why so many chain pizzerias closed in 2026",
-   "summary": "Marketplace looks back on a tough year: Pizza Hut shut hundreds of restaurants, Papa John's plans 300 closures across 2026 and 2027, and Blaze Pizza closed dozens. Experts point to diners favouring artisan pizzerias, competition from delivery apps, GLP-1 drugs cutting how often people eat out, and inflation. Domino's, helped by its app and pricing, stands out as the exception.",
-   "source": "Marketplace",
-   "url": "https://www.marketplace.org/story/2026/12/14/why-did-pizza-chains-have-a-rough-2026",
-   "tag": "Industry"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "I Fontana unveils a Christmas Eve pizza in Somma Vesuviana",
-   "summary": "Pizzaiolo Pietro Fontana's \"Vigilia contemporanea\" draws on the traditional December 24 meal: escarole cream, smoked provola, slow-cooked salt cod, Itrana olives, crumbled Neapolitan tarallo, Campi Flegrei mandarin and drops of sweet-and-sour chili. The pizzeria also handed a €1,000 cheque to the Irene 95 co-operative, money raised over a year of charity pizzas and fried snacks.",
-   "source": "ANSA",
-   "url": "https://www.ansa.it/canale_terraegusto/notizie/regioni/campania/2026/12/14/natale-a-somma-vesuviana-pietro-fontana-firma-la-pizza-vigilia-contemporanea_3d082b2c-7a85-4d83-8a6d-e4af8813a244.html",
-   "tag": "Italy"
   }
  ],
  "recipes": [
