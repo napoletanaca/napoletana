@@ -1,10 +1,18 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-29",
+   "title": "Marina di Carrara: Vaniglia, a pizzeria dating back to 1947, closes",
+   "summary": "Owners Elena and Roberto announced the closure of Pizzeria Vaniglia in a notice posted at the door, thanking customers and staff. The business opened on the same street in 1947 as “Mamma Vaniglia.” It was best known for pizza in teglia and farinata baked in a wood-fired oven.",
+   "source": "La Voce Apuana",
+   "url": "https://www.voceapuana.com/2026/12/29/marina-di-carrara-chiude-la-pizzeria-vaniglia-finisce-una-storia-iniziata-nel-1947/116699",
+   "tag": "Italy"
+  },
   {
    "date": "2026-12-28",
    "title": "Naples: Antonio Starita, patriarch of the Materdei pizzeria, dies at 85",
@@ -68,6 +76,14 @@
    "source": "Fast Company",
    "url": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
    "tag": "Chains"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Florida chain Rustic Doughworks files for Chapter 11",
+   "summary": "Rustic Doughworks, which started out in a tent in 2024 and grew to a food truck and three restaurants, is seeking to restructure debt tied mostly to merchant cash advances. Owner David Ur says those lenders charged 17% to 20% interest and pulled about US$1,500 a day from the business account. The company plans to keep every location open and retain its 29 employees.",
+   "source": "Pizza Marketplace",
+   "url": "https://www.pizzamarketplace.com/news/florida-pizza-chain-rustic-doughworks-files-for-chapter-11-bankruptcy/",
+   "tag": "Industry"
   },
   {
    "date": "2026-12-22",
@@ -228,22 +244,6 @@
    "source": "HorecaNews",
    "url": "https://horecanews.it/vico-pizzawine-a-roma-nasce-la-pizza-maritata-tra-tradizione-e-ricerca",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Imperia: Oltre by Kilo serves surprise pizza tasting menus",
-   "summary": "Ligurian chef and pizzaiolo Jacopo Chieppa, who trained at Mirazur, has opened Oltre by Kilo in an old fishermen's house on the Imperia waterfront, steps from his pizzeria Kilo. The 22-seat dough lab offers three surprise tasting menus, from €35 (vegetarian, five courses) to €50 (seven courses), and guests don't know in advance what will arrive.",
-   "source": "Gambero Rosso",
-   "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/oltre-by-kilo-imperia-pizzeria-jacopo-chieppa-menu-degustazione/",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Rising rents push pizza brands to rethink restaurant size",
-   "summary": "At an ICSC panel in New York, commercial real estate experts said landlords now favour full-service tenants and that delivery is changing the maths for pizza operators, who must plan parking for drivers. One consultant went as far as advising food halls to leave pizza out, since it travels so well to people's homes.",
-   "source": "Pizza Marketplace",
-   "url": "https://www.pizzamarketplace.com/articles/pizza-operators-rethink-restaurant-footprints-as-real-estate-competition-intensifies/",
-   "tag": "Industry"
   }
  ],
  "recipes": [
