@@ -1,10 +1,34 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2026-12-30",
+   "title": "Naples: I Vesuviani to open a city pizzeria across from La Notizia 53",
+   "summary": "Brothers Francesco and Federico De Maria, who already run I Vesuviani pizzerias in Castello di Cisterna and Casoria, are moving into Via Michelangelo da Caravaggio, nearly opposite Enzo Coccia's pizzeria. Rather than sticking to classic Neapolitan rounds, the menu will be built on three doughs and several baking methods, from round pies to teglia. No opening date has been set yet.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/i-vesuviani-pizzeria-apertura-napoli-fratelli-de-maria",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Toronto: Streets of Toronto ranks the best new pizzerias of 2026",
+   "summary": "The magazine picked six spots that opened in Toronto this year. Top honours go to Profound Pizza, a Detroit-style ghost kitchen in The Junction with a 48-hour dough, ahead of the Side Piece slice shop on Front Street West. The list also includes Pizzeria Badiali's second location and Yummy Slice, a Vancouver chain making its Ontario debut.",
+   "source": "Streets of Toronto",
+   "url": "https://streetsoftoronto.com/food/restaurants/the-6-best-new-pizza-places-that-opened-in-toronto-in-2026-ranked/",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Boston: Bertucci's closes its Bertucci's Pronto fast-casual spinoff",
+   "summary": "The brick-oven pizza chain has shut its Tremont Street counter, which opened in April 2025 selling slices, salads and sandwiches. The closure leaves Bertucci's, once nearly 100 restaurants strong, with no presence in Boston. Its website now lists just eight locations, six of them in Massachusetts.",
+   "source": "TheStreet",
+   "url": "https://finance.yahoo.com/small-business/articles/bankrupt-pizza-chain-closes-concept-183300857.html",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-29",
    "title": "Marina di Carrara: Vaniglia, a pizzeria dating back to 1947, closes",
@@ -220,30 +244,6 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
    "tag": "Chains"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Global Dairy Trade index slips, but mozzarella edges up",
-   "summary": "The Global Dairy Trade price index fell 3% at its latest auction, a second straight decline. Mozzarella bucked the trend with a slight 0.1% gain to US$4,083 a tonne, while cheddar dropped 1.1%. The next auction is set for January 5.",
-   "source": "Cheese Reporter",
-   "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/",
-   "tag": "Ingredients"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Palermo Villa hands the top job to its third generation",
-   "summary": "Milwaukee frozen pizza maker Palermo Villa, a family-owned company, has named brothers Nick and Jasper Fallucca presidents effective January 1. They will report to their father, Giacomo Fallucca, who stays on as CEO and board chair. The move is the next step in a succession plan already under way.",
-   "source": "BizTimes Milwaukee",
-   "url": "https://biztimes.com/palermos-announces-third-generation-leadership-transition/",
-   "tag": "Industry"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Rome's VICO Pizza&Wine unveils a holiday 'Pizza Maritata'",
-   "summary": "Pizzaiolo Niccolò Bandiera drew on Naples' minestra maritata for a Christmas pie topped with smoked provola from Agerola, borage cream, yellow datterino tomato pesto and fried cod bites. The Piazza Rondanini pizzeria, rated Tre Spicchi by Gambero Rosso, has also refreshed its wine list and added a house-made mini panettone.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/vico-pizzawine-a-roma-nasce-la-pizza-maritata-tra-tradizione-e-ricerca",
-   "tag": "Italy"
   }
  ],
  "recipes": [
@@ -645,6 +645,18 @@
     "A stand mixer warms dough more than hand kneading: track the difference batch to batch to learn your own friction factor",
     "In summer, use cold water from the fridge; in winter, lukewarm water, never hot",
     "Log temperatures and times so you can repeat a batch that turned out well"
+   ]
+  },
+  {
+   "title": "Freeze dough balls",
+   "body": "Pizza dough freezes well as long as you freeze it at the right moment. It works best to freeze the balls right after shaping, or partway through a cold ferment, rather than once the dough has fully risen. The cold slows the yeast without killing all of it, so fermentation picks up again after thawing.",
+   "points": [
+    "Lightly oil each ball and wrap it on its own in plastic wrap or a well-sealed freezer bag, pressing out the air",
+    "Freeze them flat on a tray, then pack them together once they are solid",
+    "Use them within about a month: after that, the dough rises less and dries out on the surface",
+    "Thaw in the fridge for 12 to 24 hours in a covered container",
+    "Then let the ball sit at room temperature for 1 to 3 hours, until it is supple and has regained some volume, before stretching",
+    "Do not refreeze dough that has already been thawed"
    ]
   }
  ],

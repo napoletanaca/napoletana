@@ -1,10 +1,34 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
+  {
+   "date": "2026-12-30",
+   "title": "Naples : I Vesuviani ouvriront une pizzeria en ville, face à La Notizia 53",
+   "summary": "Les frères Francesco et Federico De Maria, qui tiennent déjà des pizzerias I Vesuviani à Castello di Cisterna et à Casoria, s'installeront via Michelangelo da Caravaggio, presque en face de la pizzeria d'Enzo Coccia. Le menu reposera sur trois pâtes et plusieurs modes de cuisson, de la pizza ronde à la teglia, plutôt que sur la seule napolitaine classique. La date d'ouverture n'est pas encore annoncée.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/i-vesuviani-pizzeria-apertura-napoli-fratelli-de-maria",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Toronto : Streets of Toronto classe les meilleures nouvelles pizzerias de 2026",
+   "summary": "Le magazine a retenu six adresses ouvertes cette année à Toronto. La première place revient à Profound Pizza, une cuisine fantôme de style Detroit dans The Junction dont la pâte fermente 48 heures, devant le comptoir à pointes Side Piece, rue Front Ouest. Le palmarès comprend aussi la deuxième succursale de Pizzeria Badiali et Yummy Slice, une chaîne de Vancouver qui fait ses débuts en Ontario.",
+   "source": "Streets of Toronto",
+   "url": "https://streetsoftoronto.com/food/restaurants/the-6-best-new-pizza-places-that-opened-in-toronto-in-2026-ranked/",
+   "tag": "Canada"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Boston : Bertucci's ferme Bertucci's Pronto, sa formule rapide",
+   "summary": "La chaîne de pizzas au four de brique a fermé son comptoir de la rue Tremont, ouvert en avril 2025 pour vendre des pointes, des salades et des sandwichs. Avec cette fermeture, Bertucci's, qui a compté près de 100 restaurants, n'est plus présente à Boston. Son site n'affiche plus que huit adresses, dont six au Massachusetts.",
+   "source": "TheStreet",
+   "url": "https://finance.yahoo.com/small-business/articles/bankrupt-pizza-chain-closes-concept-183300857.html",
+   "tag": "Chaînes"
+  },
   {
    "date": "2026-12-29",
    "title": "Marina di Carrara : la pizzeria Vaniglia, née en 1947, ferme ses portes",
@@ -220,30 +244,6 @@
    "source": "Pizza Marketplace",
    "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
    "tag": "Chaînes"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Global Dairy Trade : l'indice recule, la mozzarella tient bon",
-   "summary": "À la dernière enchère Global Dairy Trade, l'indice des prix a baissé de 3 %, son deuxième recul de suite. La mozzarella fait exception avec une légère hausse de 0,1 %, à 4 083 $ US la tonne, tandis que le cheddar a cédé 1,1 %. La prochaine enchère est prévue le 5 janvier.",
-   "source": "Cheese Reporter",
-   "url": "https://cheesereporter.com/news/global-trade-tariffs/2026/12/15/global-dairy-trade-price-index-falls-3-0-only-mozzarella-lactose-prices-rise/",
-   "tag": "Ingrédients"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Palermo Villa confie la présidence à la troisième génération",
-   "summary": "Le fabricant de pizzas surgelées Palermo Villa, entreprise familiale de Milwaukee, nomme les frères Nick et Jasper Fallucca à la présidence à compter du 1er janvier. Ils relèveront de leur père, Giacomo Fallucca, qui demeure chef de la direction et président du conseil. Ce changement s'inscrit dans un plan de relève déjà amorcé.",
-   "source": "BizTimes Milwaukee",
-   "url": "https://biztimes.com/palermos-announces-third-generation-leadership-transition/",
-   "tag": "Industrie"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Rome : VICO Pizza&Wine dévoile sa « Pizza Maritata » des Fêtes",
-   "summary": "Le pizzaïolo Niccolò Bandiera s'inspire de la minestra maritata napolitaine pour une pizza de Noël garnie de provola fumée d'Agerola, de crème de bourrache, de pesto de tomates datterini jaunes et de bouchées de morue frite. La pizzeria de la piazza Rondanini, classée Tre Spicchi par le Gambero Rosso, renouvelle aussi sa carte des vins et propose un petit panettone maison.",
-   "source": "HorecaNews",
-   "url": "https://horecanews.it/vico-pizzawine-a-roma-nasce-la-pizza-maritata-tra-tradizione-e-ricerca",
-   "tag": "Italie"
   }
  ],
  "recipes": [
@@ -645,6 +645,18 @@
     "Le batteur réchauffe la pâte plus que les mains : noter l'écart observé d'une fournée à l'autre pour connaître votre propre échauffement",
     "En été, utiliser de l'eau froide du réfrigérateur ; en hiver, de l'eau tiède, jamais chaude",
     "Noter températures et durées pour pouvoir reproduire une fournée réussie"
+   ]
+  },
+  {
+   "title": "Congeler les pâtons",
+   "body": "La pâte à pizza se congèle bien, à condition de le faire au bon moment. Le mieux est de congeler les pâtons juste après le boulage, ou après une partie de la fermentation froide, plutôt qu'une pâte déjà bien levée. Le froid ralentit les levures sans les tuer toutes, et la pâte reprend sa fermentation une fois décongelée.",
+   "points": [
+    "Huilez légèrement chaque pâton et enveloppez-le seul dans une pellicule plastique ou un sac de congélation bien fermé, en chassant l'air",
+    "Congelez à plat sur une plaque, puis rangez les pâtons ensemble une fois durs",
+    "Utilisez-les idéalement dans le mois : au-delà, la pâte lève moins bien et sèche en surface",
+    "Décongelez au réfrigérateur pendant 12 à 24 h, dans un contenant fermé",
+    "Laissez ensuite le pâton 1 à 3 h à température ambiante, jusqu'à ce qu'il soit souple et ait repris du volume, avant de l'étirer",
+    "Ne recongelez pas une pâte déjà décongelée"
    ]
   }
  ],
