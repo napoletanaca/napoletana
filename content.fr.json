@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Actualités résumées dans nos mots, avec lien vers la source. Recettes et conseils originaux."
  },
  "news": [
@@ -67,6 +67,14 @@
    "summary": "Atta Abouelatta, propriétaire de la pizzeria Fantasia, sur les rives du lac à Suna, a remporté la première place du Campionato Mondiale della Pizza DOC Social 2026, disputé du 10 au 12 novembre à Capaccio Paestum. Le prix lui a été remis le 9 décembre au Teatro Mediterraneo de Naples, lors du gala des Pizza DOC Awards. Il est aussi maître instructeur à l'Accademia Pizzaioli et juge certifié de compétitions.",
    "source": "VCONews",
    "url": "https://vconews.it/2026/12/27/leggi-notizia/argomenti/enogastronomia-10/articolo/verbania-sul-tetto-del-mondo-della-pizza-atta-abouelatta-conquista-il-titolo-mondiale-doc-social-20.html",
+   "tag": "Italie"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Rome : Extremis, la pizzeria de Giovanni Giglio à Pietralata",
+   "summary": "Scatti di Gusto a visité Extremis, la pizzeria que Giovanni Giglio, un ancien cuisinier passé par l'équipe de Pier Daniele Seu, a fondée avec Edoardo Cicchinelli dans le quartier romain de Pietralata. Cuites au four à bois, les pizzas marient une pâte d'allure napolitaine à des garnitures d'inspiration romaine, et la Margherita coûte environ 10 €. Le magazine lui accorde une note de 8 sur 10.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/pizzeria-extremis-roma",
    "tag": "Italie"
   },
   {
@@ -236,14 +244,6 @@
    "source": "Cronache della Campania",
    "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
    "tag": "Italie"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Au Japon, Nissin lance des nouilles instantanées au goût de pizza Domino's",
-   "summary": "Pour les 55 ans de sa marque Cup Noodle, Nissin s'associe à Domino's au Japon pour une édition limitée qui imite la pizza Deluxe de la chaîne. Le bouillon tomate et piment contient une poudre de fromage grillé censée rappeler le goût d'une pizza sortie du four. Le produit n'est offert qu'au Japon.",
-   "source": "Pizza Marketplace",
-   "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
-   "tag": "Chaînes"
   }
  ],
  "recipes": [

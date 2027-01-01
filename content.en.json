@@ -1,7 +1,7 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
@@ -67,6 +67,14 @@
    "summary": "Atta Abouelatta, who owns the lakefront pizzeria Fantasia in Suna, took first place at the 2026 Campionato Mondiale della Pizza DOC Social, held November 10 to 12 in Capaccio Paestum. He received the award on December 9 at Naples' Teatro Mediterraneo during the Pizza DOC Awards gala. He also teaches as a master instructor with the Accademia Pizzaioli and judges competitions.",
    "source": "VCONews",
    "url": "https://vconews.it/2026/12/27/leggi-notizia/argomenti/enogastronomia-10/articolo/verbania-sul-tetto-del-mondo-della-pizza-atta-abouelatta-conquista-il-titolo-mondiale-doc-social-20.html",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Rome: Extremis brings wood-fired pizza to Pietralata",
+   "summary": "Scatti di Gusto reviewed Extremis, the pizzeria Giovanni Giglio, a former line cook who joined Pier Daniele Seu's team, opened with Edoardo Cicchinelli in Rome's Pietralata district. Its wood-fired pies pair a Neapolitan-looking dough with Roman-inspired toppings, and a Margherita runs about €10. The magazine gave it 8 out of 10.",
+   "source": "Scatti di Gusto",
+   "url": "https://www.scattidigusto.it/pizzeria-extremis-roma",
    "tag": "Italy"
   },
   {
@@ -236,14 +244,6 @@
    "source": "Cronache della Campania",
    "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
    "tag": "Italy"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Nissin rolls out Domino's pizza-flavoured instant noodles in Japan",
-   "summary": "To mark 55 years of its Cup Noodle brand, Nissin has teamed up with Domino's Japan on a limited edition meant to taste like the chain's Deluxe pizza. The chili-tomato broth includes roasted cheese powder to mimic the flavour of a freshly baked pie. The product is sold only in Japan.",
-   "source": "Pizza Marketplace",
-   "url": "https://www.pizzamarketplace.com/news/dominos-nissin-team-up-for-pizza-flavored-noddles-in-japan/",
-   "tag": "Chains"
   }
  ],
  "recipes": [
