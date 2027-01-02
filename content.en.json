@@ -1,10 +1,26 @@
 {
  "meta": {
   "site": "Napoletana",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "News summarized in our own words with a link to the source. Original recipes and tips."
  },
  "news": [
+  {
+   "date": "2027-01-01",
+   "title": "Palermo: Daniele Cacciuolo opens a pizzeria with Michelin-starred chef Pierluigi Gallo",
+   "summary": "Campania-born pizzaiolo Daniele Cacciuolo, based in Gela since 2016, is opening a second location this January at Via Libertà 34 in Palermo, with roughly 80 seats. He handles the doughs, while Michelin-starred chef Pierluigi Gallo of Rome's Achilli al Parlamento created the toppings. The menu combines hybrid doughs, pan pizzas, gluten-free options and bistro dishes.",
+   "source": "Italia a Tavola",
+   "url": "https://www.italiaatavola.net/check-in/2027/1/1/un-pizzaiolo-campano-porta-a-palermo-le-pizze-nate-con-uno-chef-stellato/123192/",
+   "tag": "Italy"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Texas: Mellow Mushroom closes its Arlington restaurant",
+   "summary": "The Mellow Mushroom on North Center Street in Arlington closed for good on December 31, wrapping up with two nights of beer specials. No official reason was given for the closure. The chain's Fort Worth location remains open.",
+   "source": "Whatnow",
+   "url": "https://whatnow.com/dallas/restaurants/an-arlington-pizza-spot-is-preparing-to-close-its-doors-on-december-31/",
+   "tag": "Chains"
+  },
   {
    "date": "2026-12-30",
    "title": "Naples: I Vesuviani to open a city pizzeria across from La Notizia 53",
@@ -228,22 +244,6 @@
    "source": "The Bay Area Brief",
    "url": "https://thebayareabrief.com/articles/tommasos-north-beach-closing-december-20-91-years-brick-oven-pizza-maureen-donegan-crotti-rent-kearny-street-dec-17-2026",
    "tag": "Industry"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Borgo San Dalmazzo's Pizzeria Posillipo to close at year's end",
-   "summary": "Founded in 1972 by Antonio Fariello and Maddalena Amatruda, Pizzeria Posillipo in Borgo San Dalmazzo, near Cuneo, will shut its doors at the end of 2026. The Fariello family says the time is right to turn the page and is inviting regulars to come by before then.",
-   "source": "Targatocn",
-   "url": "https://www.targatocn.it/2026/12/16/leggi-notizia/argomenti/attualita/articolo/a-fine-anno-chiude-la-storica-pizzeria-posillipo-a-borgo-san-dalmazzo.html",
-   "tag": "Italy"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Naples honours its twelve 'Centenarie' pizzerias",
-   "summary": "To mark ten years of the Unione Pizzerie Storiche Napoletane 'Le Centenarie', the City of Naples is giving official recognition to the association and its twelve member pizzerias on December 17 at Palazzo San Giacomo. Members include Port'Alba 1738, Da Michele, Starita, Lombardi, Mattozzi and Gorizia. Anthropologist Marino Niola is among the speakers.",
-   "source": "Cronache della Campania",
-   "url": "https://www.cronachedellacampania.it/2026/12/napoli-rende-omaggio-alle-dodici-famiglie-di-le-centenarie/",
-   "tag": "Italy"
   }
  ],
  "recipes": [
